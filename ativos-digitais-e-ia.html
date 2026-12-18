@@ -20,14 +20,16 @@
   <!-- End Meta Pixel Code -->
 
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Tráfego Pago & IA Search | Ardor Gestão</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Maps, Tráfego & IA Search | Ardor Gestão</title>
 
-  <meta name="description" content="Tráfego pago hiperlocal calibrado por margem (Curva ABC) e arquitetura GEO para sua empresa ser recomendada no Google Maps, ChatGPT e Gemini. Gestão a partir de R$ 700/mês.">
+  <meta name="description" content="Tráfego pago hiperlocal calibrado por margem (Curva ABC), Google Maps e arquitetura GEO para sua empresa ser recomendada no ChatGPT e Gemini no ABC Paulista. Faça o Diagnóstico Gratuito de 1 minuto.">
   <link rel="canonical" href="https://www.ardorgestao.com/ativos-digitais-e-ia.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Tráfego Pago & IA Search (GEO) | Ardor Gestão">
-  <meta property="og:description" content="Anúncios orientados pelo lucro líquido e estrutura semântica para buscas em Inteligência Artificial. Rode nosso scanner gratuito.">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Ardor Gestão e Negócios">
+  <meta property="og:title" content="Google Maps, Tráfego & IA Search (GEO) | Ardor Gestão">
+  <meta property="og:description" content="Estrutura técnica para Google Maps e buscas por IA somada a anúncios orientados por margem real. Faça o Diagnóstico Gratuito de 1 minuto.">
   <meta property="og:url" content="https://www.ardorgestao.com/ativos-digitais-e-ia.html">
   <meta property="og:image" content="https://www.ardorgestao.com/assets/hero.jpg">
 
@@ -35,30 +37,50 @@
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Tráfego Pago Regional & IA Search (GEO)",
-    "serviceType": "Gestão de Tráfego Pago e Otimização para Motores de IA",
+    "name": "Google Maps, Tráfego Pago Regional & IA Search (GEO)",
+    "serviceType": "Gestão de Tráfego Pago, SEO Local e Otimização para Motores de IA",
     "url": "https://www.ardorgestao.com/ativos-digitais-e-ia.html",
-    "description": "Gestão de Meta Ads e Google Ads calibrada por margem real e Curva ABC, somada à arquitetura semântica (GEO) para recomendação em ChatGPT, Gemini e Google Maps.",
+    "description": "Gestão de Meta Ads e Google Ads calibrada por margem real e Curva ABC, somada à estrutura técnica no Google Maps e arquitetura semântica (GEO) para recomendação em ChatGPT e Gemini.",
     "provider": {
-      "@type": "ProfessionalService",
-      "name": "Ardor Gestão e Negócios Empresariais",
-      "url": "https://www.ardorgestao.com/"
+      "@type": ["ProfessionalService", "LocalBusiness"],
+      "@id": "https://www.ardorgestao.com/#organization",
+      "name": "Ardor Gestão e Negócios",
+      "url": "https://www.ardorgestao.com/",
+      "telephone": "+55-11-96669-9449"
     },
-    "areaServed": "Grande ABC e São Paulo, SP",
-    "offers": {
-      "@type": "Offer",
-      "priceCurrency": "BRL",
-      "price": "700.00",
-      "description": "Gestão de tráfego pago a partir de R$ 700,00/mês para até 3 campanhas ativas (foco exclusivo em anúncios)."
-    }
+    "areaServed": [
+      { "@type": "AdministrativeArea", "name": "ABC Paulista" },
+      { "@type": "City", "name": "São Caetano do Sul" },
+      { "@type": "City", "name": "Santo André" },
+      { "@type": "City", "name": "São Bernardo do Campo" },
+      { "@type": "City", "name": "Diadema" },
+      { "@type": "City", "name": "Mauá" },
+      { "@type": "City", "name": "São Paulo" }
+    ],
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Gestão de Tráfego Pago Regional",
+        "priceCurrency": "BRL",
+        "price": "700.00",
+        "description": "Gestão de tráfego pago a partir de R$ 700,00/mês para até 3 campanhas ativas (foco exclusivo em anúncios)."
+      },
+      {
+        "@type": "Offer",
+        "name": "Diagnóstico Gratuito de Visibilidade e IA (1 minuto)",
+        "priceCurrency": "BRL",
+        "price": "0",
+        "url": "https://www.ardorgestao.com/ativos-digitais-e-ia.html#scanner"
+      }
+    ]
   }
   </script>
-  
+
   <link rel="icon" type="image/png" href="assets/favicon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@1,300;1,400&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -66,20 +88,19 @@
       --card-bg: #FFFFFF;
       --dark-surface: #151311;
       --dark-card: #1F1B17;
-      --terracotta: #bb5928;
-      --terracotta-hover: #9c481e;
-      --terracotta-soft: rgba(187, 89, 40, 0.08);
-      --terracotta-glow: rgba(187, 89, 40, 0.28);
-      --amber-gold: #c9882b;
-      --amber-soft: rgba(201, 136, 43, 0.12);
-      --text-main: #1D1A17;
+      --terracotta: #9A3D17;
+      --terracotta-hover: #8C3312;
+      --terracotta-light: #E29B78;
+      --terracotta-soft: rgba(154, 61, 23, 0.08);
+      --terracotta-glow: rgba(154, 61, 23, 0.24);
+      --text-main: #151311;
       --text-muted: #5E5852;
-      --text-light-muted: #9E968E;
+      --text-light-muted: #C4BDB5;
       --border: #E6E1D7;
       --border-dark: #D1C9B8;
-      --shadow-sm: 0 4px 18px rgba(35, 25, 18, 0.04);
-      --shadow-md: 0 12px 34px rgba(35, 25, 18, 0.07);
-      --shadow-xl: 0 24px 50px rgba(35, 25, 18, 0.12);
+      --shadow-sm: 0 4px 18px rgba(21, 19, 17, 0.04);
+      --shadow-md: 0 12px 34px rgba(21, 19, 17, 0.07);
+      --shadow-xl: 0 24px 50px rgba(21, 19, 17, 0.12);
     }
 
     * {
@@ -96,7 +117,7 @@
       color: var(--text-main);
       font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
       font-weight: 400;
-      line-height: 1.6;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
       scroll-behavior: smooth;
@@ -156,7 +177,7 @@
       width: auto;
       display: block;
       pointer-events: none;
-      filter: drop-shadow(0 4px 14px rgba(187, 89, 40, 0.22));
+      filter: drop-shadow(0 4px 14px rgba(154, 61, 23, 0.18));
     }
 
     /* Topo / Menu Desktop */
@@ -209,14 +230,14 @@
 
     .nav-link-cta:hover {
       background: var(--terracotta) !important;
-      color: #FFFFFF !important;
+      color: #F8F6F2 !important;
       transform: translateY(-1px);
     }
 
     .mobile-menu-btn {
       display: none;
       background: #FFFFFF;
-      border: 1px solid var(--border);
+      border: 1.5px solid var(--border);
       width: 44px;
       height: 44px;
       border-radius: 50%;
@@ -240,9 +261,9 @@
       left: 0;
       width: 100%;
       height: 100vh;
-      background: rgba(21, 19, 17, 0.25);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
+      background: rgba(21, 19, 17, 0.35);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       z-index: 2147483646;
       opacity: 0;
       pointer-events: none;
@@ -250,7 +271,7 @@
       display: flex;
       align-items: flex-start;
       justify-content: flex-end;
-      padding: 16px;
+      padding: 18px 24px;
     }
 
     .mobile-drawer.is-open {
@@ -260,15 +281,15 @@
 
     .mobile-glass-card {
       width: 100%;
-      max-width: 320px;
-      margin-top: 64px;
-      background: rgba(255, 255, 255, 0.72);
+      max-width: 330px;
+      margin-top: 60px;
+      background: rgba(255, 255, 255, 0.82);
       backdrop-filter: blur(24px) saturate(180%);
       -webkit-backdrop-filter: blur(24px) saturate(180%);
-      border: 1px solid rgba(255, 255, 255, 0.65);
-      box-shadow: 0 16px 40px rgba(35, 25, 18, 0.16), inset 0 1px 1px rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      box-shadow: 0 20px 48px rgba(21, 19, 17, 0.18), inset 0 1px 1px rgba(255, 255, 255, 0.95);
       border-radius: 24px;
-      padding: 20px 18px;
+      padding: 22px 20px;
       display: flex;
       flex-direction: column;
       gap: 14px;
@@ -288,7 +309,7 @@
       justify-content: space-between;
       align-items: center;
       padding-bottom: 12px;
-      border-bottom: 1px solid rgba(230, 225, 215, 0.5);
+      border-bottom: 1px solid rgba(230, 225, 215, 0.6);
     }
 
     .drawer-header-info {
@@ -297,7 +318,7 @@
     }
 
     .drawer-title {
-      font-size: 0.92rem;
+      font-size: 0.94rem;
       font-weight: 900;
       letter-spacing: -0.2px;
       color: var(--text-main);
@@ -305,15 +326,15 @@
 
     .drawer-subtitle {
       font-size: 0.68rem;
-      font-weight: 700;
+      font-weight: 800;
       color: var(--terracotta);
-      letter-spacing: 0.4px;
+      letter-spacing: 0.6px;
       text-transform: uppercase;
     }
 
     .drawer-close-btn {
-      width: 30px;
-      height: 30px;
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
       background: rgba(0, 0, 0, 0.04);
       border: 1px solid rgba(0, 0, 0, 0.05);
@@ -322,12 +343,11 @@
       justify-content: center;
       color: var(--text-muted);
       cursor: pointer;
-      font-size: 0.85rem;
+      font-size: 0.90rem;
       transition: all 0.2s ease;
     }
 
-    .drawer-close-btn:active {
-      transform: scale(0.9);
+    .drawer-close-btn:hover {
       background: var(--terracotta-soft);
       color: var(--terracotta);
     }
@@ -342,27 +362,28 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 12px 14px;
-      background: rgba(255, 255, 255, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.7);
+      padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.60);
+      border: 1px solid rgba(255, 255, 255, 0.75);
       border-radius: 14px;
       text-decoration: none;
       color: var(--text-main);
       font-weight: 700;
       font-size: 0.88rem;
       transition: all 0.2s ease;
-      box-shadow: 0 2px 8px rgba(35, 25, 18, 0.02);
+      box-shadow: 0 2px 6px rgba(21, 19, 17, 0.02);
     }
 
-    .drawer-link:active {
-      transform: scale(0.98);
-      background: rgba(255, 255, 255, 0.9);
+    .drawer-link:hover,
+    .drawer-link.active {
+      background: rgba(255, 255, 255, 0.95);
       border-color: var(--terracotta);
+      color: var(--terracotta);
     }
 
     .drawer-arrow {
       color: var(--terracotta);
-      font-size: 0.86rem;
+      font-size: 0.88rem;
       font-weight: 900;
     }
 
@@ -374,8 +395,8 @@
       width: 100%;
       padding: 13px 18px;
       font-size: 0.86rem;
-      border-radius: 12px;
-      box-shadow: 0 6px 18px rgba(187, 89, 40, 0.28);
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(154, 61, 23, 0.28);
     }
 
     /* Cabeçalho Hero da Subpágina */
@@ -394,11 +415,17 @@
       font-weight: 800;
       letter-spacing: 1.2px;
       text-transform: uppercase;
-      color: var(--amber-gold);
-      background: var(--amber-soft);
-      padding: 4px 12px;
+      color: var(--terracotta);
+      background: var(--terracotta-soft);
+      padding: 5px 12px;
       border-radius: 4px;
       margin-bottom: 14px;
+    }
+
+    .section-tag-dark {
+      color: var(--terracotta-light);
+      background: rgba(226, 155, 120, 0.14);
+      border: 1px solid rgba(226, 155, 120, 0.28);
     }
 
     .page-hero h1 {
@@ -416,12 +443,14 @@
     .page-hero p {
       font-size: 1.05rem;
       color: var(--text-muted);
-      line-height: 1.6;
+      line-height: 1.65;
+      max-width: 720px;
+      margin: 0 auto 26px;
     }
 
-    /* Seção Comparativa: Ardor vs Agências */
+    /* Seção Comparativa */
     .compare-section {
-      padding: 20px 0 50px;
+      padding: 10px 0 55px;
     }
 
     .compare-card {
@@ -470,7 +499,7 @@
 
     .compare-cell {
       font-size: 0.92rem;
-      line-height: 1.5;
+      line-height: 1.55;
     }
 
     .compare-cell.negative {
@@ -480,10 +509,10 @@
     }
 
     .compare-cell.negative::before {
-      content: "✕";
+      content: "–";
       position: absolute;
-      left: 0;
-      color: #DC2626;
+      left: 2px;
+      color: var(--text-muted);
       font-weight: 800;
     }
 
@@ -506,11 +535,12 @@
        BLOCO GEO & SCANNER COM ALTURA FIXA E COMPACTAÇÃO
        ======================================================== */
     .geo-section {
-      padding: 70px 0;
-      background: linear-gradient(180deg, #181513 0%, #110F0E 100%);
-      color: #FFFFFF;
+      padding: 74px 0;
+      background: linear-gradient(180deg, #181513 0%, #151311 100%);
+      color: #F8F6F2;
       border-top: 1px solid rgba(255, 255, 255, 0.08);
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      scroll-margin-top: 20px;
     }
 
     .geo-intro {
@@ -525,6 +555,7 @@
       letter-spacing: -0.6px;
       margin-bottom: 14px;
       line-height: 1.25;
+      color: #F8F6F2;
     }
 
     .geo-intro p {
@@ -533,15 +564,15 @@
       line-height: 1.65;
     }
 
-    /* O Card do Scanner possui min-height para nunca saltar a tela */
+    /* Card do Scanner com min-height para evitar salto de tela */
     .geo-scanner-card {
       max-width: 660px;
-      min-height: 380px;
+      min-height: 360px;
       margin: 0 auto;
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: 24px;
-      padding: 30px 26px;
+      padding: 32px 28px;
       box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
@@ -556,23 +587,24 @@
       font-weight: 800;
       letter-spacing: 1.2px;
       text-transform: uppercase;
-      color: var(--amber-gold);
+      color: var(--terracotta-light);
       margin-bottom: 6px;
       display: block;
     }
 
     .scanner-title {
-      font-size: 1.28rem;
+      font-size: 1.3rem;
       font-weight: 900;
       margin-bottom: 6px;
       line-height: 1.3;
+      color: #F8F6F2;
     }
 
     .scanner-subtitle {
-      font-size: 0.86rem;
+      font-size: 0.88rem;
       color: var(--text-light-muted);
-      margin-bottom: 20px;
-      line-height: 1.5;
+      margin-bottom: 22px;
+      line-height: 1.55;
     }
 
     .scanner-input-group {
@@ -588,20 +620,24 @@
       padding: 14px 16px;
       font-size: 0.92rem;
       font-family: inherit;
-      color: #FFFFFF;
+      color: #F8F6F2;
       outline: none;
       transition: all 0.2s ease;
     }
 
+    .scanner-input::placeholder {
+      color: rgba(248, 246, 242, 0.50);
+    }
+
     .scanner-input:focus {
-      border-color: var(--amber-gold);
+      border-color: var(--terracotta-light);
       background: rgba(255, 255, 255, 0.12);
-      box-shadow: 0 0 16px rgba(201, 136, 43, 0.3);
+      box-shadow: 0 0 16px rgba(226, 155, 120, 0.25);
     }
 
     .scanner-btn {
       background: var(--terracotta);
-      color: #FFFFFF;
+      color: #F8F6F2;
       border: none;
       border-radius: 10px;
       padding: 0 22px;
@@ -617,6 +653,12 @@
 
     .scanner-btn:hover {
       background: var(--terracotta-hover);
+    }
+
+    .scanner-helper {
+      margin-top: 14px;
+      font-size: 0.78rem;
+      color: var(--text-light-muted);
     }
 
     /* Barra de Progresso */
@@ -638,7 +680,7 @@
     .progress-bar-fill {
       width: 0%;
       height: 100%;
-      background: linear-gradient(90deg, var(--terracotta), var(--amber-gold));
+      background: linear-gradient(90deg, var(--terracotta), var(--terracotta-light));
       border-radius: 6px;
       transition: width 0.3s ease;
     }
@@ -679,9 +721,9 @@
       gap: 6px;
       font-size: 0.74rem;
       font-weight: 800;
-      padding: 4px 10px;
+      padding: 5px 12px;
       border-radius: 16px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
 
     .result-badge-status.success {
@@ -690,33 +732,33 @@
       border: 1px solid rgba(52, 211, 153, 0.25);
     }
 
-    .result-badge-status.warning {
-      color: #F87171;
-      background: rgba(239, 68, 68, 0.12);
-      border: 1px solid rgba(239, 68, 68, 0.25);
+    .result-badge-status.opportunity {
+      color: var(--terracotta-light);
+      background: rgba(226, 155, 120, 0.14);
+      border: 1px solid rgba(226, 155, 120, 0.32);
     }
 
     .result-biz-name {
-      font-size: 1.2rem;
+      font-size: 1.25rem;
       font-weight: 900;
-      color: #FFFFFF;
+      color: #F8F6F2;
       margin-bottom: 8px;
     }
 
     .result-detail-text {
-      font-size: 0.88rem;
+      font-size: 0.90rem;
       color: var(--text-light-muted);
-      line-height: 1.6;
-      margin-bottom: 20px;
+      line-height: 1.65;
+      margin-bottom: 22px;
     }
 
     .btn-continue-audit {
-      background: #FFFFFF;
+      background: #F8F6F2;
       color: var(--text-main);
-      padding: 12px 20px;
+      padding: 13px 22px;
       border-radius: 8px;
-      font-weight: 700;
-      font-size: 0.85rem;
+      font-weight: 800;
+      font-size: 0.86rem;
       border: none;
       cursor: pointer;
       display: inline-flex;
@@ -726,8 +768,8 @@
     }
 
     .btn-continue-audit:hover {
-      background: var(--amber-gold);
-      color: #FFFFFF;
+      background: var(--terracotta);
+      color: #F8F6F2;
     }
 
     /* As 3 Perguntas Compactas e Fluidas */
@@ -737,73 +779,73 @@
     }
 
     .question-item {
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
 
     .question-title {
-      font-size: 0.84rem;
+      font-size: 0.86rem;
       font-weight: 700;
-      color: #FFFFFF;
-      margin-bottom: 6px;
+      color: #F8F6F2;
+      margin-bottom: 7px;
       line-height: 1.35;
     }
 
     .options-group {
       display: flex;
       flex-direction: column;
-      gap: 5px;
+      gap: 6px;
     }
 
     .option-btn {
       background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 7px;
-      padding: 8px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 8px;
+      padding: 9px 13px;
       color: var(--text-light-muted);
-      font-size: 0.78rem;
+      font-size: 0.80rem;
       font-family: inherit;
       text-align: left;
       cursor: pointer;
       transition: all 0.15s ease;
-      line-height: 1.3;
+      line-height: 1.35;
     }
 
     .option-btn:hover {
-      background: rgba(255, 255, 255, 0.1);
-      color: #FFFFFF;
-      border-color: var(--amber-gold);
+      background: rgba(255, 255, 255, 0.10);
+      color: #F8F6F2;
+      border-color: var(--terracotta-light);
     }
 
     .option-btn.selected {
-      background: var(--terracotta-soft);
-      border-color: var(--terracotta);
-      color: #FFFFFF;
+      background: rgba(154, 61, 23, 0.28);
+      border-color: var(--terracotta-light);
+      color: #F8F6F2;
       font-weight: 700;
     }
 
-    /* Card Final do WhatsApp (Sem encolher a tela bruscamente) */
+    /* Card Final do WhatsApp */
     .final-wa-box {
       display: none;
       margin-top: 10px;
-      padding: 26px 20px;
-      background: rgba(37, 211, 102, 0.06);
-      border: 1px solid rgba(37, 211, 102, 0.25);
+      padding: 28px 22px;
+      background: rgba(52, 211, 153, 0.06);
+      border: 1px solid rgba(52, 211, 153, 0.25);
       border-radius: 16px;
       text-align: center;
       animation: fadeInResult 0.4s ease;
     }
 
     .final-wa-box h4 {
-      font-size: 1.15rem;
+      font-size: 1.2rem;
       font-weight: 900;
       color: #34D399;
       margin-bottom: 8px;
     }
 
     .final-wa-box p {
-      font-size: 0.86rem;
+      font-size: 0.88rem;
       color: var(--text-light-muted);
-      line-height: 1.55;
+      line-height: 1.6;
       margin-bottom: 22px;
       max-width: 500px;
       margin-left: auto;
@@ -822,7 +864,7 @@
       align-items: center;
       justify-content: center;
       gap: 10px;
-      box-shadow: 0 6px 22px rgba(37, 211, 102, 0.4);
+      box-shadow: 0 6px 22px rgba(37, 211, 102, 0.35);
       transition: all 0.2s ease;
       width: 100%;
       max-width: 380px;
@@ -853,7 +895,7 @@
     }
 
     .section-title-wrap p {
-      font-size: 0.95rem;
+      font-size: 0.96rem;
       color: var(--text-muted);
     }
 
@@ -872,7 +914,7 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: transform 0.25s ease;
+      transition: transform 0.25s ease, border-color 0.25s ease;
     }
 
     .delivery-card:hover {
@@ -888,6 +930,7 @@
       letter-spacing: 0.8px;
       text-transform: uppercase;
       margin-bottom: 10px;
+      display: block;
     }
 
     .delivery-card h3 {
@@ -898,16 +941,16 @@
     }
 
     .delivery-card p {
-      font-size: 0.88rem;
+      font-size: 0.89rem;
       color: var(--text-muted);
-      line-height: 1.6;
+      line-height: 1.65;
     }
 
-    /* Bloco de Investimento (Tráfego Pago) */
+    /* Bloco de Investimento */
     .pricing-section {
       padding: 80px 0;
-      background: linear-gradient(180deg, #181513 0%, #110F0E 100%);
-      color: #FFFFFF;
+      background: linear-gradient(180deg, #181513 0%, #151311 100%);
+      color: #F8F6F2;
       border-top: 1px solid rgba(255, 255, 255, 0.08);
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
@@ -923,13 +966,13 @@
       font-weight: 900;
       letter-spacing: -0.6px;
       margin-bottom: 10px;
-      color: #FFFFFF;
+      color: #F8F6F2;
     }
 
     .pricing-header p {
       font-size: 0.96rem;
       color: var(--text-light-muted);
-      line-height: 1.6;
+      line-height: 1.65;
     }
 
     .pricing-grid {
@@ -950,7 +993,7 @@
     }
 
     .price-card.featured {
-      background: rgba(187, 89, 40, 0.09);
+      background: rgba(154, 61, 23, 0.12);
       border: 2px solid var(--terracotta);
       box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
     }
@@ -971,16 +1014,16 @@
     }
 
     .price-card:not(.featured) .price-pill {
-      color: var(--amber-gold);
-      background: rgba(201, 136, 43, 0.14);
-      border-color: rgba(201, 136, 43, 0.3);
+      color: var(--terracotta-light);
+      background: rgba(226, 155, 120, 0.14);
+      border-color: rgba(226, 155, 120, 0.30);
     }
 
     .price-card h3 {
       font-size: 1.4rem;
       font-weight: 900;
       margin-bottom: 8px;
-      color: #FFFFFF;
+      color: #F8F6F2;
     }
 
     .price-value-wrap {
@@ -1004,13 +1047,13 @@
     .price-amount {
       font-size: 2rem;
       font-weight: 900;
-      color: #FFFFFF;
+      color: #F8F6F2;
       letter-spacing: -0.6px;
       line-height: 1.15;
     }
 
     .price-amount span {
-      color: var(--amber-gold);
+      color: var(--terracotta-light);
     }
 
     .price-subnote {
@@ -1033,7 +1076,7 @@
       padding-left: 22px;
       font-size: 0.88rem;
       color: #E2DCD5;
-      line-height: 1.45;
+      line-height: 1.5;
     }
 
     .price-list li::before {
@@ -1048,16 +1091,16 @@
       font-size: 0.78rem;
       color: var(--text-light-muted);
       background: rgba(255, 255, 255, 0.04);
-      border-left: 3px solid var(--amber-gold);
+      border-left: 3px solid var(--terracotta-light);
       padding: 10px 12px;
       border-radius: 0 8px 8px 0;
       margin-bottom: 24px;
-      line-height: 1.45;
+      line-height: 1.5;
     }
 
     .btn-light {
-      background: #FFFFFF;
-      color: var(--text-main);
+      background: #F8F6F2;
+      color: var(--terracotta);
       padding: 15px 26px;
       border-radius: 8px;
       text-decoration: none;
@@ -1067,13 +1110,15 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
+      border: 1.5px solid #F8F6F2;
       transition: all 0.2s ease;
       width: 100%;
     }
 
     .btn-light:hover {
       background: var(--terracotta);
-      color: #FFFFFF;
+      color: #F8F6F2;
+      border-color: var(--terracotta);
     }
 
     .pricing-footnote {
@@ -1087,11 +1132,11 @@
       line-height: 1.55;
     }
 
-    /* CTA Final */
+    /* CTA Final (Bloco Terracota Ardor) */
     .cta-final-section {
-      padding: 70px 0;
-      background: #FFFFFF;
-      border-top: 1px solid var(--border);
+      padding: 74px 0;
+      background: linear-gradient(135deg, #9A3D17 0%, #8C3312 100%);
+      color: #F8F6F2;
       text-align: center;
     }
 
@@ -1101,17 +1146,48 @@
     }
 
     .cta-final-box h2 {
-      font-size: 2.1rem;
+      font-size: 2.05rem;
       font-weight: 900;
-      letter-spacing: -0.6px;
+      letter-spacing: -0.5px;
       margin-bottom: 14px;
+      color: #F8F6F2;
     }
 
     .cta-final-box p {
       font-size: 0.98rem;
-      color: var(--text-muted);
+      color: rgba(248, 246, 242, 0.90);
       margin-bottom: 28px;
-      line-height: 1.6;
+      line-height: 1.65;
+    }
+
+    .cta-final-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .cta-final-actions .btn-light {
+      width: auto;
+      padding: 16px 30px;
+    }
+
+    .cta-final-actions .btn-light:hover {
+      background: var(--dark-surface);
+      color: #F8F6F2;
+      border-color: var(--dark-surface);
+    }
+
+    .btn-light-outline {
+      background: transparent;
+      color: #F8F6F2;
+      border: 1.5px solid rgba(248, 246, 242, 0.65);
+    }
+
+    .btn-light-outline:hover {
+      background: #F8F6F2 !important;
+      color: var(--terracotta) !important;
+      border-color: #F8F6F2 !important;
     }
 
     .btn {
@@ -1121,16 +1197,16 @@
       justify-content: center;
       gap: 10px;
       background: var(--terracotta);
-      color: #FFFFFF;
-      padding: 16px 32px;
+      color: #F8F6F2;
+      padding: 16px 30px;
       border-radius: 8px;
       text-decoration: none;
       font-weight: 700;
       font-size: 0.92rem;
-      letter-spacing: 0.3px;
+      letter-spacing: 0.2px;
       overflow: hidden;
       transition: all 0.25s ease;
-      box-shadow: 0 6px 20px rgba(187, 89, 40, 0.35);
+      box-shadow: 0 6px 20px rgba(154, 61, 23, 0.30);
       border: none;
       cursor: pointer;
     }
@@ -1142,7 +1218,7 @@
       left: -120%;
       width: 60%;
       height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.30), transparent);
       transform: skewX(-25deg);
       transition: left 0.75s ease;
     }
@@ -1154,7 +1230,7 @@
     .btn:hover {
       background: var(--terracotta-hover);
       transform: translateY(-2px);
-      box-shadow: 0 10px 26px rgba(187, 89, 40, 0.45);
+      box-shadow: 0 10px 26px rgba(154, 61, 23, 0.40);
     }
 
     /* WhatsApp Flutuante */
@@ -1165,8 +1241,8 @@
       z-index: 2147483640;
       background: #25D366;
       color: #FFFFFF;
-      width: 56px;
-      height: 56px;
+      width: 58px;
+      height: 58px;
       border-radius: 50%;
       display: flex;
       align-items: center;
@@ -1181,25 +1257,26 @@
     }
 
     .whatsapp-float svg {
-      width: 30px;
-      height: 30px;
+      width: 32px;
+      height: 32px;
       fill: #FFFFFF;
     }
 
     /* Rodapé */
     footer {
-      padding: 45px 0;
+      padding: 48px 0 85px;
       text-align: center;
-      font-size: 0.82rem;
+      font-size: 0.85rem;
       color: var(--text-muted);
-      background: #FAF8F5;
+      background: var(--bg);
     }
 
     .social-links {
       display: flex;
       justify-content: center;
+      flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .social-icon-btn {
@@ -1214,6 +1291,12 @@
       border: 1.5px solid var(--terracotta);
       border-radius: 24px;
       background: #FFFFFF;
+      transition: all 0.2s ease;
+    }
+
+    .social-icon-btn:hover {
+      background: var(--terracotta-soft);
+      transform: translateY(-2px);
     }
 
     .social-icon-btn svg {
@@ -1222,26 +1305,46 @@
       fill: currentColor;
     }
 
+    .footer-region {
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .footer-meta {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-top: 8px;
+      font-size: 0.80rem;
+    }
+
+    .footer-meta a {
+      color: var(--text-muted);
+      text-decoration: underline;
+    }
+
     /* Responsivo Mobile */
     @media (max-width: 768px) {
       .container { padding: 0 16px; }
-      
-      .brand-floating { 
-        height: 48px; 
-        top: 14px; 
-        left: 16px; 
+
+      .brand-floating {
+        height: 48px;
+        top: 14px;
+        left: 16px;
       }
       .brand-floating.scrolled {
         opacity: 0.35;
         top: 10px;
         transform: scale(0.82) translate3d(0, 0, 0);
       }
-      .brand-logo-img { 
-        height: 48px; 
+      .brand-logo-img {
+        height: 48px;
       }
 
-      .top-bar { 
-        min-height: 76px; 
+      .top-bar {
+        min-height: 76px;
         padding: 10px 0;
         justify-content: flex-end;
       }
@@ -1262,18 +1365,18 @@
       }
 
       .page-hero {
-        padding: 24px 0 20px;
+        padding: 24px 0 22px;
       }
       .page-hero h1 {
         font-size: 1.78rem;
         line-height: 1.2;
       }
       .page-hero p {
-        font-size: 0.92rem;
+        font-size: 0.94rem;
       }
 
       .compare-section {
-        padding: 15px 0 40px;
+        padding: 12px 0 40px;
       }
       .compare-header,
       .compare-row {
@@ -1283,14 +1386,14 @@
       }
 
       .geo-section {
-        padding: 45px 0;
+        padding: 48px 0;
       }
       .geo-intro h2 {
         font-size: 1.55rem;
       }
       .geo-scanner-card {
-        padding: 20px 16px;
-        min-height: 360px;
+        padding: 22px 18px;
+        min-height: 350px;
       }
       .scanner-input-group {
         flex-direction: column;
@@ -1301,7 +1404,7 @@
       }
 
       .deliverables-section {
-        padding: 50px 0;
+        padding: 52px 0;
       }
       .section-title-wrap h2 {
         font-size: 1.55rem;
@@ -1329,25 +1432,35 @@
       }
 
       .cta-final-section {
-        padding: 50px 0;
+        padding: 52px 0;
       }
       .cta-final-box h2 {
         font-size: 1.55rem;
       }
+      .cta-final-actions {
+        flex-direction: column;
+      }
+      .cta-final-actions .btn-light {
+        width: 100%;
+      }
 
       .btn {
         width: 100%;
-        padding: 13px 20px;
-        font-size: 0.86rem;
+        padding: 14px 20px;
+        font-size: 0.88rem;
+      }
+
+      footer {
+        padding: 45px 0 95px;
       }
 
       .whatsapp-float {
-        bottom: 16px;
-        right: 16px;
-        width: 50px;
-        height: 50px;
+        bottom: 20px;
+        right: 20px;
+        width: 54px;
+        height: 54px;
       }
-      .whatsapp-float svg { width: 26px; height: 26px; }
+      .whatsapp-float svg { width: 30px; height: 30px; }
     }
   </style>
 </head>
@@ -1363,11 +1476,11 @@
       <nav class="nav-links">
         <a href="index.html" class="nav-link">Início</a>
         <a href="operacao-e-margem.html" class="nav-link">Operação</a>
-        <a href="ativos-digitais-e-ia.html" class="nav-link active">Tráfego & IA</a>
+        <a href="ativos-digitais-e-ia.html" class="nav-link active">Google Maps & IA</a>
         <a href="experiencia-de-salao.html" class="nav-link">Vendas & Retenção</a>
         <a href="sobre.html" class="nav-link">Sobre</a>
-        <a href="#scanner" class="nav-link nav-link-cta">Diagnóstico</a>
-        
+        <a href="#scanner" class="nav-link nav-link-cta">Diagnóstico (1 min)</a>
+
         <button class="mobile-menu-btn" id="openMenuBtn" aria-label="Abrir Menu">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="4" y1="7" x2="20" y2="7"></line>
@@ -1380,110 +1493,115 @@
 
     <!-- Header Hero da Subpágina -->
     <section class="page-hero reveal">
-      <span class="section-tag">Pilar Tecnológico & Demanda</span>
-      <h1>Tráfego pago orientado por margem e presença em <span class="highlight">Inteligência Artificial</span>.</h1>
-      <p>Anúncios calibrados pelo lucro real do produto somados à arquitetura que faz o seu comércio ser indicado nas buscas de IA.</p>
+      <span class="section-tag">PORTA PRA FORA • NOVA VITRINE LOCAL</span>
+      <h1>Visibilidade técnica no Google Maps, tráfego por margem e <span class="highlight">buscas por IA</span>.</h1>
+      <p>Estruturamos a base que faz o seu negócio ser recomendado no Google Maps, no ChatGPT e no Gemini — somada a anúncios hiperlocais calibrados pelo lucro real da sua operação.</p>
+      <a href="#scanner" class="btn">
+        Fazer Diagnóstico Gratuito (1 min)
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
     </section>
 
-    <!-- Tabela Comparativa: Ardor vs Agências -->
+    <!-- Tabela Comparativa -->
     <section class="compare-section">
       <div class="compare-card reveal delay-1">
         <div class="compare-header">
           <div class="compare-header-col agency">
-            <h3>Agências Tradicionais</h3>
+            <h3>Modelo tradicional de mercado</h3>
           </div>
           <div class="compare-header-col ardor">
-            <h3>Ardor Gestão</h3>
+            <h3>Método Ardor Gestão</h3>
           </div>
         </div>
 
         <div class="compare-row">
           <div class="compare-cell negative">
-            Foco em curtidas, alcance abstrato e visualizações de posts.
+            Foco principal em curtidas, alcance genérico e volume de postagens.
           </div>
           <div class="compare-cell positive">
-            Foco exclusivo em conversão qualificada e retorno financeiro no caixa.
+            Foco em visibilidade regional qualificada e retorno claro no caixa.
           </div>
         </div>
 
         <div class="compare-row">
           <div class="compare-cell negative">
-            Roda anúncios sem saber o CMV ou se o produto anunciado dá lucro.
+            Anúncios configurados sem leitura de CMV ou da margem de cada produto.
           </div>
           <div class="compare-cell positive">
-            Campanhas calibradas na Curva ABC, impulsionando apenas itens de alta margem.
+            Campanhas calibradas pela Curva ABC, priorizando itens e horários mais rentáveis.
           </div>
         </div>
 
         <div class="compare-row">
           <div class="compare-cell negative">
-            Pratica SEO genérico dos anos 2010 que as novas buscas já ignoram.
+            Presença digital limitada a redes sociais, fora das novas buscas por IA.
           </div>
           <div class="compare-cell positive">
-            Aplica GEO, estruturando semântica para recomendação direta em IAs.
+            Base técnica estruturada (Google Maps + GEO) para recomendação no ChatGPT e Gemini.
           </div>
         </div>
 
         <div class="compare-row">
           <div class="compare-cell negative">
-            Traz volume de curiosos desqualificados que sobrecarregam o atendimento.
+            Tráfego amplo que traz contatos fora da região e sobrecarrega o atendimento.
           </div>
           <div class="compare-cell positive">
-            Aplica filtros rígidos por raio geográfico e poder de compra real.
+            Segmentação por raio geográfico real no ABC e perfil pronto para comprar.
           </div>
         </div>
 
         <div class="compare-row">
           <div class="compare-cell negative">
-            Promete milagres com posts avulsos, ignorando a operação e o atendimento da loja.
+            Ações isoladas no digital, desconectadas da rotina e capacidade do salão.
           </div>
           <div class="compare-cell positive">
-            Une cadência real de anúncios, Google ativo e execução no balcão para maturar o lucro.
+            Integração entre atração regional, Google ativo e execução organizada no balcão.
           </div>
         </div>
       </div>
     </section>
   </div>
 
-  <!-- Bloco GEO + Scanner Interativo com Altura Estável -->
+  <!-- Bloco GEO + Scanner Interativo -->
   <section class="geo-section" id="scanner">
     <div class="container">
       <div class="geo-intro reveal">
-        <span class="section-tag" style="background: rgba(255,255,255,0.1); color: #FFFFFF;">Inovação de Mercado</span>
-        <h2>A sua empresa recomendada pelos motores de IA.</h2>
+        <span class="section-tag section-tag-dark">GRATUITO • 1 MINUTO</span>
+        <h2>Diagnóstico de Visibilidade &amp; IA</h2>
         <p>
-          O consumidor moderno pergunta diretamente ao ChatGPT, Gemini e assistentes de voz onde ir na cidade. Teste agora a autoridade semântica do seu negócio.
+          Antes de sair de casa, o cliente pergunta ao Google Maps, ao ChatGPT e ao Gemini onde ir na região. Faça uma leitura rápida de como a sua empresa está estruturada hoje.
         </p>
       </div>
 
-      <!-- O Terminal / Scanner Interativo com Altura Minima Estabilizada -->
+      <!-- Terminal / Scanner Interativo -->
       <div class="geo-scanner-card reveal delay-1">
         <!-- Fase 1: Input do Nome -->
         <div id="scannerPhaseInput">
-          <span class="scanner-label">Auditor de Visibilidade & GEO</span>
-          <h3 class="scanner-title">Consulte a Maturidade Digital do Seu Comércio</h3>
-          <p class="scanner-subtitle">Digite o nome da sua empresa exatamente como consta no Google.</p>
-          
+          <span class="scanner-label">Leitura Técnica Inicial</span>
+          <h3 class="scanner-title">Consulte a Presença Digital do Seu Negócio</h3>
+          <p class="scanner-subtitle">Digite o nome da sua empresa como ela aparece no Google Maps.</p>
+
           <div class="scanner-input-group">
-            <input type="text" id="businessNameInput" class="scanner-input" placeholder="Ex: Empório Central, Sacolão, Restaurante..." autocomplete="off">
-            <button class="scanner-btn" id="startScanBtn">
-              Auditar Empresa
+            <input type="text" id="businessNameInput" class="scanner-input" placeholder="Ex: Confeitaria Central, Studio Pilates, Restaurante..." autocomplete="off">
+            <button class="scanner-btn" id="startScanBtn" type="button">
+              Iniciar Leitura
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
             </button>
           </div>
+          <p class="scanner-helper">Sem cadastro longo e sem compromisso. Leva menos de 1 minuto.</p>
         </div>
 
-        <!-- Fase 2: Barra de Progresso / Carregamento -->
+        <!-- Fase 2: Barra de Progresso -->
         <div class="scanner-progress-box" id="scannerProgressBox">
           <div class="progress-bar-container">
             <div class="progress-bar-fill" id="progressBarFill"></div>
           </div>
           <div class="progress-status-text" id="progressStatusText">
-            Consultando registros no Google Maps...
+            Verificando sinais de presença no Google Maps...
           </div>
         </div>
 
-        <!-- Fase 3: Mini Diagnóstico Realista e Verídico -->
+        <!-- Fase 3: Leitura Inicial -->
         <div class="scanner-result-box" id="scannerResultBox">
           <div class="result-badge-status" id="resultStatusBadge">
             Status
@@ -1492,52 +1610,52 @@
           <p class="result-detail-text" id="resultDetailText">
             Detalhamento do diagnóstico.
           </p>
-          <button class="btn-continue-audit" id="btnGoToQuestions">
-            Auditar Potencial de Lucro Líquido →
+          <button class="btn-continue-audit" id="btnGoToQuestions" type="button">
+            Continuar Diagnóstico (3 perguntas) →
           </button>
         </div>
 
         <!-- Fase 4: As 3 Perguntas Compactas -->
         <div class="questions-box" id="questionsBox">
           <div class="question-item">
-            <p class="question-title">1. Clareza sobre o produto com maior margem líquida?</p>
+            <p class="question-title">1. Como está a clareza sobre a margem líquida dos seus produtos ou serviços?</p>
             <div class="options-group">
-              <button class="option-btn" onclick="selectOption(1, 'Acompanho Curva ABC e margem real.', this)">Acompanho Curva ABC e margem real.</button>
-              <button class="option-btn" onclick="selectOption(1, 'Sei os mais vendidos, mas não a margem exata.', this)">Sei os mais vendidos, mas não a margem exata.</button>
-              <button class="option-btn" onclick="selectOption(1, 'Não tenho controle de custo unitário (CMV).', this)">Não tenho controle de custo unitário (CMV).</button>
+              <button type="button" class="option-btn" onclick="selectOption(1, 'Acompanho Curva ABC e margem real.', this)">Acompanho Curva ABC e margem real.</button>
+              <button type="button" class="option-btn" onclick="selectOption(1, 'Sei os mais vendidos, mas não a margem exata.', this)">Sei os mais vendidos, mas não a margem exata.</button>
+              <button type="button" class="option-btn" onclick="selectOption(1, 'Ainda não tenho um controle claro de CMV e custos.', this)">Ainda não tenho um controle claro de CMV e custos.</button>
             </div>
           </div>
 
           <div class="question-item">
-            <p class="question-title">2. Fluxo e atração de novos clientes nos últimos meses?</p>
+            <p class="question-title">2. Como está o ritmo de entrada de novos clientes nos últimos meses?</p>
             <div class="options-group">
-              <button class="option-btn" onclick="selectOption(2, 'Já invisto em agência ou anúncios, mas sem clareza do retorno no caixa.', this)">Já invisto em agência ou anúncios, mas sem clareza do retorno no caixa.</button>
-              <button class="option-btn" onclick="selectOption(2, 'O movimento oscila bastante dependendo do clima, dia ou sazonalidade.', this)">O movimento oscila bastante dependendo do clima, dia ou sazonalidade.</button>
-              <button class="option-btn" onclick="selectOption(2, 'Dependo quase exclusivamente do boca a boca e do fluxo de rua.', this)">Dependo quase exclusivamente do boca a boca e do fluxo de rua.</button>
+              <button type="button" class="option-btn" onclick="selectOption(2, 'Já invisto em anúncios, mas sem clareza do retorno no caixa.', this)">Já invisto em anúncios, mas sem clareza do retorno no caixa.</button>
+              <button type="button" class="option-btn" onclick="selectOption(2, 'O movimento oscila bastante conforme o dia ou período do mês.', this)">O movimento oscila bastante conforme o dia ou período do mês.</button>
+              <button type="button" class="option-btn" onclick="selectOption(2, 'Dependo quase só de indicação e do fluxo natural da rua.', this)">Dependo quase só de indicação e do fluxo natural da rua.</button>
             </div>
           </div>
 
           <div class="question-item">
-            <p class="question-title">3. Se você se ausentar por 7 dias, a equipe mantém o padrão?</p>
+            <p class="question-title">3. Se você precisar se ausentar por 7 dias, a rotina mantém o padrão?</p>
             <div class="options-group">
-              <button class="option-btn" onclick="selectOption(3, 'Sim, manuais e rotinas são autônomos.', this)">Sim, manuais e rotinas são autônomos.</button>
-              <button class="option-btn" onclick="selectOption(3, 'Funciona com falhas de padrão e retrabalho.', this)">Funciona com falhas de padrão e retrabalho.</button>
-              <button class="option-btn" onclick="selectOption(3, 'Não, tudo depende da minha presença.', this)">Não, tudo depende da minha presença.</button>
+              <button type="button" class="option-btn" onclick="selectOption(3, 'Sim, processos e rotinas funcionam com autonomia.', this)">Sim, processos e rotinas funcionam com autonomia.</button>
+              <button type="button" class="option-btn" onclick="selectOption(3, 'Funciona, mas com oscilações de padrão e retrabalho.', this)">Funciona, mas com oscilações de padrão e retrabalho.</button>
+              <button type="button" class="option-btn" onclick="selectOption(3, 'Ainda depende bastante da minha presença no dia a dia.', this)">Ainda depende bastante da minha presença no dia a dia.</button>
             </div>
           </div>
 
-          <button class="btn" id="btnFinishAudit" style="width: 100%; display: none; margin-top: 14px; padding: 13px;">
-            Gerar Diagnóstico Operacional
+          <button type="button" class="btn" id="btnFinishAudit" style="width: 100%; display: none; margin-top: 14px; padding: 14px;">
+            Concluir Diagnóstico Gratuito
           </button>
         </div>
 
         <!-- Fase 5: Conclusão e Envio para o WhatsApp -->
         <div class="final-wa-box" id="finalWaBox">
-          <h4>Diagnóstico Estratégico Compilado</h4>
+          <h4>Diagnóstico Inicial Concluído</h4>
           <p>
-            Análise concluída com sucesso. Os dados de visibilidade de IA e maturidade operacional estão prontos para envio.
+            Seu resumo de visibilidade local e rotina operacional está pronto. Toque abaixo para enviar no WhatsApp e receber nossa leitura técnica personalizada.
           </p>
-          <a href="#" class="btn-wa-finish" id="waFinalLink" target="_blank" rel="noopener noreferrer">
+          <a href="#" class="btn-wa-finish" id="waFinalLink" target="_blank" rel="noopener noreferrer" data-track="Scanner_Final_WhatsApp">
             Receber Devolutiva no WhatsApp
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
@@ -1550,9 +1668,9 @@
   <section class="deliverables-section">
     <div class="container">
       <div class="section-title-wrap reveal">
-        <span class="section-tag">Engenharia de Mídia</span>
-        <h2>Tráfego Pago Alinhado ao Chão de Loja</h2>
-        <p>Mídia digital tratada com responsabilidade financeira, respeitando a capacidade da equipe e o DRE da empresa.</p>
+        <span class="section-tag">Engenharia de Mídia Local</span>
+        <h2>Atração Digital Alinhada ao Chão de Loja</h2>
+        <p>Visibilidade tratada com responsabilidade financeira, respeitando o ritmo da equipe e a margem real da empresa.</p>
       </div>
 
       <div class="cards-grid">
@@ -1560,15 +1678,15 @@
           <div>
             <span class="card-badge">Filtro Geográfico</span>
             <h3>Meta Ads Regional</h3>
-            <p>Anúncios no Instagram e Facebook calibrados para o raio de entrega ou fluxo de loja física, combinados com vídeos de autoridade roteirizados para atrair o público de maior ticket médio — sem exigir que você vire influenciador.</p>
+            <p>Anúncios no Instagram e Facebook calibrados para o raio real de atuação da sua loja no ABC, combinados com conteúdos claros de autoridade — sem exigir que você viva refém de gravar vídeos todos os dias.</p>
           </div>
         </div>
 
         <div class="delivery-card reveal delay-1">
           <div>
             <span class="card-badge">Intenção Imediata</span>
-            <h3>Google Ads & Maps</h3>
-            <p>Captura da demanda de quem já está decidindo onde comprar agora, somada à orquestração ativa semanal do Google Meu Negócio e arquitetura semântica (GEO) para destaque em mapas e buscas por IA.</p>
+            <h3>Google Maps &amp; Buscas por IA</h3>
+            <p>Captura da demanda de quem já está decidindo onde ir agora, somada à ficha completa no Google Maps e à estrutura de dados no site (GEO) para recomendações no ChatGPT e Gemini.</p>
           </div>
         </div>
 
@@ -1576,7 +1694,7 @@
           <div>
             <span class="card-badge">Gestão de Caixa</span>
             <h3>Mídia por Margem</h3>
-            <p>Tráfego pago não faz milagre sozinho. Trabalhamos com ciclos de testes e otimização quinzenal para maturação real, alinhando cada real investido ao lucro líquido e à capacidade da sua equipe.</p>
+            <p>Tráfego pago entrega resultado consistente quando caminha junto com os números. Trabalhamos em ciclos quinzenais de testes e otimização, alinhando cada real investido ao lucro líquido e à capacidade da equipe.</p>
           </div>
         </div>
       </div>
@@ -1587,9 +1705,9 @@
   <section class="pricing-section" id="investimento">
     <div class="container">
       <div class="pricing-header reveal">
-        <span class="section-tag" style="background: rgba(255,255,255,0.1); color: #FFFFFF;">Formatos & Investimento</span>
-        <h2>Quanto custa rodar anúncios com método?</h2>
-        <p>Escolha entre começar apenas pela gestão focada de tráfego pago ou estruturar toda a sua presença em buscas, mapas e Inteligência Artificial.</p>
+        <span class="section-tag section-tag-dark">Formatos &amp; Investimento</span>
+        <h2>Quanto custa estruturar seus anúncios com método?</h2>
+        <p>Escolha entre iniciar pela gestão focada de tráfego pago ou estruturar toda a sua presença em buscas locais, Google Maps e Inteligência Artificial.</p>
       </div>
 
       <div class="pricing-grid">
@@ -1601,20 +1719,20 @@
             <div class="price-value-wrap">
               <span class="price-prefix">Planos a partir de</span>
               <div class="price-amount">R$ <span>700,00</span> /mês</div>
-              <span class="price-subnote">Honorários de gestão • Verba de anúncios investida diretamente nas plataformas</span>
+              <span class="price-subnote">Honorários de gestão • Verba de anúncios paga diretamente às plataformas</span>
             </div>
             <ul class="price-list">
               <li>Gestão ativa de até 3 campanhas simultâneas (Meta Ads ou Google Ads).</li>
-              <li>Campanhas desenhadas para atrair fluxo ao ponto físico ou vendas no canal digital.</li>
+              <li>Campanhas desenhadas para atrair fluxo ao ponto físico ou contatos qualificados.</li>
               <li>Segmentação por raio local, perfil comprador e itens de maior margem.</li>
-              <li>Ciclos quinzenais de testes e otimização focados em retorno no caixa.</li>
+              <li>Ciclos quinzenais de testes e otimização orientados pelo retorno no caixa.</li>
             </ul>
             <p class="price-scope-note">
               <strong>Escopo transparente:</strong> plano focado estritamente em gestão de tráfego pago. Não inclui SEO/GEO nem gestão ou otimização de redes sociais.
             </p>
           </div>
-          <a href="https://wa.me/5511966699449?text=Ol%C3%A1,%20quero%20avaliar%20a%20gest%C3%A3o%20de%20tr%C3%A1fego%20pago%20a%20partir%20de%20R%24%20700%20(at%C3%A9%203%20campanhas)%20para%20o%20meu%20neg%C3%B3cio." class="btn" style="width: 100%;" target="_blank" rel="noopener noreferrer" onclick="if(typeof fbq === 'function') fbq('track', 'Lead', { content_name: 'Trafego_Plano_Entrada_700' });">
-            Avaliar Tráfego para Minha Loja
+          <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20quero%20avaliar%20a%20gest%C3%A3o%20de%20tr%C3%A1fego%20pago%20a%20partir%20de%20R%24%20700%20(at%C3%A9%203%20campanhas)%20para%20o%20meu%20neg%C3%B3cio." class="btn" style="width: 100%;" target="_blank" rel="noopener noreferrer" data-track="Trafego_Plano_Entrada_700">
+            Avaliar Tráfego para Meu Negócio
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
         </div>
@@ -1622,22 +1740,22 @@
         <!-- Plano Completo: Tráfego + GEO (IA) & Google Ativo -->
         <div class="price-card reveal delay-1">
           <div>
-            <span class="price-pill">Tráfego + IA Search (GEO)</span>
-            <h3>Tração Digital & Autoridade</h3>
+            <span class="price-pill">Tráfego + Google Maps &amp; IA</span>
+            <h3>Tração Digital &amp; Autoridade</h3>
             <div class="price-value-wrap">
               <span class="price-prefix">Dimensionamento sob medida</span>
               <div class="price-amount">Sob <span>Diagnóstico</span></div>
-              <span class="price-subnote">Para negócios que querem unir anúncios, Google ativo, IA e conteúdo de autoridade</span>
+              <span class="price-subnote">Para negócios que querem unir anúncios, Google Maps, IA e posicionamento</span>
             </div>
             <ul class="price-list">
               <li>Gestão completa de tráfego pago regional calibrada pela Curva ABC.</li>
-              <li>Orquestração semanal do Google Meu Negócio para domínio em buscas locais.</li>
-              <li>Arquitetura semântica (GEO) para recomendação orgânica em ChatGPT e Gemini.</li>
-              <li>Roteirização de vídeos de autoridade e artes estratégicas sob demanda.</li>
-              <li>Integração com a frente de Operação & Margem para sustentar o crescimento.</li>
+              <li>Organização contínua do Perfil da Empresa no Google Maps para buscas locais.</li>
+              <li>Arquitetura de dados (GEO) para recomendação orgânica no ChatGPT e Gemini.</li>
+              <li>Direcionamento de conteúdos de autoridade no tom da marca.</li>
+              <li>Integração com a frente de Operação &amp; Margem para sustentar o crescimento.</li>
             </ul>
           </div>
-          <a href="https://wa.me/5511966699449?text=Ol%C3%A1,%20gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20para%20o%20plano%20completo%20de%20Tr%C3%A1fego%20%2B%20IA%20(GEO)%20e%20Google%20ativo." class="btn-light" target="_blank" rel="noopener noreferrer" onclick="if(typeof fbq === 'function') fbq('track', 'Lead', { content_name: 'Trafego_GEO_Plano_Completo' });">
+          <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20para%20o%20plano%20completo%20de%20Tr%C3%A1fego%20%2B%20Google%20Maps%20e%20IA." class="btn-light" target="_blank" rel="noopener noreferrer" data-track="Trafego_GEO_Plano_Completo">
             Solicitar Proposta Completa
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
@@ -1650,16 +1768,21 @@
     </div>
   </section>
 
-  <!-- CTA Final Direto para o WhatsApp -->
+  <!-- CTA Final (Bloco Terracota Editorial) -->
   <section class="cta-final-section">
     <div class="container">
       <div class="cta-final-box reveal">
-        <h2>Cansado de investir em marketing sem ver o retorno sobrar no caixa?</h2>
-        <p>Converse diretamente com nossa consultoria no WhatsApp para avaliar as campanhas, a margem e o potencial de tração do seu comércio.</p>
-        <a href="https://wa.me/5511966699449?text=Ol%C3%A1,%20gostaria%20de%20conversar%20sobre%20a%20gest%C3%A3o%20de%20tr%C3%A1fego%20e%20ativos%20digitais%20do%20meu%20com%C3%A9rcio." class="btn" target="_blank" rel="noopener noreferrer">
-          Conversar Diretamente no WhatsApp
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
+        <h2>Vamos estruturar sua visibilidade local com calma e método?</h2>
+        <p>Faça o diagnóstico de 1 minuto ou converse diretamente conosco no WhatsApp para olhar o potencial de busca, margem e atração do seu negócio.</p>
+        <div class="cta-final-actions">
+          <a href="#scanner" class="btn-light">
+            Fazer Diagnóstico Gratuito (1 min)
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20de%20Google%20Maps%20e%20IA%20da%20Ardor%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20neg%C3%B3cio." class="btn-light btn-light-outline" target="_blank" rel="noopener noreferrer" data-track="FooterCTA_WhatsApp_IA">
+            Conversar no WhatsApp
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -1681,15 +1804,15 @@
           <span class="drawer-arrow">→</span>
         </a>
         <a href="operacao-e-margem.html" class="drawer-link">
-          <span>Operação & Margem</span>
+          <span>Operação &amp; Margem</span>
           <span class="drawer-arrow">→</span>
         </a>
-        <a href="ativos-digitais-e-ia.html" class="drawer-link" style="background: rgba(255, 255, 255, 0.9); border-color: var(--terracotta);">
-          <span>Tráfego & IA Search</span>
+        <a href="ativos-digitais-e-ia.html" class="drawer-link active">
+          <span>Google Maps, Tráfego &amp; IA</span>
           <span class="drawer-arrow">✓</span>
         </a>
         <a href="experiencia-de-salao.html" class="drawer-link">
-          <span>Vendas Presenciais & Retenção</span>
+          <span>Vendas Presenciais &amp; Retenção</span>
           <span class="drawer-arrow">→</span>
         </a>
         <a href="sobre.html" class="drawer-link">
@@ -1700,7 +1823,7 @@
 
       <div class="drawer-footer">
         <a href="#scanner" class="btn drawer-btn-cta" onclick="closeDrawer()">
-          Fazer Diagnóstico de IA
+          Fazer Diagnóstico (1 min)
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
       </div>
@@ -1708,18 +1831,25 @@
   </div>
 
   <!-- Botão Flutuante do WhatsApp -->
-  <a href="https://wa.me/5511966699449?text=Ol%C3%A1,%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20Ardor." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco no WhatsApp" title="Fale conosco no WhatsApp"><svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
+  <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ardor%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco no WhatsApp" title="Fale conosco no WhatsApp" data-track="Float_WhatsApp_IA"><svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
 
   <!-- Rodapé -->
   <footer>
     <div class="container">
       <div class="social-links">
-        <a href="https://instagram.com/ardorgestao" class="social-icon-btn" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.instagram.com/ardorgestao/" class="social-icon-btn" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
           @ardorgestao
         </a>
+        <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ardor." class="social-icon-btn" target="_blank" rel="noopener noreferrer" data-track="Footer_WhatsApp_IA">
+          (11) 96669-9449
+        </a>
       </div>
-      <div>© 2026 Ardor Gestão e Negócios. Todos os direitos reservados.</div>
+      <div class="footer-region">São Caetano do Sul, Santo André, São Bernardo do Campo e todo o ABC Paulista</div>
+      <div class="footer-meta">
+        <span>© 2026 Ardor Gestão e Negócios. Todos os direitos reservados.</span>
+        <a href="privacidade.html">Política de Privacidade</a>
+      </div>
     </div>
   </footer>
 
@@ -1749,32 +1879,53 @@
       window.closeDrawer = function() {
         drawer.classList.remove('is-open');
         document.body.style.overflow = '';
-      }
+      };
 
       if (openBtn) openBtn.addEventListener('click', openDrawer);
-      if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
+      if (closeBtn) closeBtn.addEventListener('click', window.closeDrawer);
       if (drawer) {
         drawer.addEventListener('click', function(e) {
-          if (e.target === drawer) closeDrawer();
+          if (e.target === drawer) window.closeDrawer();
         });
       }
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && drawer && drawer.classList.contains('is-open')) {
+          window.closeDrawer();
+        }
+      });
+
+      // Rastreamento unificado de cliques para WhatsApp (Meta Pixel -> Contact)
+      document.addEventListener('click', function(e) {
+        const waLink = e.target.closest('a[href*="wa.me"]');
+        if (waLink && typeof fbq === 'function') {
+          fbq('track', 'Contact', {
+            content_name: waLink.getAttribute('data-track') || 'WhatsApp_IA'
+          });
+        }
+      });
     });
 
     (function() {
       const logo = document.getElementById('ardorLogo');
       if (logo) {
-        logo.addEventListener('click', function(e) {
+        const goHome = function(e) {
           e.preventDefault();
           window.location.href = 'index.html';
+        };
+        logo.addEventListener('click', goHome);
+        logo.addEventListener('keydown', function(e) {
+          if (e.key === 'Enter' || e.key === ' ') goHome(e);
         });
       }
 
       function onScroll() {
         const pos = window.pageYOffset || document.documentElement.scrollTop || 0;
-        if (pos > 25) {
-          logo.classList.add('scrolled');
-        } else {
-          logo.classList.remove('scrolled');
+        if (logo) {
+          if (pos > 25) {
+            logo.classList.add('scrolled');
+          } else {
+            logo.classList.remove('scrolled');
+          }
         }
       }
 
@@ -1782,7 +1933,7 @@
     })();
 
     /* ========================================================
-       LÓGICA DO SCANNER SEM SALTO DE TELA E COM FLUXO SUAVE
+       LÓGICA DO SCANNER DE VISIBILIDADE & IA (1 MINUTO)
        ======================================================== */
     let auditData = {
       bizName: '',
@@ -1807,9 +1958,9 @@
     const waFinalLink = document.getElementById('waFinalLink');
 
     const globalBrands = [
-      'mcdonalds', 'mc donalds', 'mcdonald\'s', 'zara', 'nike', 'adidas', 
-      'burger king', 'starbucks', 'apple', 'coca cola', 'cocacola', 
-      'subway', 'outback', 'dominos', 'domino\'s', 'habibs', 'habib\'s'
+      'mcdonalds', 'mc donalds', "mcdonald's", 'zara', 'nike', 'adidas',
+      'burger king', 'starbucks', 'apple', 'coca cola', 'cocacola',
+      'subway', 'outback', 'dominos', "domino's", 'habibs', "habib's"
     ];
 
     if (businessNameInput && startScanBtn) {
@@ -1829,7 +1980,9 @@
           return;
         }
 
-        if (typeof fbq === 'function') fbq('track', 'ViewContent', { content_name: 'Scanner_GEO_Iniciado' });
+        if (typeof fbq === 'function') {
+          fbq('track', 'ViewContent', { content_name: 'Scanner_GEO_Iniciado' });
+        }
 
         auditData.bizName = val;
         const normalized = val.toLowerCase();
@@ -1843,6 +1996,8 @@
         }
 
         scannerPhaseInput.style.display = 'none';
+        progressBarFill.style.width = '0%';
+        progressStatusText.textContent = 'Verificando sinais de presença no Google Maps...';
         scannerProgressBox.style.display = 'block';
 
         let progress = 0;
@@ -1851,11 +2006,11 @@
           progressBarFill.style.width = progress + '%';
 
           if (progress === 25) {
-            progressStatusText.textContent = 'Verificando presença no ecossistema Google Maps...';
+            progressStatusText.textContent = 'Verificando sinais de presença no Google Maps...';
           } else if (progress === 50) {
-            progressStatusText.textContent = 'Consultando indexação semântica em motores generativos (ChatGPT, Gemini)...';
+            progressStatusText.textContent = 'Mapeando critérios técnicos para buscas em IA (ChatGPT, Gemini)...';
           } else if (progress === 75) {
-            progressStatusText.textContent = 'Avaliando consistência cadastral e autoridade regional...';
+            progressStatusText.textContent = 'Avaliando consistência regional no ABC Paulista...';
           } else if (progress >= 100) {
             clearInterval(interval);
             setTimeout(() => {
@@ -1864,19 +2019,19 @@
 
               if (auditData.brandType === 'global') {
                 resultStatusBadge.className = 'result-badge-status success';
-                resultStatusBadge.textContent = '✓ Status: Domínio Algorítmico & Escala Global';
-                resultDetailText.textContent = 'Marca de escala global com autoridade semântica máxima em todas as plataformas de IA. Grandes redes possuem departamentos inteiros para isso. É exatamente contra essa hegemonia que o comércio local precisa se organizar regionalmente.';
-                btnGoToQuestions.textContent = 'Testar Meu Negócio Local →';
+                resultStatusBadge.textContent = '✓ Status: Rede Global com Base Consolidada';
+                resultDetailText.textContent = 'Grandes redes contam com equipes dedicadas para manter ficha, site e dados estruturados. Para o negócio local no ABC, a boa notícia é que esse critério é técnico e totalmente estruturável na sua região.';
+                btnGoToQuestions.textContent = 'Consultar Meu Negócio Local →';
               } else if (auditData.brandType === 'optimized') {
                 resultStatusBadge.className = 'result-badge-status success';
-                resultStatusBadge.textContent = '✓ Status: Autoridade Semântica & Presença em IA Reconhecidas';
-                resultDetailText.textContent = 'A sua marca possui presença relevante e dados semânticos alinhados para recomendação. O próximo degrau não é apenas visibilidade: é garantir que essa tração digital se converta em máxima margem de lucro líquido e blindagem de custos operacionais no chão de loja.';
-                btnGoToQuestions.textContent = 'Auditar Potencial de Lucro Líquido →';
+                resultStatusBadge.textContent = '✓ Status: Base Técnica & Presença em IA Estruturadas';
+                resultDetailText.textContent = 'Sua marca já conta com sinais sólidos de presença local e leitura semântica. O próximo passo é conectar essa visibilidade à clareza de margem líquida e rotinas leves no chão de loja.';
+                btnGoToQuestions.textContent = 'Avaliar Margem & Rotina (3 perguntas) →';
               } else {
-                resultStatusBadge.className = 'result-badge-status warning';
-                resultStatusBadge.textContent = '⚠️ Status: Presença Básica Detectada / Vulnerabilidade em Motores de IA';
-                resultDetailText.textContent = 'O seu comércio possui cadastro tradicional, mas ainda não possui a arquitetura semântica exigida pelos assistentes de Inteligência Artificial (ChatGPT, Gemini e Perplexity). Sem dados estruturados, as IAs priorizam concorrentes na sua região ao responderem onde comer ou comprar.';
-                btnGoToQuestions.textContent = 'Continuar Diagnóstico de 3 Etapas →';
+                resultStatusBadge.className = 'result-badge-status opportunity';
+                resultStatusBadge.textContent = '• Oportunidade: Estrutura Técnica para Google Maps & IA';
+                resultDetailText.textContent = 'A maioria dos bons negócios locais possui apenas o cadastro básico no Google, sem a estrutura de dados que ChatGPT, Gemini e Google Maps leem hoje para recomendar onde ir. Organizando essa base técnica, sua empresa ganha destaque com serenidade e constância.';
+                btnGoToQuestions.textContent = 'Continuar Diagnóstico (3 perguntas) →';
               }
 
               scannerResultBox.style.display = 'block';
@@ -1891,6 +2046,9 @@
         if (auditData.brandType === 'global') {
           scannerResultBox.style.display = 'none';
           businessNameInput.value = '';
+          auditData.answers = { 1: '', 2: '', 3: '' };
+          document.querySelectorAll('.option-btn').forEach(btn => btn.classList.remove('selected'));
+          btnFinishAudit.style.display = 'none';
           scannerPhaseInput.style.display = 'block';
           businessNameInput.focus();
           return;
@@ -1903,7 +2061,7 @@
 
     function selectOption(questionNum, text, el) {
       auditData.answers[questionNum] = text;
-      
+
       const parent = el.parentElement;
       parent.querySelectorAll('.option-btn').forEach(btn => btn.classList.remove('selected'));
       el.classList.add('selected');
@@ -1915,30 +2073,28 @@
 
     if (btnFinishAudit) {
       btnFinishAudit.addEventListener('click', function() {
+        if (typeof fbq === 'function') {
+          fbq('track', 'Lead', { content_name: 'Diagnostico_1min_Concluido' });
+        }
+
         questionsBox.style.display = 'none';
         finalWaBox.style.display = 'block';
 
-        const statusResumo = auditData.brandType === 'optimized' 
-          ? 'Autoridade e IA reconhecidas (Foco em expansão de margem)' 
-          : 'Presença tradicional (Necessita de estruturação GEO para IAs)';
+        const statusResumo = auditData.brandType === 'optimized'
+          ? 'Base técnica estruturada (Foco em margem e rotina)'
+          : 'Oportunidade de estruturação para Google Maps e buscas por IA';
 
         const waMsg = encodeURIComponent(
-          `Olá, acabei de realizar o diagnóstico inicial no site da Ardor para o meu comércio:\n\n` +
+          `Olá, acabei de fazer o Diagnóstico Gratuito de 1 minuto no site da Ardor:\n\n` +
           `*Empresa:* ${auditData.bizName}\n` +
-          `*Status Digital Inicial:* ${statusResumo}\n` +
-          `*1. Controle de Margem/CMV:* ${auditData.answers[1]}\n` +
-          `*2. Demanda e Fluxo de Clientes:* ${auditData.answers[2]}\n` +
-          `*3. Autonomia da Equipe:* ${auditData.answers[3]}\n\n` +
-          `Gostaria de agendar uma conversa para entender como a Ardor pode estruturar a operação e a margem da minha empresa.`
+          `*Leitura Inicial:* ${statusResumo}\n` +
+          `*1. Margem e CMV:* ${auditData.answers[1]}\n` +
+          `*2. Fluxo de Clientes:* ${auditData.answers[2]}\n` +
+          `*3. Rotina e Equipe:* ${auditData.answers[3]}\n\n` +
+          `Gostaria de receber a devolutiva e conversar com calma sobre o meu negócio.`
         );
 
         waFinalLink.href = `https://wa.me/5511966699449?text=${waMsg}`;
-      });
-    }
-
-    if (waFinalLink) {
-      waFinalLink.addEventListener('click', function() {
-        if (typeof fbq === 'function') fbq('track', 'Lead', { content_name: 'Diagnostico_Ardor_WhatsApp' });
       });
     }
   </script>
