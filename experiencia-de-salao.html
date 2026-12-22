@@ -20,14 +20,16 @@
   <!-- End Meta Pixel Code -->
 
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Vendas Presenciais & Retenção | Ardor Gestão</title>
 
-  <meta name="description" content="Reduza o churn silencioso e aumente a recorrência no seu ponto físico com games interativos no PDV, treinamento modular de equipe e campanhas locais de fluxo.">
+  <meta name="description" content="Aumente a recorrência no seu ponto físico no ABC Paulista com atendimento treinado, gestão de mix, campanhas regionais e experiências interativas no PDV.">
   <link rel="canonical" href="https://www.ardorgestao.com/experiencia-de-salao.html">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Ardor Gestão e Negócios">
   <meta property="og:title" content="Vendas Presenciais & Retenção | Ardor Gestão">
-  <meta property="og:description" content="Simule o churn silencioso da sua loja e descubra como games no ponto de venda, treinamento comercial e gestão de mix fazem o cliente voltar.">
+  <meta property="og:description" content="Simule o potencial de recorrência do seu ponto físico e descubra como atendimento consultivo, gestão de mix e games no PDV fazem o cliente voltar.">
   <meta property="og:url" content="https://www.ardorgestao.com/experiencia-de-salao.html">
   <meta property="og:image" content="https://www.ardorgestao.com/assets/hero.jpg">
 
@@ -35,24 +37,34 @@
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Vendas Presenciais & Retenção (Anti-Churn)",
+    "name": "Vendas Presenciais & Retenção",
     "serviceType": "Consultoria de Experiência no Ponto de Venda e Retenção de Clientes",
     "url": "https://www.ardorgestao.com/experiencia-de-salao.html",
-    "description": "Estratégias presenciais e digitais para redução de churn no comércio físico: gamificação interativa no PDV, treinamento modular de atendimento consultivo e gestão de mix recorrente.",
+    "description": "Estratégias presenciais e digitais para elevar a recorrência e o ticket médio no comércio físico no ABC Paulista: gamificação interativa no PDV, treinamento modular de equipe e gestão de mix.",
     "provider": {
-      "@type": "ProfessionalService",
-      "name": "Ardor Gestão e Negócios Empresariais",
-      "url": "https://www.ardorgestao.com/"
+      "@type": ["ProfessionalService", "LocalBusiness"],
+      "@id": "https://www.ardorgestao.com/#organization",
+      "name": "Ardor Gestão e Negócios",
+      "url": "https://www.ardorgestao.com/",
+      "telephone": "+55-11-96669-9449"
     },
-    "areaServed": "Grande ABC e São Paulo, SP"
+    "areaServed": [
+      { "@type": "AdministrativeArea", "name": "ABC Paulista" },
+      { "@type": "City", "name": "São Caetano do Sul" },
+      { "@type": "City", "name": "Santo André" },
+      { "@type": "City", "name": "São Bernardo do Campo" },
+      { "@type": "City", "name": "Diadema" },
+      { "@type": "City", "name": "Mauá" },
+      { "@type": "City", "name": "São Paulo" }
+    ]
   }
   </script>
-  
+
   <link rel="icon" type="image/png" href="assets/favicon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@1,300;1,400&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -60,20 +72,19 @@
       --card-bg: #FFFFFF;
       --dark-surface: #151311;
       --dark-card: #1F1B17;
-      --terracotta: #bb5928;
-      --terracotta-hover: #9c481e;
-      --terracotta-soft: rgba(187, 89, 40, 0.08);
-      --terracotta-glow: rgba(187, 89, 40, 0.28);
-      --amber-gold: #c9882b;
-      --amber-soft: rgba(201, 136, 43, 0.12);
-      --text-main: #1D1A17;
+      --terracotta: #9A3D17;
+      --terracotta-hover: #8C3312;
+      --terracotta-light: #E29B78;
+      --terracotta-soft: rgba(154, 61, 23, 0.08);
+      --terracotta-glow: rgba(154, 61, 23, 0.24);
+      --text-main: #151311;
       --text-muted: #5E5852;
-      --text-light-muted: #9E968E;
+      --text-light-muted: #C4BDB5;
       --border: #E6E1D7;
       --border-dark: #D1C9B8;
-      --shadow-sm: 0 4px 18px rgba(35, 25, 18, 0.04);
-      --shadow-md: 0 12px 34px rgba(35, 25, 18, 0.07);
-      --shadow-xl: 0 24px 50px rgba(35, 25, 18, 0.12);
+      --shadow-sm: 0 4px 18px rgba(21, 19, 17, 0.04);
+      --shadow-md: 0 12px 34px rgba(21, 19, 17, 0.07);
+      --shadow-xl: 0 24px 50px rgba(21, 19, 17, 0.12);
     }
 
     * {
@@ -90,7 +101,7 @@
       color: var(--text-main);
       font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
       font-weight: 400;
-      line-height: 1.6;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
       scroll-behavior: smooth;
@@ -150,7 +161,7 @@
       width: auto;
       display: block;
       pointer-events: none;
-      filter: drop-shadow(0 4px 14px rgba(187, 89, 40, 0.22));
+      filter: drop-shadow(0 4px 14px rgba(154, 61, 23, 0.18));
     }
 
     /* Topo / Menu Desktop */
@@ -203,14 +214,14 @@
 
     .nav-link-cta:hover {
       background: var(--terracotta) !important;
-      color: #FFFFFF !important;
+      color: #F8F6F2 !important;
       transform: translateY(-1px);
     }
 
     .mobile-menu-btn {
       display: none;
       background: #FFFFFF;
-      border: 1px solid var(--border);
+      border: 1.5px solid var(--border);
       width: 44px;
       height: 44px;
       border-radius: 50%;
@@ -234,9 +245,9 @@
       left: 0;
       width: 100%;
       height: 100vh;
-      background: rgba(21, 19, 17, 0.25);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
+      background: rgba(21, 19, 17, 0.35);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       z-index: 2147483646;
       opacity: 0;
       pointer-events: none;
@@ -244,7 +255,7 @@
       display: flex;
       align-items: flex-start;
       justify-content: flex-end;
-      padding: 16px;
+      padding: 18px 24px;
     }
 
     .mobile-drawer.is-open {
@@ -254,15 +265,15 @@
 
     .mobile-glass-card {
       width: 100%;
-      max-width: 320px;
-      margin-top: 64px;
-      background: rgba(255, 255, 255, 0.72);
+      max-width: 330px;
+      margin-top: 60px;
+      background: rgba(255, 255, 255, 0.82);
       backdrop-filter: blur(24px) saturate(180%);
       -webkit-backdrop-filter: blur(24px) saturate(180%);
-      border: 1px solid rgba(255, 255, 255, 0.65);
-      box-shadow: 0 16px 40px rgba(35, 25, 18, 0.16), inset 0 1px 1px rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      box-shadow: 0 20px 48px rgba(21, 19, 17, 0.18), inset 0 1px 1px rgba(255, 255, 255, 0.95);
       border-radius: 24px;
-      padding: 20px 18px;
+      padding: 22px 20px;
       display: flex;
       flex-direction: column;
       gap: 14px;
@@ -282,7 +293,7 @@
       justify-content: space-between;
       align-items: center;
       padding-bottom: 12px;
-      border-bottom: 1px solid rgba(230, 225, 215, 0.5);
+      border-bottom: 1px solid rgba(230, 225, 215, 0.6);
     }
 
     .drawer-header-info {
@@ -291,7 +302,7 @@
     }
 
     .drawer-title {
-      font-size: 0.92rem;
+      font-size: 0.94rem;
       font-weight: 900;
       letter-spacing: -0.2px;
       color: var(--text-main);
@@ -299,15 +310,15 @@
 
     .drawer-subtitle {
       font-size: 0.68rem;
-      font-weight: 700;
+      font-weight: 800;
       color: var(--terracotta);
-      letter-spacing: 0.4px;
+      letter-spacing: 0.6px;
       text-transform: uppercase;
     }
 
     .drawer-close-btn {
-      width: 30px;
-      height: 30px;
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
       background: rgba(0, 0, 0, 0.04);
       border: 1px solid rgba(0, 0, 0, 0.05);
@@ -316,12 +327,11 @@
       justify-content: center;
       color: var(--text-muted);
       cursor: pointer;
-      font-size: 0.85rem;
+      font-size: 0.90rem;
       transition: all 0.2s ease;
     }
 
-    .drawer-close-btn:active {
-      transform: scale(0.9);
+    .drawer-close-btn:hover {
       background: var(--terracotta-soft);
       color: var(--terracotta);
     }
@@ -336,27 +346,28 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 12px 14px;
-      background: rgba(255, 255, 255, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.7);
+      padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.60);
+      border: 1px solid rgba(255, 255, 255, 0.75);
       border-radius: 14px;
       text-decoration: none;
       color: var(--text-main);
       font-weight: 700;
       font-size: 0.88rem;
       transition: all 0.2s ease;
-      box-shadow: 0 2px 8px rgba(35, 25, 18, 0.02);
+      box-shadow: 0 2px 6px rgba(21, 19, 17, 0.02);
     }
 
-    .drawer-link:active {
-      transform: scale(0.98);
-      background: rgba(255, 255, 255, 0.9);
+    .drawer-link:hover,
+    .drawer-link.active {
+      background: rgba(255, 255, 255, 0.95);
       border-color: var(--terracotta);
+      color: var(--terracotta);
     }
 
     .drawer-arrow {
       color: var(--terracotta);
-      font-size: 0.86rem;
+      font-size: 0.88rem;
       font-weight: 900;
     }
 
@@ -368,8 +379,8 @@
       width: 100%;
       padding: 13px 18px;
       font-size: 0.86rem;
-      border-radius: 12px;
-      box-shadow: 0 6px 18px rgba(187, 89, 40, 0.28);
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(154, 61, 23, 0.28);
     }
 
     /* Botões */
@@ -380,17 +391,17 @@
       justify-content: center;
       gap: 10px;
       background: var(--terracotta);
-      color: #FFFFFF;
-      padding: 16px 32px;
+      color: #F8F6F2;
+      padding: 16px 30px;
       border-radius: 8px;
       text-decoration: none;
       font-weight: 700;
       font-size: 0.92rem;
-      letter-spacing: 0.3px;
+      letter-spacing: 0.2px;
       overflow: hidden;
       transition: all 0.25s ease;
-      box-shadow: 0 6px 20px rgba(187, 89, 40, 0.35);
-      border: none;
+      box-shadow: 0 6px 20px rgba(154, 61, 23, 0.30);
+      border: 1.5px solid var(--terracotta);
       cursor: pointer;
     }
 
@@ -401,7 +412,7 @@
       left: -120%;
       width: 60%;
       height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.30), transparent);
       transform: skewX(-25deg);
       transition: left 0.75s ease;
     }
@@ -412,8 +423,9 @@
 
     .btn:hover {
       background: var(--terracotta-hover);
+      border-color: var(--terracotta-hover);
       transform: translateY(-2px);
-      box-shadow: 0 10px 26px rgba(187, 89, 40, 0.45);
+      box-shadow: 0 10px 26px rgba(154, 61, 23, 0.40);
     }
 
     .btn-ghost {
@@ -424,7 +436,7 @@
       background: #FFFFFF;
       color: var(--text-main);
       border: 1.5px solid var(--border-dark);
-      padding: 15px 26px;
+      padding: 15px 24px;
       border-radius: 8px;
       text-decoration: none;
       font-weight: 700;
@@ -446,11 +458,17 @@
       font-weight: 800;
       letter-spacing: 1.2px;
       text-transform: uppercase;
-      color: var(--amber-gold);
-      background: var(--amber-soft);
-      padding: 4px 12px;
+      color: var(--terracotta);
+      background: var(--terracotta-soft);
+      padding: 5px 12px;
       border-radius: 4px;
       margin-bottom: 14px;
+    }
+
+    .section-tag-dark {
+      color: var(--terracotta-light);
+      background: rgba(226, 155, 120, 0.14);
+      border: 1px solid rgba(226, 155, 120, 0.28);
     }
 
     .section-title-wrap {
@@ -474,7 +492,7 @@
     }
 
     /* ========================================================
-       HERO + SIMULADOR INTERATIVO DE CHURN SILENCIOSO
+       HERO + SIMULADOR INTERATIVO DE RECORRÊNCIA / CHURN
        ======================================================== */
     .ret-hero {
       padding: 55px 0 65px;
@@ -511,12 +529,12 @@
       align-items: center;
     }
 
-    /* Simulador de Churn */
+    /* Simulador de Recorrência */
     .churn-sim-card {
-      background: linear-gradient(180deg, #1B1714 0%, #110F0E 100%);
-      color: #FFFFFF;
+      background: linear-gradient(180deg, #1B1714 0%, #151311 100%);
+      color: #F8F6F2;
       border-radius: 22px;
-      padding: 26px 24px;
+      padding: 28px 24px;
       border: 1px solid rgba(255, 255, 255, 0.12);
       box-shadow: var(--shadow-xl);
     }
@@ -526,7 +544,7 @@
       font-weight: 800;
       letter-spacing: 1.2px;
       text-transform: uppercase;
-      color: var(--amber-gold);
+      color: var(--terracotta-light);
       display: block;
       margin-bottom: 6px;
     }
@@ -536,6 +554,7 @@
       font-weight: 900;
       margin-bottom: 6px;
       line-height: 1.3;
+      color: #F8F6F2;
     }
 
     .sim-sub {
@@ -559,9 +578,9 @@
     }
 
     .sim-val-badge {
-      color: #FFFFFF;
-      background: rgba(187, 89, 40, 0.28);
-      border: 1px solid rgba(187, 89, 40, 0.55);
+      color: #F8F6F2;
+      background: rgba(154, 61, 23, 0.35);
+      border: 1px solid rgba(226, 155, 120, 0.45);
       padding: 2px 10px;
       border-radius: 12px;
       font-size: 0.80rem;
@@ -570,7 +589,7 @@
 
     .sim-slider {
       width: 100%;
-      accent-color: var(--terracotta);
+      accent-color: var(--terracotta-light);
       cursor: pointer;
       height: 6px;
     }
@@ -586,7 +605,7 @@
 
     .sim-stat-box {
       background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.10);
       border-radius: 12px;
       padding: 12px;
     }
@@ -609,7 +628,7 @@
     .sim-stat-num {
       font-size: 1.25rem;
       font-weight: 900;
-      color: #F87171;
+      color: var(--terracotta-light);
       line-height: 1.15;
     }
 
@@ -618,14 +637,27 @@
     }
 
     .sim-note {
-      font-size: 0.76rem;
+      font-size: 0.78rem;
       color: var(--text-light-muted);
       margin-top: 12px;
       line-height: 1.45;
     }
 
+    .sim-link {
+      display: inline-block;
+      margin-top: 10px;
+      color: var(--terracotta-light);
+      font-size: 0.80rem;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .sim-link:hover {
+      text-decoration: underline;
+    }
+
     /* ========================================================
-       SEÇÃO 2: CHURN NO COMÉRCIO FÍSICO + DADOS DA NOVA GERAÇÃO
+       SEÇÃO 2: CHURN NO COMÉRCIO FÍSICO + DADOS DE COMPORTAMENTO
        ======================================================== */
     .insight-section {
       padding: 80px 0;
@@ -729,7 +761,7 @@
     }
 
     .gen-pills-box {
-      background: linear-gradient(90deg, rgba(187, 89, 40, 0.08), rgba(201, 136, 43, 0.08));
+      background: rgba(154, 61, 23, 0.06);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 18px 22px;
@@ -799,13 +831,13 @@
     .bento-span-6 { grid-column: span 6; }
 
     .bento-card.dark {
-      background: linear-gradient(145deg, #1B1714 0%, #12100E 100%);
-      color: #FFFFFF;
+      background: linear-gradient(145deg, #1B1714 0%, #151311 100%);
+      color: #F8F6F2;
       border-color: rgba(255, 255, 255, 0.12);
     }
 
     .bento-card.dark:hover {
-      border-color: var(--amber-gold);
+      border-color: var(--terracotta-light);
     }
 
     .bento-badge {
@@ -837,7 +869,7 @@
     .bento-card p {
       font-size: 0.90rem;
       color: var(--text-muted);
-      line-height: 1.6;
+      line-height: 1.65;
       margin-bottom: 18px;
     }
 
@@ -858,7 +890,7 @@
       font-size: 0.85rem;
       font-weight: 600;
       color: var(--text-main);
-      line-height: 1.45;
+      line-height: 1.5;
     }
 
     .bento-card.dark .bento-list li {
@@ -878,12 +910,12 @@
     }
 
     /* ========================================================
-       SEÇÃO 4: MOTOR DE FLUXO (DA TELA AO RETORNO) + ESCOPO
+       SEÇÃO 4: CICLO DA TELA AO RETORNO + ESCOPO
        ======================================================== */
     .loop-section {
       padding: 80px 0;
-      background: linear-gradient(180deg, #181513 0%, #110F0E 100%);
-      color: #FFFFFF;
+      background: linear-gradient(180deg, #181513 0%, #151311 100%);
+      color: #F8F6F2;
       border-top: 1px solid rgba(255, 255, 255, 0.08);
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
@@ -899,6 +931,7 @@
       font-weight: 900;
       letter-spacing: -0.5px;
       margin-bottom: 10px;
+      color: #F8F6F2;
     }
 
     .loop-header p {
@@ -924,7 +957,7 @@
     .loop-num {
       font-size: 0.72rem;
       font-weight: 900;
-      color: var(--amber-gold);
+      color: var(--terracotta-light);
       letter-spacing: 1px;
       text-transform: uppercase;
       margin-bottom: 8px;
@@ -935,17 +968,17 @@
       font-size: 1.05rem;
       font-weight: 900;
       margin-bottom: 8px;
-      color: #FFFFFF;
+      color: #F8F6F2;
     }
 
     .loop-step p {
       font-size: 0.84rem;
       color: var(--text-light-muted);
-      line-height: 1.5;
+      line-height: 1.55;
     }
 
     .scope-strip {
-      background: rgba(187, 89, 40, 0.1);
+      background: rgba(154, 61, 23, 0.14);
       border: 1.5px solid var(--terracotta);
       border-radius: 20px;
       padding: 32px 30px;
@@ -974,39 +1007,83 @@
       font-size: 1.45rem;
       font-weight: 900;
       margin-bottom: 8px;
-      color: #FFFFFF;
+      color: #F8F6F2;
     }
 
     .scope-strip-info p {
       font-size: 0.90rem;
       color: #E2DCD5;
-      line-height: 1.55;
+      line-height: 1.6;
     }
 
-    /* CTA Final Limpo */
+    /* CTA Final (Bloco Terracota Editorial Ardor) */
     .cta-final-section {
-      padding: 70px 0;
-      background: #FFFFFF;
+      padding: 74px 0;
+      background: linear-gradient(135deg, #9A3D17 0%, #8C3312 100%);
+      color: #F8F6F2;
       text-align: center;
     }
 
     .cta-final-box {
-      max-width: 660px;
+      max-width: 680px;
       margin: 0 auto;
     }
 
     .cta-final-box h2 {
-      font-size: 2rem;
+      font-size: 2.05rem;
       font-weight: 900;
-      letter-spacing: -0.6px;
-      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+      margin-bottom: 14px;
+      color: #F8F6F2;
     }
 
     .cta-final-box p {
-      font-size: 0.96rem;
-      color: var(--text-muted);
-      margin-bottom: 26px;
-      line-height: 1.6;
+      font-size: 0.98rem;
+      color: rgba(248, 246, 242, 0.90);
+      margin-bottom: 28px;
+      line-height: 1.65;
+    }
+
+    .cta-final-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-light {
+      background: #F8F6F2;
+      color: var(--terracotta);
+      padding: 16px 30px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.92rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1.5px solid #F8F6F2;
+      transition: all 0.2s ease;
+    }
+
+    .btn-light:hover {
+      background: var(--dark-surface);
+      color: #F8F6F2;
+      border-color: var(--dark-surface);
+      transform: translateY(-2px);
+    }
+
+    .btn-light-outline {
+      background: transparent;
+      color: #F8F6F2;
+      border: 1.5px solid rgba(248, 246, 242, 0.65);
+    }
+
+    .btn-light-outline:hover {
+      background: #F8F6F2;
+      color: var(--terracotta);
+      border-color: #F8F6F2;
     }
 
     /* WhatsApp Flutuante */
@@ -1017,8 +1094,8 @@
       z-index: 2147483640;
       background: #25D366;
       color: #FFFFFF;
-      width: 56px;
-      height: 56px;
+      width: 58px;
+      height: 58px;
       border-radius: 50%;
       display: flex;
       align-items: center;
@@ -1033,26 +1110,27 @@
     }
 
     .whatsapp-float svg {
-      width: 30px;
-      height: 30px;
+      width: 32px;
+      height: 32px;
       fill: #FFFFFF;
     }
 
     /* Rodapé */
     footer {
-      padding: 45px 0 65px;
+      padding: 48px 0 85px;
       text-align: center;
-      font-size: 0.82rem;
+      font-size: 0.85rem;
       color: var(--text-muted);
-      background: #FAF8F5;
+      background: var(--bg);
       border-top: 1px solid var(--border);
     }
 
     .social-links {
       display: flex;
       justify-content: center;
+      flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .social-icon-btn {
@@ -1071,7 +1149,7 @@
     }
 
     .social-icon-btn:hover {
-      background: rgba(187, 89, 40, 0.08);
+      background: var(--terracotta-soft);
       transform: translateY(-2px);
     }
 
@@ -1081,26 +1159,46 @@
       fill: currentColor;
     }
 
+    .footer-region {
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .footer-meta {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-top: 8px;
+      font-size: 0.80rem;
+    }
+
+    .footer-meta a {
+      color: var(--text-muted);
+      text-decoration: underline;
+    }
+
     /* Responsivo Mobile */
     @media (max-width: 768px) {
       .container { padding: 0 16px; }
-      
-      .brand-floating { 
-        height: 48px; 
-        top: 14px; 
-        left: 16px; 
+
+      .brand-floating {
+        height: 48px;
+        top: 14px;
+        left: 16px;
       }
       .brand-floating.scrolled {
         opacity: 0.35;
         top: 10px;
         transform: scale(0.82) translate3d(0, 0, 0);
       }
-      .brand-logo-img { 
-        height: 48px; 
+      .brand-logo-img {
+        height: 48px;
       }
 
-      .top-bar { 
-        min-height: 76px; 
+      .top-bar {
+        min-height: 76px;
         padding: 10px 0;
         justify-content: flex-end;
       }
@@ -1126,7 +1224,7 @@
         padding: 24px 0 42px;
       }
       .ret-hero h1 {
-        font-size: 1.78rem;
+        font-size: 1.82rem;
         line-height: 1.2;
       }
       .ret-hero-desc {
@@ -1139,12 +1237,12 @@
       }
       .btn, .btn-ghost {
         width: 100%;
-        padding: 13px 20px;
-        font-size: 0.86rem;
+        padding: 14px 20px;
+        font-size: 0.88rem;
       }
 
       .churn-sim-card {
-        padding: 20px 18px;
+        padding: 22px 18px;
       }
       .sim-result-grid {
         grid-template-columns: 1fr;
@@ -1201,10 +1299,16 @@
       }
 
       .cta-final-section {
-        padding: 50px 0;
+        padding: 52px 0;
       }
       .cta-final-box h2 {
         font-size: 1.55rem;
+      }
+      .cta-final-actions {
+        flex-direction: column;
+      }
+      .btn-light {
+        width: 100%;
       }
 
       footer {
@@ -1212,12 +1316,12 @@
       }
 
       .whatsapp-float {
-        bottom: 16px;
-        right: 16px;
-        width: 50px;
-        height: 50px;
+        bottom: 20px;
+        right: 20px;
+        width: 54px;
+        height: 54px;
       }
-      .whatsapp-float svg { width: 26px; height: 26px; }
+      .whatsapp-float svg { width: 30px; height: 30px; }
     }
   </style>
 </head>
@@ -1233,11 +1337,11 @@
       <nav class="nav-links">
         <a href="index.html" class="nav-link">Início</a>
         <a href="operacao-e-margem.html" class="nav-link">Operação</a>
-        <a href="ativos-digitais-e-ia.html" class="nav-link">Tráfego & IA</a>
-        <a href="experiencia-de-salao.html" class="nav-link active">Vendas & Retenção</a>
+        <a href="ativos-digitais-e-ia.html" class="nav-link">Google Maps &amp; IA</a>
+        <a href="experiencia-de-salao.html" class="nav-link active">Vendas &amp; Retenção</a>
         <a href="sobre.html" class="nav-link">Sobre</a>
-        <a href="ativos-digitais-e-ia.html#scanner" class="nav-link nav-link-cta">Diagnóstico</a>
-        
+        <a href="ativos-digitais-e-ia.html#scanner" class="nav-link nav-link-cta" data-track="Header_Diagnostico_Salao">Diagnóstico (1 min)</a>
+
         <button class="mobile-menu-btn" id="openMenuBtn" aria-label="Abrir Menu">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="4" y1="7" x2="20" y2="7"></line>
@@ -1248,13 +1352,13 @@
       </nav>
     </header>
 
-    <!-- HERO + SIMULADOR INTERATIVO DE CHURN -->
+    <!-- HERO + SIMULADOR INTERATIVO DE RECORRÊNCIA -->
     <section class="ret-hero">
       <div class="reveal">
-        <span class="section-tag">Vendas Presenciais & Retenção</span>
-        <h1>Atrair uma vez custa caro. O lucro mora em <span class="highlight">fazer o cliente voltar</span>.</h1>
+        <span class="section-tag">VENDAS PRESENCIAIS &amp; RETENÇÃO</span>
+        <h1>Atrair é o primeiro passo. A estabilidade vem de <span class="highlight">fazer o cliente voltar</span>.</h1>
         <p class="ret-hero-desc">
-          Juntamos campanhas locais, treinamento comercial de equipe, controle de mix e games interativos no ponto de venda para estancar o churn silencioso e transformar visitas avulsas em clientes recorrentes.
+          Integramos campanhas regionais, treinamento prático de equipe, gestão de mix e experiências interativas no ponto de venda para reduzir o churn silencioso e transformar visitas avulsas em clientes recorrentes.
         </p>
         <div class="hero-cta-group">
           <a href="#alavancas" class="btn">
@@ -1265,11 +1369,11 @@
         </div>
       </div>
 
-      <!-- Widget Interativo: Simulador de Churn Silencioso -->
+      <!-- Widget Interativo: Simulador de Recorrência -->
       <div class="churn-sim-card reveal delay-1">
-        <span class="sim-kicker">Simulador de Churn no Ponto Físico</span>
-        <h2 class="sim-title">Quanto você deixa na mesa sem retenção?</h2>
-        <p class="sim-sub">Ajuste os números aproximados do seu comércio:</p>
+        <span class="sim-kicker">Simulador de Recorrência no Ponto Físico</span>
+        <h2 class="sim-title">Qual o potencial de retorno escondido no seu balcão?</h2>
+        <p class="sim-sub">Ajuste os números aproximados do seu negócio:</p>
 
         <div class="sim-control">
           <div class="sim-control-top">
@@ -1289,19 +1393,19 @@
 
         <div class="sim-result-grid">
           <div class="sim-stat-box">
-            <span class="sim-stat-lbl">Churn Silencioso (70% somem)</span>
+            <span class="sim-stat-lbl">Churn silencioso (estimativa de 70%)</span>
             <div class="sim-stat-num" id="churnLossVal">175/mês</div>
           </div>
           <div class="sim-stat-box gain">
-            <span class="sim-stat-lbl">Resgatando 25% de quem sumiria</span>
+            <span class="sim-stat-lbl">Reativando 25% desse público</span>
             <div class="sim-stat-num" id="churnGainVal">+R$ 3.740/mês</div>
           </div>
         </div>
 
         <p class="sim-note">
-          Sem gastar um real extra em anúncio: apenas retendo parte de quem já conheceu o seu balcão.
+          Sem aumentar a verba de anúncios: apenas cultivando a recorrência de quem já conheceu o seu espaço.
         </p>
-        <a href="#alavancas" style="display:inline-block;margin-top:10px;color:#FBBF24;font-size:0.80rem;font-weight:800;text-decoration:none;">Ver como recuperar essa receita →</a>
+        <a href="#alavancas" class="sim-link">Ver como estruturar esse retorno →</a>
       </div>
     </section>
   </div>
@@ -1311,17 +1415,17 @@
     <div class="container">
       <!-- Explicação Clara de Churn -->
       <div class="churn-explainer reveal">
-        <h2>O inimigo invisível do balcão chama-se <span>Churn</span>.</h2>
+        <h2>O desafio silencioso do balcão chama-se <span>Churn</span>.</h2>
         <p>
-          <strong>Churn</strong> é a parcela de clientes que conhecem sua loja, compram uma vez e somem sem reclamar. No ponto físico, ele sangra o caixa em silêncio: você só percebe quando o movimento cai e precisa pagar cada vez mais por anúncio para repor quem não voltou.
+          <strong>Churn</strong> é a parcela de clientes que conhecem sua loja, fazem uma primeira visita e acabam não retornando — na maioria das vezes sem deixar nenhuma reclamação. No ponto físico, isso acontece em silêncio e faz o faturamento depender cada vez mais de novos anúncios para repor quem não voltou.
         </p>
       </div>
 
-      <!-- Dados sobre a Experiência na Próxima Década -->
+      <!-- Dados sobre a Experiência -->
       <div class="decade-header reveal">
-        <span class="section-tag">Consumo na Próxima Década</span>
-        <h3>Por que a experiência decide quem sobrevive daqui para frente</h3>
-        <p>Produto bom virou obrigação. Pesquisas globais de comportamento mostram o que faz o consumidor atual escolher, recomendar e voltar a um novo lugar:</p>
+        <span class="section-tag">Comportamento do Consumidor</span>
+        <h3>Por que a experiência define quem fideliza nos próximos anos</h3>
+        <p>Um bom produto é a base. Pesquisas globais de comportamento mostram o que faz o cliente atual escolher, recomendar e voltar ao seu negócio:</p>
       </div>
 
       <div class="data-grid reveal delay-1">
@@ -1336,7 +1440,7 @@
         <div class="data-card">
           <div>
             <div class="data-num">43%</div>
-            <p class="data-desc">pagam mais caro por conveniência e agilidade — e 42% por atendimento acolhedor.</p>
+            <p class="data-desc">pagam mais por conveniência e agilidade — e 42% por atendimento acolhedor.</p>
           </div>
           <span class="data-source">PwC • Consumer Study</span>
         </div>
@@ -1344,9 +1448,9 @@
         <div class="data-card">
           <div>
             <div class="data-num">32%</div>
-            <p class="data-desc">abandonam uma marca que já gostavam após apenas uma única experiência ruim.</p>
+            <p class="data-desc">deixam de frequentar uma marca que já gostavam após uma única experiência ruim.</p>
           </div>
-          <span class="data-source">PwC • Churn & Lealdade</span>
+          <span class="data-source">PwC • Churn &amp; Lealdade</span>
         </div>
 
         <div class="data-card">
@@ -1354,14 +1458,14 @@
             <div class="data-num">5x</div>
             <p class="data-desc">mais caro conquistar um cliente novo do que reter quem já entrou pela sua porta.</p>
           </div>
-          <span class="data-source">Bain & Co. / HBR</span>
+          <span class="data-source">Bain &amp; Co. / HBR</span>
         </div>
       </div>
 
       <div class="gen-pills-box reveal delay-2">
-        <span class="gen-pills-title">O que faz o consumidor atual escolher — e indicar — a sua loja:</span>
+        <span class="gen-pills-title">O que faz o cliente atual escolher — e indicar — o seu negócio:</span>
         <div class="gen-pills">
-          <span class="gen-pill">⚡ Agilidade & Conveniência</span>
+          <span class="gen-pill">⚡ Agilidade &amp; Conveniência</span>
           <span class="gen-pill">🤝 Atendimento Humano Real</span>
           <span class="gen-pill">🎮 Interatividade Memorável</span>
           <span class="gen-pill">📸 Experiência Compartilhável</span>
@@ -1375,20 +1479,20 @@
     <div class="container">
       <div class="section-title-wrap reveal">
         <span class="section-tag">Engenharia de Vendas Presenciais</span>
-        <h2>4 Alavancas para Trazer Fluxo e Segurar o Cliente</h2>
-        <p>Nada de ações soltas. Conectamos o digital à porta da loja, treinamos quem atende e criamos motivos reais de retorno.</p>
+        <h2>4 Alavancas para Trazer Fluxo e Cultivar Recorrência</h2>
+        <p>Nada de ações isoladas. Conectamos a atração regional à porta da loja, preparamos quem atende e criamos motivos reais para o cliente voltar.</p>
       </div>
 
       <div class="bento-grid">
         <!-- Bento 1 (Destaque Escuro - 7 colunas) -->
         <div class="bento-card dark bento-span-7 reveal">
           <div>
-            <span class="bento-badge">Diferencial Exclusivo no Ponto Físico</span>
+            <span class="bento-badge">Diferencial no Ponto Físico</span>
             <h3>Games Interativos para Clientes no PDV</h3>
-            <p>Transformamos a espera e a visita em experiência memorável — gerando conversa no balcão ou nas mesas, indicação orgânica e motivo real de volta.</p>
+            <p>Transformamos a espera e a visita em um momento memorável — gerando conversa no balcão ou nas mesas, indicação espontânea e motivo real de retorno.</p>
             <ul class="bento-list">
               <li>Gamificação proprietária adaptada para telas e ativações de loja física.</li>
-              <li>Mecânicas de recompensa calibradas pela margem real (sem queimar lucro com desconto cego).</li>
+              <li>Mecânicas de recompensa calibradas pela margem real (sem comprometer o lucro com descontos sem critério).</li>
               <li>Gatilho de retorno programado para ativar dias e horários de menor movimento.</li>
             </ul>
           </div>
@@ -1399,11 +1503,11 @@
           <div>
             <span class="bento-badge">Time que Vende Valor</span>
             <h3>Treinamento Modular de Equipe</h3>
-            <p>Encontros práticos de 1 hora que tiram o time do atendimento automático e ensinam a vender valor.</p>
+            <p>Encontros práticos de 1 hora que tiram o time do atendimento mecânico e trazem segurança para apresentar e vender melhor.</p>
             <ul class="bento-list">
-              <li>Abordagem consultiva e venda de itens de maior margem.</li>
+              <li>Abordagem consultiva focada nos itens de maior margem.</li>
               <li>Padrão de acolhimento que reduz atritos e eleva o ticket médio.</li>
-              <li>Módulos conectados às metas comerciais do trimestre.</li>
+              <li>Módulos simples e conectados às metas comerciais do trimestre.</li>
             </ul>
           </div>
         </div>
@@ -1413,7 +1517,7 @@
           <div>
             <span class="bento-badge">Físico + Digital Integrados</span>
             <h3>Campanhas de Fluxo para a Porta da Loja</h3>
-            <p>A ponte entre o celular de quem está no bairro e a entrada da sua loja nos horários que você mais precisa girar.</p>
+            <p>A ponte entre o celular de quem está no bairro e a entrada da sua loja nos horários que você mais deseja movimentar.</p>
             <ul class="bento-list">
               <li>Anúncios hiperlocais com motivo claro de visita em horários ociosos.</li>
               <li>Ativação de linhas de conveniência para clientes menos sensíveis a preço.</li>
@@ -1427,11 +1531,11 @@
           <div>
             <span class="bento-badge">Governança Comercial</span>
             <h3>Mix e Gestão de Recorrência</h3>
-            <p>Retenção não pode depender de sorte nem do clima. Estruturamos oferta e rotina comercial para dar previsibilidade ao ano todo.</p>
+            <p>A recorrência ganha força quando não depende só do clima ou da sorte. Estruturamos oferta e rotina comercial para dar previsibilidade ao ano todo.</p>
             <ul class="bento-list">
-              <li>Diversificação estratégica de mix para blindar a loja contra sazonalidade.</li>
-              <li>Campanhas motivacionais internas ligadas a ticket médio e recorrência.</li>
-              <li>Acompanhamento de indicadores reais de retorno e conversão presencial.</li>
+              <li>Diversificação estratégica de mix para equilibrar períodos de sazonalidade.</li>
+              <li>Campanhas internas leves ligadas a ticket médio e retorno de clientes.</li>
+              <li>Acompanhamento claro de indicadores reais de recorrência presencial.</li>
             </ul>
           </div>
         </div>
@@ -1443,31 +1547,31 @@
   <section class="loop-section">
     <div class="container">
       <div class="loop-header reveal">
-        <span class="section-tag" style="background: rgba(255,255,255,0.1); color: #FFFFFF;">O Ciclo Anti-Churn</span>
+        <span class="section-tag section-tag-dark">O Ciclo da Recorrência</span>
         <h2>Da tela do celular até a segunda e terceira visita</h2>
-        <p>Como cada peça se encaixa para diminuir sua dependência de tráfego frio todos os meses.</p>
+        <p>Como cada peça se encaixa para dar previsibilidade à semana e reduzir a dependência de tráfego frio todos os meses.</p>
       </div>
 
       <div class="loop-steps reveal delay-1">
         <div class="loop-step">
           <span class="loop-num">Passo 01</span>
           <h4>Atração Hiperlocal</h4>
-          <p>Campanhas digitais e posicionamento local trazem o perfil certo para a porta da loja.</p>
+          <p>Google Maps, buscas por IA e campanhas regionais trazem o perfil certo para a porta da loja.</p>
         </div>
         <div class="loop-step">
           <span class="loop-num">Passo 02</span>
           <h4>Atendimento de Valor</h4>
-          <p>Equipe treinada acolhe bem, reduz fricção e conduz o cliente aos itens de melhor margem.</p>
+          <p>Equipe treinada acolhe com clareza, reduz atritos e conduz o cliente aos itens de melhor margem.</p>
         </div>
         <div class="loop-step">
           <span class="loop-num">Passo 03</span>
-          <h4>Experiência & Game</h4>
-          <p>Interatividade no ponto físico quebra o padrão comum e grava sua marca na memória.</p>
+          <h4>Experiência &amp; Game</h4>
+          <p>Interatividade no ponto físico foge do comum e grava a sua marca de forma positiva na memória.</p>
         </div>
         <div class="loop-step">
           <span class="loop-num">Passo 04</span>
-          <h4>Retorno & Recorrência</h4>
-          <p>Motivos estruturados de volta reduzem o churn e estabilizam o faturamento na semana.</p>
+          <h4>Retorno &amp; Recorrência</h4>
+          <p>Motivos estruturados de volta diminuem o churn e trazem constância ao faturamento semanal.</p>
         </div>
       </div>
 
@@ -1475,9 +1579,9 @@
         <div class="scope-strip-info">
           <span>Projetos Modulares ou Integrados</span>
           <h3>Quer ativar sua loja física com esse método?</h3>
-          <p>Desenhamos o formato ideal para o porte do seu ponto de venda — seja com treinamento modular, ativação interativa (games) ou gestão completa físico + digital.</p>
+          <p>Desenhamos o formato ideal para o momento do seu ponto de venda — seja com treinamento modular, ativação interativa (games) ou gestão integrada físico + digital.</p>
         </div>
-        <a href="https://wa.me/5511966699449?text=Ol%C3%A1,%20quero%20avaliar%20estrat%C3%A9gias%20de%20Vendas%20Presenciais%20%26%20Reten%C3%A7%C3%A3o%20para%20o%20meu%20ponto%20f%C3%ADsico." class="btn" target="_blank" rel="noopener noreferrer" onclick="if(typeof fbq === 'function') fbq('track', 'Lead', { content_name: 'Vendas_Presenciais_WhatsApp' });">
+        <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20quero%20avaliar%20estrat%C3%A9gias%20de%20Vendas%20Presenciais%20e%20Reten%C3%A7%C3%A3o%20para%20o%20meu%20ponto%20f%C3%ADsico." class="btn" target="_blank" rel="noopener noreferrer" data-track="Vendas_Presenciais_WhatsApp">
           Avaliar Projeto para Minha Loja
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
@@ -1485,16 +1589,21 @@
     </div>
   </section>
 
-  <!-- CTA Final Limpo -->
+  <!-- CTA Final (Bloco Terracota Editorial Ardor) -->
   <section class="cta-final-section">
     <div class="container">
       <div class="cta-final-box reveal">
-        <h2>Ainda prefere testar antes de conversar?</h2>
-        <p>Rode nosso diagnóstico gratuito em 1 minuto e receba a leitura inicial da sua visibilidade e operação.</p>
-        <a href="ativos-digitais-e-ia.html#scanner" class="btn-ghost">
-          Fazer Diagnóstico Gratuito
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
+        <h2>Vamos estruturar a recorrência do seu ponto físico?</h2>
+        <p>Faça o Diagnóstico Gratuito de 1 minuto ou converse diretamente conosco no WhatsApp para avaliar com calma o potencial de retenção e ticket médio da sua operação.</p>
+        <div class="cta-final-actions">
+          <a href="ativos-digitais-e-ia.html#scanner" class="btn-light" data-track="FooterCTA_Diagnostico_Salao">
+            Fazer Diagnóstico Gratuito (1 min)
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20de%20Vendas%20Presenciais%20e%20Reten%C3%A7%C3%A3o%20da%20Ardor%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20neg%C3%B3cio." class="btn-light btn-light-outline" target="_blank" rel="noopener noreferrer" data-track="FooterCTA_WhatsApp_Salao">
+            Conversar no WhatsApp
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -1516,15 +1625,15 @@
           <span class="drawer-arrow">→</span>
         </a>
         <a href="operacao-e-margem.html" class="drawer-link">
-          <span>Operação & Margem</span>
+          <span>Operação &amp; Margem</span>
           <span class="drawer-arrow">→</span>
         </a>
         <a href="ativos-digitais-e-ia.html" class="drawer-link">
-          <span>Tráfego & IA Search</span>
+          <span>Google Maps, Tráfego &amp; IA</span>
           <span class="drawer-arrow">→</span>
         </a>
-        <a href="experiencia-de-salao.html" class="drawer-link" style="background: rgba(255, 255, 255, 0.9); border-color: var(--terracotta);">
-          <span>Vendas Presenciais & Retenção</span>
+        <a href="experiencia-de-salao.html" class="drawer-link active">
+          <span>Vendas Presenciais &amp; Retenção</span>
           <span class="drawer-arrow">✓</span>
         </a>
         <a href="sobre.html" class="drawer-link">
@@ -1534,8 +1643,8 @@
       </nav>
 
       <div class="drawer-footer">
-        <a href="ativos-digitais-e-ia.html#scanner" class="btn drawer-btn-cta">
-          Fazer Diagnóstico
+        <a href="ativos-digitais-e-ia.html#scanner" class="btn drawer-btn-cta" data-track="Drawer_Diagnostico_Salao">
+          Fazer Diagnóstico (1 min)
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
       </div>
@@ -1543,23 +1652,30 @@
   </div>
 
   <!-- Botão Flutuante do WhatsApp -->
-  <a href="https://wa.me/5511966699449?text=Ol%C3%A1,%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20Vendas%20Presenciais%20e%20Reten%C3%A7%C3%A3o%20com%20a%20Ardor." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco no WhatsApp" title="Fale conosco no WhatsApp"><svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
+  <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20Vendas%20Presenciais%20e%20Reten%C3%A7%C3%A3o%20com%20a%20Ardor." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco no WhatsApp" title="Fale conosco no WhatsApp" data-track="Float_WhatsApp_Salao"><svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
 
   <!-- Rodapé -->
   <footer>
     <div class="container">
       <div class="social-links">
-        <a href="https://instagram.com/ardorgestao" class="social-icon-btn" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.instagram.com/ardorgestao/" class="social-icon-btn" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
           @ardorgestao
         </a>
+        <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ardor." class="social-icon-btn" target="_blank" rel="noopener noreferrer" data-track="Footer_WhatsApp_Salao">
+          (11) 96669-9449
+        </a>
       </div>
-      <div>© 2026 Ardor Gestão e Negócios. Todos os direitos reservados.</div>
+      <div class="footer-region">São Caetano do Sul, Santo André, São Bernardo do Campo e todo o ABC Paulista</div>
+      <div class="footer-meta">
+        <span>© 2026 Ardor Gestão e Negócios. Todos os direitos reservados.</span>
+        <a href="privacidade.html">Política de Privacidade</a>
+      </div>
     </div>
   </footer>
 
   <script>
-    // Simulador Interativo de Churn Silencioso
+    // Simulador Interativo de Recorrência / Churn
     let churnTracked = false;
     const clientsRange = document.getElementById('clientsRange');
     const ticketRange = document.getElementById('ticketRange');
@@ -1592,7 +1708,7 @@
       updateChurnSim(false);
     }
 
-    // Scroll Reveal & Drawer Mobile
+    // Scroll Reveal, Drawer Mobile e Rastreamento Meta Pixel
     document.addEventListener('DOMContentLoaded', function() {
       const reveals = document.querySelectorAll('.reveal');
       const observer = new IntersectionObserver((entries) => {
@@ -1626,24 +1742,56 @@
           if (e.target === drawer) closeDrawer();
         });
       }
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && drawer && drawer.classList.contains('is-open')) {
+          closeDrawer();
+        }
+      });
+
+      // Rastreamento de Conversões (Meta Pixel)
+      document.querySelectorAll('a[href*="wa.me"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof fbq === 'function') {
+            fbq('track', 'Contact', {
+              content_name: this.getAttribute('data-track') || 'WhatsApp_Salao'
+            });
+          }
+        });
+      });
+
+      document.querySelectorAll('a[href*="#scanner"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof fbq === 'function') {
+            fbq('trackCustom', 'ClickDiagnostico', {
+              content_name: this.getAttribute('data-track') || 'Scanner_Salao'
+            });
+          }
+        });
+      });
     });
 
     // Logotipo Flutuante
     (function() {
       const logo = document.getElementById('ardorLogo');
       if (logo) {
-        logo.addEventListener('click', function(e) {
+        const goHome = function(e) {
           e.preventDefault();
           window.location.href = 'index.html';
+        };
+        logo.addEventListener('click', goHome);
+        logo.addEventListener('keydown', function(e) {
+          if (e.key === 'Enter' || e.key === ' ') goHome(e);
         });
       }
 
       function onScroll() {
         const pos = window.pageYOffset || document.documentElement.scrollTop || 0;
-        if (pos > 25) {
-          logo.classList.add('scrolled');
-        } else {
-          logo.classList.remove('scrolled');
+        if (logo) {
+          if (pos > 25) {
+            logo.classList.add('scrolled');
+          } else {
+            logo.classList.remove('scrolled');
+          }
         }
       }
 
