@@ -1,4 +1,33 @@
+# Ardor Gestão e Negócios — Controle de Indexação (Google, Bing e Buscas por IA)
+
 User-agent: *
+Allow: /
+
+# Google e Gemini
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# OpenAI / ChatGPT Search
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity, Claude e Bing
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Bingbot
 Allow: /
 
 Sitemap: https://www.ardorgestao.com/sitemap.xml
