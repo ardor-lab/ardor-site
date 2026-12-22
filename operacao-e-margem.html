@@ -20,14 +20,16 @@
   <!-- End Meta Pixel Code -->
 
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Operação & Margem | Ardor Gestão</title>
 
-  <meta name="description" content="Organize a rotina da sua loja, estanque perdas de CMV e aculture sua equipe com gestão visual e Curva ABC. Planos a partir de 3x de R$ 600 para até 4 colaboradores.">
+  <meta name="description" content="Organize a rotina do seu negócio no ABC Paulista, ganhe clareza de CMV e margem líquida e alinhe sua equipe com gestão visual e Curva ABC. Planos a partir de 3x de R$ 600.">
   <link rel="canonical" href="https://www.ardorgestao.com/operacao-e-margem.html">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Ardor Gestão e Negócios">
   <meta property="og:title" content="Operação & Margem | Ardor Gestão">
-  <meta property="og:description" content="Controle de CMV, Curva ABC, gestão visual de rotinas e aculturamento de equipe para transformar movimento em margem líquida.">
+  <meta property="og:description" content="Clareza de CMV, Curva ABC, gestão visual de rotinas e aculturamento de equipe para transformar movimento em margem líquida previsível.">
   <meta property="og:url" content="https://www.ardorgestao.com/operacao-e-margem.html">
   <meta property="og:image" content="https://www.ardorgestao.com/assets/hero.jpg">
 
@@ -38,27 +40,38 @@
     "name": "Operação & Margem - Estruturação e Aculturamento",
     "serviceType": "Consultoria de Gestão Operacional e Margem",
     "url": "https://www.ardorgestao.com/operacao-e-margem.html",
-    "description": "Implantação de controle diário de CMV e perdas, engenharia de mix por Curva ABC, gestão visual de rotinas, checklists anti-falta e aculturamento de empresário e equipe.",
+    "description": "Implantação de controle diário de CMV e perdas, engenharia de mix por Curva ABC, gestão visual de rotinas, checklists operacionais e aculturamento de empresário e equipe no ABC Paulista.",
     "provider": {
-      "@type": "ProfessionalService",
-      "name": "Ardor Gestão e Negócios Empresariais",
-      "url": "https://www.ardorgestao.com/"
+      "@type": ["ProfessionalService", "LocalBusiness"],
+      "@id": "https://www.ardorgestao.com/#organization",
+      "name": "Ardor Gestão e Negócios",
+      "url": "https://www.ardorgestao.com/",
+      "telephone": "+55-11-96669-9449"
     },
-    "areaServed": "Grande ABC e São Paulo, SP",
+    "areaServed": [
+      { "@type": "AdministrativeArea", "name": "ABC Paulista" },
+      { "@type": "City", "name": "São Caetano do Sul" },
+      { "@type": "City", "name": "Santo André" },
+      { "@type": "City", "name": "São Bernardo do Campo" },
+      { "@type": "City", "name": "Diadema" },
+      { "@type": "City", "name": "Mauá" },
+      { "@type": "City", "name": "São Paulo" }
+    ],
     "offers": {
       "@type": "Offer",
+      "name": "Estruturação & Paz — Entrada",
       "priceCurrency": "BRL",
       "price": "1800.00",
       "description": "Implantação pontual a partir de 3x de R$ 600,00 para empresas com até 4 colaboradores."
     }
   }
   </script>
-  
+
   <link rel="icon" type="image/png" href="assets/favicon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@1,300;1,400&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -66,20 +79,19 @@
       --card-bg: #FFFFFF;
       --dark-surface: #151311;
       --dark-card: #1F1B17;
-      --terracotta: #bb5928;
-      --terracotta-hover: #9c481e;
-      --terracotta-soft: rgba(187, 89, 40, 0.08);
-      --terracotta-glow: rgba(187, 89, 40, 0.28);
-      --amber-gold: #c9882b;
-      --amber-soft: rgba(201, 136, 43, 0.12);
-      --text-main: #1D1A17;
+      --terracotta: #9A3D17;
+      --terracotta-hover: #8C3312;
+      --terracotta-light: #E29B78;
+      --terracotta-soft: rgba(154, 61, 23, 0.08);
+      --terracotta-glow: rgba(154, 61, 23, 0.24);
+      --text-main: #151311;
       --text-muted: #5E5852;
-      --text-light-muted: #9E968E;
+      --text-light-muted: #C4BDB5;
       --border: #E6E1D7;
       --border-dark: #D1C9B8;
-      --shadow-sm: 0 4px 18px rgba(35, 25, 18, 0.04);
-      --shadow-md: 0 12px 34px rgba(35, 25, 18, 0.07);
-      --shadow-xl: 0 24px 50px rgba(35, 25, 18, 0.12);
+      --shadow-sm: 0 4px 18px rgba(21, 19, 17, 0.04);
+      --shadow-md: 0 12px 34px rgba(21, 19, 17, 0.07);
+      --shadow-xl: 0 24px 50px rgba(21, 19, 17, 0.12);
     }
 
     * {
@@ -96,7 +108,7 @@
       color: var(--text-main);
       font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
       font-weight: 400;
-      line-height: 1.6;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
       scroll-behavior: smooth;
@@ -156,7 +168,7 @@
       width: auto;
       display: block;
       pointer-events: none;
-      filter: drop-shadow(0 4px 14px rgba(187, 89, 40, 0.22));
+      filter: drop-shadow(0 4px 14px rgba(154, 61, 23, 0.18));
     }
 
     /* Topo / Menu Desktop */
@@ -209,14 +221,14 @@
 
     .nav-link-cta:hover {
       background: var(--terracotta) !important;
-      color: #FFFFFF !important;
+      color: #F8F6F2 !important;
       transform: translateY(-1px);
     }
 
     .mobile-menu-btn {
       display: none;
       background: #FFFFFF;
-      border: 1px solid var(--border);
+      border: 1.5px solid var(--border);
       width: 44px;
       height: 44px;
       border-radius: 50%;
@@ -240,9 +252,9 @@
       left: 0;
       width: 100%;
       height: 100vh;
-      background: rgba(21, 19, 17, 0.25);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
+      background: rgba(21, 19, 17, 0.35);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       z-index: 2147483646;
       opacity: 0;
       pointer-events: none;
@@ -250,7 +262,7 @@
       display: flex;
       align-items: flex-start;
       justify-content: flex-end;
-      padding: 16px;
+      padding: 18px 24px;
     }
 
     .mobile-drawer.is-open {
@@ -260,15 +272,15 @@
 
     .mobile-glass-card {
       width: 100%;
-      max-width: 320px;
-      margin-top: 64px;
-      background: rgba(255, 255, 255, 0.72);
+      max-width: 330px;
+      margin-top: 60px;
+      background: rgba(255, 255, 255, 0.82);
       backdrop-filter: blur(24px) saturate(180%);
       -webkit-backdrop-filter: blur(24px) saturate(180%);
-      border: 1px solid rgba(255, 255, 255, 0.65);
-      box-shadow: 0 16px 40px rgba(35, 25, 18, 0.16), inset 0 1px 1px rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      box-shadow: 0 20px 48px rgba(21, 19, 17, 0.18), inset 0 1px 1px rgba(255, 255, 255, 0.95);
       border-radius: 24px;
-      padding: 20px 18px;
+      padding: 22px 20px;
       display: flex;
       flex-direction: column;
       gap: 14px;
@@ -288,7 +300,7 @@
       justify-content: space-between;
       align-items: center;
       padding-bottom: 12px;
-      border-bottom: 1px solid rgba(230, 225, 215, 0.5);
+      border-bottom: 1px solid rgba(230, 225, 215, 0.6);
     }
 
     .drawer-header-info {
@@ -297,7 +309,7 @@
     }
 
     .drawer-title {
-      font-size: 0.92rem;
+      font-size: 0.94rem;
       font-weight: 900;
       letter-spacing: -0.2px;
       color: var(--text-main);
@@ -305,15 +317,15 @@
 
     .drawer-subtitle {
       font-size: 0.68rem;
-      font-weight: 700;
+      font-weight: 800;
       color: var(--terracotta);
-      letter-spacing: 0.4px;
+      letter-spacing: 0.6px;
       text-transform: uppercase;
     }
 
     .drawer-close-btn {
-      width: 30px;
-      height: 30px;
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
       background: rgba(0, 0, 0, 0.04);
       border: 1px solid rgba(0, 0, 0, 0.05);
@@ -322,12 +334,11 @@
       justify-content: center;
       color: var(--text-muted);
       cursor: pointer;
-      font-size: 0.85rem;
+      font-size: 0.90rem;
       transition: all 0.2s ease;
     }
 
-    .drawer-close-btn:active {
-      transform: scale(0.9);
+    .drawer-close-btn:hover {
       background: var(--terracotta-soft);
       color: var(--terracotta);
     }
@@ -342,27 +353,28 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 12px 14px;
-      background: rgba(255, 255, 255, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.7);
+      padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.60);
+      border: 1px solid rgba(255, 255, 255, 0.75);
       border-radius: 14px;
       text-decoration: none;
       color: var(--text-main);
       font-weight: 700;
       font-size: 0.88rem;
       transition: all 0.2s ease;
-      box-shadow: 0 2px 8px rgba(35, 25, 18, 0.02);
+      box-shadow: 0 2px 6px rgba(21, 19, 17, 0.02);
     }
 
-    .drawer-link:active {
-      transform: scale(0.98);
-      background: rgba(255, 255, 255, 0.9);
+    .drawer-link:hover,
+    .drawer-link.active {
+      background: rgba(255, 255, 255, 0.95);
       border-color: var(--terracotta);
+      color: var(--terracotta);
     }
 
     .drawer-arrow {
       color: var(--terracotta);
-      font-size: 0.86rem;
+      font-size: 0.88rem;
       font-weight: 900;
     }
 
@@ -374,8 +386,8 @@
       width: 100%;
       padding: 13px 18px;
       font-size: 0.86rem;
-      border-radius: 12px;
-      box-shadow: 0 6px 18px rgba(187, 89, 40, 0.28);
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(154, 61, 23, 0.28);
     }
 
     /* Botão Padrão */
@@ -386,17 +398,17 @@
       justify-content: center;
       gap: 10px;
       background: var(--terracotta);
-      color: #FFFFFF;
-      padding: 16px 32px;
+      color: #F8F6F2;
+      padding: 16px 30px;
       border-radius: 8px;
       text-decoration: none;
       font-weight: 700;
       font-size: 0.92rem;
-      letter-spacing: 0.3px;
+      letter-spacing: 0.2px;
       overflow: hidden;
       transition: all 0.25s ease;
-      box-shadow: 0 6px 20px rgba(187, 89, 40, 0.35);
-      border: none;
+      box-shadow: 0 6px 20px rgba(154, 61, 23, 0.30);
+      border: 1.5px solid var(--terracotta);
       cursor: pointer;
     }
 
@@ -407,7 +419,7 @@
       left: -120%;
       width: 60%;
       height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.30), transparent);
       transform: skewX(-25deg);
       transition: left 0.75s ease;
     }
@@ -418,8 +430,9 @@
 
     .btn:hover {
       background: var(--terracotta-hover);
+      border-color: var(--terracotta-hover);
       transform: translateY(-2px);
-      box-shadow: 0 10px 26px rgba(187, 89, 40, 0.45);
+      box-shadow: 0 10px 26px rgba(154, 61, 23, 0.40);
     }
 
     .btn-ghost {
@@ -430,7 +443,7 @@
       background: #FFFFFF;
       color: var(--text-main);
       border: 1.5px solid var(--border-dark);
-      padding: 15px 26px;
+      padding: 15px 24px;
       border-radius: 8px;
       text-decoration: none;
       font-weight: 700;
@@ -452,15 +465,21 @@
       font-weight: 800;
       letter-spacing: 1.2px;
       text-transform: uppercase;
-      color: var(--amber-gold);
-      background: var(--amber-soft);
-      padding: 4px 12px;
+      color: var(--terracotta);
+      background: var(--terracotta-soft);
+      padding: 5px 12px;
       border-radius: 4px;
       margin-bottom: 14px;
     }
 
+    .section-tag-dark {
+      color: var(--terracotta-light);
+      background: rgba(226, 155, 120, 0.14);
+      border: 1px solid rgba(226, 155, 120, 0.28);
+    }
+
     /* ========================================================
-       HERO ASSIMÉTRICO + TERMÔMETRO INTERATIVO DE VAZAMENTO
+       HERO ASSIMÉTRICO + TERMÔMETRO INTERATIVO DE ROTINA
        ======================================================== */
     .ops-hero {
       padding: 55px 0 65px;
@@ -499,11 +518,11 @@
 
     /* Termômetro Interativo (Painel Raio-X) */
     .leak-widget {
-      background: linear-gradient(180deg, #1B1714 0%, #12100E 100%);
-      color: #FFFFFF;
+      background: linear-gradient(180deg, #1B1714 0%, #151311 100%);
+      color: #F8F6F2;
       border-radius: 22px;
-      padding: 26px 24px;
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 28px 24px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
       box-shadow: var(--shadow-xl);
     }
 
@@ -520,7 +539,7 @@
       font-weight: 800;
       letter-spacing: 1.2px;
       text-transform: uppercase;
-      color: var(--amber-gold);
+      color: var(--terracotta-light);
     }
 
     .leak-counter-pill {
@@ -538,6 +557,7 @@
       font-weight: 900;
       margin-bottom: 6px;
       line-height: 1.3;
+      color: #F8F6F2;
     }
 
     .leak-widget-sub {
@@ -573,13 +593,13 @@
 
     .leak-item:hover {
       background: rgba(255, 255, 255, 0.08);
-      border-color: rgba(201, 136, 43, 0.5);
+      border-color: rgba(226, 155, 120, 0.50);
     }
 
     .leak-item.checked {
-      background: rgba(187, 89, 40, 0.22);
-      border-color: var(--terracotta);
-      color: #FFFFFF;
+      background: rgba(154, 61, 23, 0.28);
+      border-color: var(--terracotta-light);
+      color: #F8F6F2;
     }
 
     .leak-check-box {
@@ -599,8 +619,8 @@
 
     .leak-item.checked .leak-check-box {
       background: var(--terracotta);
-      border-color: var(--terracotta);
-      color: #FFFFFF;
+      border-color: var(--terracotta-light);
+      color: #F8F6F2;
     }
 
     .leak-meter-box {
@@ -630,11 +650,23 @@
     .leak-feedback {
       font-size: 0.80rem;
       color: var(--text-light-muted);
-      line-height: 1.45;
+      line-height: 1.5;
     }
 
     .leak-feedback strong {
-      color: #FFFFFF;
+      color: #F8F6F2;
+    }
+
+    .leak-feedback a {
+      display: inline-block;
+      margin-top: 8px;
+      color: var(--terracotta-light);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .leak-feedback a:hover {
+      text-decoration: underline;
     }
 
     /* ========================================================
@@ -696,7 +728,7 @@
     .mode-card-btn.active {
       background: #FFFFFF;
       border-color: var(--terracotta);
-      box-shadow: 0 10px 26px rgba(187, 89, 40, 0.14);
+      box-shadow: 0 10px 26px rgba(154, 61, 23, 0.14);
     }
 
     .mode-kicker {
@@ -748,15 +780,8 @@
       font-size: 1.55rem;
       font-weight: 900;
       letter-spacing: -0.4px;
-      margin-bottom: 12px;
+      margin-bottom: 16px;
       line-height: 1.25;
-    }
-
-    .mode-panel-main p {
-      font-size: 0.95rem;
-      color: var(--text-muted);
-      line-height: 1.7;
-      margin-bottom: 22px;
     }
 
     .mode-list {
@@ -772,7 +797,7 @@
       font-size: 0.90rem;
       color: var(--text-main);
       font-weight: 600;
-      line-height: 1.5;
+      line-height: 1.55;
     }
 
     .mode-list li::before {
@@ -826,11 +851,10 @@
     }
 
     .mode-side-note {
-      font-size: 0.84rem;
+      font-size: 0.85rem;
       color: var(--text-muted);
-      line-height: 1.55;
-      font-style: italic;
-      font-family: 'Merriweather', Georgia, serif;
+      line-height: 1.6;
+      font-weight: 500;
     }
 
     /* ========================================================
@@ -871,7 +895,7 @@
       flex-shrink: 0;
       border-radius: 14px;
       background: var(--terracotta-soft);
-      border: 1.5px solid rgba(187, 89, 40, 0.25);
+      border: 1.5px solid rgba(154, 61, 23, 0.22);
       color: var(--terracotta);
       font-size: 1.15rem;
       font-weight: 900;
@@ -898,8 +922,8 @@
       display: inline-block;
       font-size: 0.76rem;
       font-weight: 800;
-      color: var(--amber-gold);
-      background: var(--amber-soft);
+      color: var(--terracotta);
+      background: var(--terracotta-soft);
       padding: 4px 10px;
       border-radius: 6px;
     }
@@ -909,8 +933,8 @@
        ======================================================== */
     .pricing-section {
       padding: 85px 0;
-      background: linear-gradient(180deg, #181513 0%, #110F0E 100%);
-      color: #FFFFFF;
+      background: linear-gradient(180deg, #181513 0%, #151311 100%);
+      color: #F8F6F2;
       border-top: 1px solid rgba(255, 255, 255, 0.08);
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
@@ -926,7 +950,7 @@
       font-weight: 900;
       letter-spacing: -0.6px;
       margin-bottom: 12px;
-      color: #FFFFFF;
+      color: #F8F6F2;
     }
 
     .pricing-header p {
@@ -954,7 +978,7 @@
     }
 
     .price-card.featured {
-      background: rgba(187, 89, 40, 0.09);
+      background: rgba(154, 61, 23, 0.12);
       border: 2px solid var(--terracotta);
       box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
     }
@@ -975,16 +999,16 @@
     }
 
     .price-card:not(.featured) .price-pill {
-      color: var(--amber-gold);
-      background: rgba(201, 136, 43, 0.14);
-      border-color: rgba(201, 136, 43, 0.3);
+      color: var(--terracotta-light);
+      background: rgba(226, 155, 120, 0.14);
+      border-color: rgba(226, 155, 120, 0.30);
     }
 
     .price-card h3 {
       font-size: 1.45rem;
       font-weight: 900;
       margin-bottom: 10px;
-      color: #FFFFFF;
+      color: #F8F6F2;
     }
 
     .price-value-wrap {
@@ -1008,13 +1032,13 @@
     .price-amount {
       font-size: 2.05rem;
       font-weight: 900;
-      color: #FFFFFF;
+      color: #F8F6F2;
       letter-spacing: -0.6px;
       line-height: 1.15;
     }
 
     .price-amount span {
-      color: var(--amber-gold);
+      color: var(--terracotta-light);
     }
 
     .price-subnote {
@@ -1049,8 +1073,8 @@
     }
 
     .btn-light {
-      background: #FFFFFF;
-      color: var(--text-main);
+      background: #F8F6F2;
+      color: var(--terracotta);
       padding: 15px 26px;
       border-radius: 8px;
       text-decoration: none;
@@ -1060,13 +1084,15 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
+      border: 1.5px solid #F8F6F2;
       transition: all 0.2s ease;
       width: 100%;
     }
 
     .btn-light:hover {
       background: var(--terracotta);
-      color: #FFFFFF;
+      color: #F8F6F2;
+      border-color: var(--terracotta);
     }
 
     .pricing-footnote {
@@ -1080,10 +1106,11 @@
       line-height: 1.6;
     }
 
-    /* CTA Final */
+    /* CTA Final (Bloco Terracota Editorial Ardor) */
     .cta-final-section {
-      padding: 70px 0;
-      background: #FFFFFF;
+      padding: 74px 0;
+      background: linear-gradient(135deg, #9A3D17 0%, #8C3312 100%);
+      color: #F8F6F2;
       text-align: center;
     }
 
@@ -1093,17 +1120,49 @@
     }
 
     .cta-final-box h2 {
-      font-size: 2rem;
+      font-size: 2.05rem;
       font-weight: 900;
-      letter-spacing: -0.6px;
+      letter-spacing: -0.5px;
       margin-bottom: 14px;
+      color: #F8F6F2;
     }
 
     .cta-final-box p {
       font-size: 0.98rem;
-      color: var(--text-muted);
+      color: rgba(248, 246, 242, 0.90);
       margin-bottom: 28px;
-      line-height: 1.6;
+      line-height: 1.65;
+    }
+
+    .cta-final-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .cta-final-actions .btn-light {
+      width: auto;
+      padding: 16px 30px;
+    }
+
+    .cta-final-actions .btn-light:hover {
+      background: var(--dark-surface);
+      color: #F8F6F2;
+      border-color: var(--dark-surface);
+      transform: translateY(-2px);
+    }
+
+    .btn-light-outline {
+      background: transparent;
+      color: #F8F6F2;
+      border: 1.5px solid rgba(248, 246, 242, 0.65);
+    }
+
+    .btn-light-outline:hover {
+      background: #F8F6F2 !important;
+      color: var(--terracotta) !important;
+      border-color: #F8F6F2 !important;
     }
 
     /* WhatsApp Flutuante */
@@ -1114,8 +1173,8 @@
       z-index: 2147483640;
       background: #25D366;
       color: #FFFFFF;
-      width: 56px;
-      height: 56px;
+      width: 58px;
+      height: 58px;
       border-radius: 50%;
       display: flex;
       align-items: center;
@@ -1130,26 +1189,27 @@
     }
 
     .whatsapp-float svg {
-      width: 30px;
-      height: 30px;
+      width: 32px;
+      height: 32px;
       fill: #FFFFFF;
     }
 
     /* Rodapé */
     footer {
-      padding: 45px 0 65px;
+      padding: 48px 0 85px;
       text-align: center;
-      font-size: 0.82rem;
+      font-size: 0.85rem;
       color: var(--text-muted);
-      background: #FAF8F5;
+      background: var(--bg);
       border-top: 1px solid var(--border);
     }
 
     .social-links {
       display: flex;
       justify-content: center;
+      flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .social-icon-btn {
@@ -1168,7 +1228,7 @@
     }
 
     .social-icon-btn:hover {
-      background: rgba(187, 89, 40, 0.08);
+      background: var(--terracotta-soft);
       transform: translateY(-2px);
     }
 
@@ -1178,26 +1238,46 @@
       fill: currentColor;
     }
 
+    .footer-region {
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .footer-meta {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-top: 8px;
+      font-size: 0.80rem;
+    }
+
+    .footer-meta a {
+      color: var(--text-muted);
+      text-decoration: underline;
+    }
+
     /* Responsivo Mobile */
     @media (max-width: 768px) {
       .container { padding: 0 16px; }
-      
-      .brand-floating { 
-        height: 48px; 
-        top: 14px; 
-        left: 16px; 
+
+      .brand-floating {
+        height: 48px;
+        top: 14px;
+        left: 16px;
       }
       .brand-floating.scrolled {
         opacity: 0.35;
         top: 10px;
         transform: scale(0.82) translate3d(0, 0, 0);
       }
-      .brand-logo-img { 
-        height: 48px; 
+      .brand-logo-img {
+        height: 48px;
       }
 
-      .top-bar { 
-        min-height: 76px; 
+      .top-bar {
+        min-height: 76px;
         padding: 10px 0;
         justify-content: flex-end;
       }
@@ -1223,7 +1303,7 @@
         padding: 24px 0 42px;
       }
       .ops-hero h1 {
-        font-size: 1.78rem;
+        font-size: 1.82rem;
         line-height: 1.2;
       }
       .ops-hero-desc {
@@ -1236,12 +1316,12 @@
       }
       .btn, .btn-ghost {
         width: 100%;
-        padding: 13px 20px;
-        font-size: 0.86rem;
+        padding: 14px 20px;
+        font-size: 0.88rem;
       }
 
       .leak-widget {
-        padding: 20px 18px;
+        padding: 22px 18px;
       }
 
       .culture-section {
@@ -1293,10 +1373,16 @@
       }
 
       .cta-final-section {
-        padding: 50px 0;
+        padding: 52px 0;
       }
       .cta-final-box h2 {
         font-size: 1.55rem;
+      }
+      .cta-final-actions {
+        flex-direction: column;
+      }
+      .cta-final-actions .btn-light {
+        width: 100%;
       }
 
       footer {
@@ -1304,12 +1390,12 @@
       }
 
       .whatsapp-float {
-        bottom: 16px;
-        right: 16px;
-        width: 50px;
-        height: 50px;
+        bottom: 20px;
+        right: 20px;
+        width: 54px;
+        height: 54px;
       }
-      .whatsapp-float svg { width: 26px; height: 26px; }
+      .whatsapp-float svg { width: 30px; height: 30px; }
     }
   </style>
 </head>
@@ -1325,11 +1411,11 @@
       <nav class="nav-links">
         <a href="index.html" class="nav-link">Início</a>
         <a href="operacao-e-margem.html" class="nav-link active">Operação</a>
-        <a href="ativos-digitais-e-ia.html" class="nav-link">Tráfego & IA</a>
-        <a href="experiencia-de-salao.html" class="nav-link">Vendas & Retenção</a>
+        <a href="ativos-digitais-e-ia.html" class="nav-link">Google Maps &amp; IA</a>
+        <a href="experiencia-de-salao.html" class="nav-link">Vendas &amp; Retenção</a>
         <a href="sobre.html" class="nav-link">Sobre</a>
-        <a href="ativos-digitais-e-ia.html#scanner" class="nav-link nav-link-cta">Diagnóstico</a>
-        
+        <a href="ativos-digitais-e-ia.html#scanner" class="nav-link nav-link-cta" data-track="Header_Diagnostico_Operacao">Diagnóstico (1 min)</a>
+
         <button class="mobile-menu-btn" id="openMenuBtn" aria-label="Abrir Menu">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="4" y1="7" x2="20" y2="7"></line>
@@ -1340,13 +1426,13 @@
       </nav>
     </header>
 
-    <!-- HERO ASSIMÉTRICO + TERMÔMETRO DE VAZAMENTO -->
+    <!-- HERO ASSIMÉTRICO + TERMÔMETRO INTERATIVO DE ROTINA & MARGEM -->
     <section class="ops-hero">
       <div class="reveal">
-        <span class="section-tag">Organização, Cultura & Margem</span>
-        <h1>Organize a casa, aculture o time e <span class="highlight">estanque o que vaza do caixa</span>.</h1>
+        <span class="section-tag">PORTA PRA DENTRO • MARGEM, PROCESSO &amp; ROTINA</span>
+        <h1>Organize a rotina, alinhe o time e traga <span class="highlight">clareza para a sua margem</span>.</h1>
         <p class="ops-hero-desc">
-          Vender mais numa loja desorganizada só multiplica retrabalho e perdas. Entramos na sua rotina — com o dono, com a equipe ou com ambos — para transformar movimento em margem líquida.
+          Crescer com tranquilidade começa da porta pra dentro. Entramos na sua rotina — com o dono, com a equipe ou com ambos — para transformar o movimento da loja em resultado previsível no caixa.
         </p>
         <div class="hero-cta-group">
           <a href="#investimento" class="btn">
@@ -1357,31 +1443,31 @@
         </div>
       </div>
 
-      <!-- Widget Interativo: Termômetro de Vazamento Operacional -->
+      <!-- Widget Interativo: Termômetro de Rotina e Margem -->
       <div class="leak-widget reveal delay-1">
         <div class="leak-widget-header">
           <span class="leak-widget-kicker">Termômetro Rápido de Balcão</span>
           <span class="leak-counter-pill" id="leakCounterPill">0 de 4 sinais</span>
         </div>
-        <h2 class="leak-widget-title">Toque no que acontece hoje na sua loja:</h2>
-        <p class="leak-widget-sub">Identifique em segundos onde sua margem pode estar escapando sem aparecer no caixa.</p>
+        <h2 class="leak-widget-title">Marque o que faz parte da sua rotina hoje:</h2>
+        <p class="leak-widget-sub">Identifique em segundos onde há mais espaço para ganhar clareza de margem e leveza na operação.</p>
 
         <div class="leak-options">
           <button type="button" class="leak-item" onclick="toggleLeak(this)">
             <span class="leak-check-box">✓</span>
-            <span>CMV cego: quebras e descartes não são registrados todo dia.</span>
+            <span>CMV sem registro diário de quebras, sobras ou descartes.</span>
           </button>
           <button type="button" class="leak-item" onclick="toggleLeak(this)">
             <span class="leak-check-box">✓</span>
-            <span>Ordens verbais se perdem e os mesmos erros se repetem.</span>
+            <span>Combinados verbais se perdem e os mesmos ajustes se repetem.</span>
           </button>
           <button type="button" class="leak-item" onclick="toggleLeak(this)">
             <span class="leak-check-box">✓</span>
-            <span>Se alguém falta ou você sai da loja, o padrão despenca.</span>
+            <span>Quando alguém falta ou você se ausenta, o padrão oscila.</span>
           </button>
           <button type="button" class="leak-item" onclick="toggleLeak(this)">
             <span class="leak-check-box">✓</span>
-            <span>Não há clareza de Curva ABC sobre o que realmente dá lucro.</span>
+            <span>Falta clareza de Curva ABC sobre o que realmente deixa lucro.</span>
           </button>
         </div>
 
@@ -1390,7 +1476,7 @@
             <div class="leak-bar-fill" id="leakBarFill"></div>
           </div>
           <p class="leak-feedback" id="leakFeedback">
-            <strong>Marque os pontos acima</strong> para ver o impacto direto na sua margem e qual formato de aculturamento resolve mais rápido.
+            <strong>Marque os pontos acima</strong> para ver onde organizar primeiro e qual formato de aculturamento encaixa melhor no seu momento.
           </p>
         </div>
       </div>
@@ -1401,20 +1487,20 @@
   <section class="culture-section" id="formatos">
     <div class="container">
       <div class="section-title-wrap reveal">
-        <span class="section-tag">Inserção & Aculturamento Validado</span>
-        <h2>Quem precisa entrar no processo de mudança?</h2>
-        <p>Planilha parada na gaveta não salva nenhum negócio. Adaptamos nossa metodologia de aculturamento para a realidade da sua estrutura — selecione o formato abaixo:</p>
+        <span class="section-tag">Inserção &amp; Aculturamento Validado</span>
+        <h2>Quem participa do processo de organização?</h2>
+        <p>Planilha parada na gaveta não gera resultado. Adaptamos nossa metodologia de aculturamento à realidade da sua equipe — selecione o formato abaixo:</p>
       </div>
 
       <div class="mode-selector-grid reveal delay-1">
         <button type="button" class="mode-card-btn active" onclick="selectMode(event, 'mode-ambos')">
           <span class="mode-kicker">Mais Recomendado</span>
           <span class="mode-name">Empresário + Equipe</span>
-          <span class="mode-hint">Virada cultural completa nas duas pontas</span>
+          <span class="mode-hint">Alinhamento prático nas duas pontas</span>
         </button>
 
         <button type="button" class="mode-card-btn" onclick="selectMode(event, 'mode-dono')">
-          <span class="mode-kicker">Liderança & Controle</span>
+          <span class="mode-kicker">Liderança &amp; Controle</span>
           <span class="mode-name">Foco no Empresário</span>
           <span class="mode-hint">Domínio de caixa, CMV e delegação</span>
         </button>
@@ -1429,11 +1515,11 @@
       <!-- Painel 1: Empresário + Equipe -->
       <div id="mode-ambos" class="mode-panel active">
         <div class="mode-panel-main">
-          <h3>Alinhamento total entre o caixa e o balcão</h3>
+          <h3>Harmonia completa entre os números do caixa e o ritmo do balcão</h3>
           <ul class="mode-list">
-            <li>Implantação prática de controle de CMV e quebras com a liderança.</li>
-            <li>Rotinas validadas no chão de loja sem travar o movimento.</li>
-            <li>Metas trimestrais que ligam o engajamento do time à redução de perdas.</li>
+            <li>Implantação prática de controle de CMV e perdas junto com a liderança.</li>
+            <li>Rotinas validadas no chão de loja sem travar o atendimento.</li>
+            <li>Metas trimestrais que conectam o engajamento do time à melhoria da margem.</li>
           </ul>
         </div>
         <div class="mode-panel-side">
@@ -1443,11 +1529,11 @@
             <span class="mode-tag">Planilha CMV + Treino</span>
             <span class="mode-tag">Curva ABC</span>
             <span class="mode-tag">Gestão Visual</span>
-            <span class="mode-tag">Checklists Anti-Falta</span>
+            <span class="mode-tag">Checklists de Turno</span>
             <span class="mode-tag">Metas Trimestrais</span>
           </div>
           <p class="mode-side-note">
-            “A equipe deixa de depender de ordens verbais o tempo todo e o dono volta a ter cabeça fria para crescer o negócio.”
+            “A equipe ganha clareza para executar sem depender de ordens a todo instante, e o dono recupera tranquilidade para conduzir o crescimento.”
           </p>
         </div>
       </div>
@@ -1455,24 +1541,24 @@
       <!-- Painel 2: Foco no Empresário -->
       <div id="mode-dono" class="mode-panel">
         <div class="mode-panel-main">
-          <h3>Domínio real dos números para delegar sem perder o controle</h3>
+          <h3>Domínio real dos números para delegar com segurança</h3>
           <ul class="mode-list">
             <li>Custo unitário, fichas técnicas e precificação segura por categoria.</li>
-            <li>Leitura de Curva ABC para cortar drenos de caixa e priorizar margem.</li>
-            <li>Rituais semanais curtos para cobrar resultado com dados, não no grito.</li>
+            <li>Leitura de Curva ABC para equilibrar o mix e priorizar o que dá mais margem.</li>
+            <li>Rituais semanais curtos para acompanhar o time com clareza e dados objetivos.</li>
           </ul>
         </div>
         <div class="mode-panel-side">
           <span class="mode-side-label">Foco na Diretoria</span>
           <h4 class="mode-side-title">O que você passa a dominar:</h4>
           <div class="mode-tags">
-            <span class="mode-tag">Fim do CMV Cego</span>
+            <span class="mode-tag">Clareza de CMV</span>
             <span class="mode-tag">Precificação Real</span>
             <span class="mode-tag">Ritual de Compras</span>
             <span class="mode-tag">Leitura de DRE</span>
           </div>
           <p class="mode-side-note">
-            “Você para de olhar só o saldo da conta no fim do mês e passa a enxergar onde cada real nasce ou se perde.”
+            “Você deixa de olhar apenas o saldo no fim do mês e passa a enxergar com tranquilidade onde o resultado é construído.”
           </p>
         </div>
       </div>
@@ -1480,11 +1566,11 @@
       <!-- Painel 3: Foco na Equipe -->
       <div id="mode-equipe" class="mode-panel">
         <div class="mode-panel-main">
-          <h3>Padrão claro no turno para zerar retrabalho</h3>
+          <h3>Padrão claro por turno para reduzir retrabalho</h3>
           <ul class="mode-list">
             <li>Quadro físico de gestão visual para abertura, reposição e fechamento.</li>
-            <li>Checklists diretos ao ponto — sem apostilas gigantes que ninguém lê.</li>
-            <li>Cobertura imediata de faltas e preparo para escalas mais sustentáveis.</li>
+            <li>Checklists diretos ao ponto — sem apostilas extensas que ficam esquecidas.</li>
+            <li>Cobertura organizada de faltas e preparo para escalas mais sustentáveis.</li>
           </ul>
         </div>
         <div class="mode-panel-side">
@@ -1494,32 +1580,32 @@
             <span class="mode-tag">Quadro de Rotinas</span>
             <span class="mode-tag">Manuais Visuais</span>
             <span class="mode-tag">Cobertura de Faltas</span>
-            <span class="mode-tag">Zero Retrabalho</span>
+            <span class="mode-tag">Menos Retrabalho</span>
           </div>
           <p class="mode-side-note">
-            “Quando cada pessoa sabe exatamente o que precisa entregar no turno, o clima melhora e o cliente sente a diferença na hora.”
+            “Quando cada pessoa sabe exatamente o que precisa entregar no turno, o ambiente fica mais leve e o cliente sente o cuidado na hora.”
           </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SEÇÃO 3: LINHA DO TEMPO DA VIRADA OPERACIONAL -->
+  <!-- SEÇÃO 3: LINHA DO TEMPO DA ORGANIZAÇÃO OPERACIONAL -->
   <section class="roadmap-section">
     <div class="container">
       <div class="section-title-wrap reveal">
         <span class="section-tag">Engenharia de Margem</span>
-        <h2>Os 4 Marcos para Arrumar a Casa de Verdade</h2>
-        <p>Quatro etapas diretas para gerar caixa rápido e sustentar o padrão.</p>
+        <h2>Os 4 Marcos para Organizar a Operação de Verdade</h2>
+        <p>Quatro etapas diretas, testadas em operação real, para trazer clareza aos números e sustentar o padrão.</p>
       </div>
 
       <div class="timeline-grid">
         <div class="timeline-step reveal">
           <div class="step-badge">01</div>
           <div class="step-content">
-            <h3>Fim do CMV Cego e Controle de Perdas</h3>
-            <p>Ferramenta personalizada Ardor para registro diário de quebras e custo real, com treinamento prático da liderança.</p>
-            <span class="step-outcome">Resultado: estancamento imediato de vazamentos invisíveis</span>
+            <h3>Clareza de CMV e Controle de Perdas</h3>
+            <p>Ferramenta personalizada Ardor para registro diário simples de quebras e custo real, com treinamento prático da liderança.</p>
+            <span class="step-outcome">Resultado: visibilidade real sobre custos e margem</span>
           </div>
         </div>
 
@@ -1527,7 +1613,7 @@
           <div class="step-badge">02</div>
           <div class="step-content">
             <h3>Engenharia de Mix e Curva ABC</h3>
-            <p>Cruzamos volume e margem real para destacar campeões de lucro e corrigir itens que drenam o caixa.</p>
+            <p>Cruzamos volume de vendas e margem líquida para destacar os campeões de resultado e calibrar itens que pesam no caixa.</p>
             <span class="step-outcome">Resultado: mais sobra líquida sobre o mesmo faturamento</span>
           </div>
         </div>
@@ -1536,8 +1622,8 @@
           <div class="step-badge">03</div>
           <div class="step-content">
             <h3>Gestão Visual, Manuais e Checklists</h3>
-            <p>Fluxo visual de tarefas e rotinas claras por turno. Fim das ordens verbais perdidas e do improviso em faltas.</p>
-            <span class="step-outcome">Resultado: operação blindada e menos dependência do dono</span>
+            <p>Fluxo visual de tarefas e rotinas objetivas por turno. Mais clareza nas entregas e menos improviso em faltas ou horários de pico.</p>
+            <span class="step-outcome">Resultado: rotina previsível e mais autonomia para o dono</span>
           </div>
         </div>
 
@@ -1545,8 +1631,8 @@
           <div class="step-badge">04</div>
           <div class="step-content">
             <h3>Aculturamento e Programa Motivacional</h3>
-            <p>Metas trimestrais e bonificações inteligentes que colocam a equipe do mesmo lado do lucro.</p>
-            <span class="step-outcome">Resultado: cultura de dono e equipe alinhada ao lucro</span>
+            <p>Metas trimestrais claras e bonificações bem calibradas que colocam a equipe caminhando no mesmo compasso do resultado.</p>
+            <span class="step-outcome">Resultado: cultura de cuidado e time alinhado à margem</span>
           </div>
         </div>
       </div>
@@ -1557,9 +1643,9 @@
   <section class="pricing-section" id="investimento">
     <div class="container">
       <div class="pricing-header reveal">
-        <span class="section-tag" style="background: rgba(255,255,255,0.1); color: #FFFFFF;">Investimento Claro & Sem Surpresas</span>
-        <h2>Quanto custa organizar a sua operação?</h2>
-        <p>Estrutura executiva traduzida para caber na realidade do comércio local. Quanto mais cedo você estanca perdas de margem, mais rápido o projeto se paga no próprio caixa.</p>
+        <span class="section-tag section-tag-dark">Investimento Claro &amp; Sem Surpresas</span>
+        <h2>Quanto custa estruturar a sua operação?</h2>
+        <p>Gestão técnica traduzida para a realidade do comércio local. Organizar custos e rotinas logo no início traz retorno prático diretamente no caixa.</p>
       </div>
 
       <div class="pricing-grid">
@@ -1567,22 +1653,22 @@
         <div class="price-card featured reveal">
           <div>
             <span class="price-pill">Empresas com até 4 colaboradores</span>
-            <h3>Estruturação & Paz — Entrada</h3>
+            <h3>Estruturação &amp; Paz — Entrada</h3>
             <div class="price-value-wrap">
               <span class="price-prefix">Planos a partir de</span>
               <div class="price-amount">3x de <span>R$ 600,00</span></div>
               <span class="price-subnote">Implantação pontual (a partir de R$ 1.800) • Foco em organização, CMV e rotina</span>
             </div>
             <ul class="price-list">
-              <li>Planilha personalizada de CMV e perdas + treinamento.</li>
+              <li>Planilha personalizada de CMV e perdas + treinamento prático.</li>
               <li>Leitura de Curva ABC e revisão de mix rentável.</li>
               <li>Gestão visual de rotinas e checklists essenciais.</li>
-              <li>Aculturamento prático do dono e da equipe enxuta.</li>
-              <li>Otimização técnica inicial do Google Meu Negócio.</li>
+              <li>Aculturamento próximo do dono e da equipe enxuta.</li>
+              <li>Otimização técnica inicial do Perfil da Empresa no Google Maps.</li>
             </ul>
           </div>
-          <a href="https://wa.me/5511966699449?text=Ol%C3%A1,%20tenho%20uma%20empresa%20com%20at%C3%A9%204%20colaboradores%20e%20quero%20avaliar%20o%20plano%20de%20Opera%C3%A7%C3%A3o%20%26%20Margem%20a%20partir%20de%203x%20de%20R%24%20600." class="btn" style="width: 100%;" target="_blank" rel="noopener noreferrer" onclick="if(typeof fbq === 'function') fbq('track', 'Lead', { content_name: 'Operacao_Margem_Plano_Entrada' });">
-            Avaliar Minha Loja Neste Plano
+          <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20tenho%20uma%20empresa%20com%20at%C3%A9%204%20colaboradores%20e%20quero%20avaliar%20o%20plano%20de%20Opera%C3%A7%C3%A3o%20e%20Margem%20a%20partir%20de%203x%20de%20R%24%20600." class="btn" style="width: 100%;" target="_blank" rel="noopener noreferrer" data-track="Operacao_Margem_Plano_Entrada">
+            Avaliar Minha Empresa Neste Plano
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
         </div>
@@ -1599,13 +1685,13 @@
             </div>
             <ul class="price-list">
               <li>Tudo do plano de entrada dimensionado para maior volume.</li>
-              <li>Manuais por função, cobertura de faltas e preparo pós-6x1.</li>
+              <li>Manuais por função, cobertura de faltas e preparo para escalas sustentáveis.</li>
               <li>Planejamento de Campanha Motivacional Trimestral.</li>
-              <li>Encontros de aculturamento com liderança e time no balcão.</li>
-              <li>Base pronta para integrar Tráfego Pago, IA e Retenção.</li>
+              <li>Encontros de aculturamento com liderança e time no chão de loja.</li>
+              <li>Base pronta para integrar Google Maps, IA, Tráfego Pago e Retenção.</li>
             </ul>
           </div>
-          <a href="https://wa.me/5511966699449?text=Ol%C3%A1,%20tenho%20uma%20equipe%20com%205%20ou%20mais%20colaboradores%20e%20gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20de%20Opera%C3%A7%C3%A3o%20%26%20Margem." class="btn-light" target="_blank" rel="noopener noreferrer" onclick="if(typeof fbq === 'function') fbq('track', 'Lead', { content_name: 'Operacao_Margem_Plano_Escala' });">
+          <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20tenho%20uma%20equipe%20com%205%20ou%20mais%20colaboradores%20e%20gostaria%20de%20solicitar%20um%20diagn%C3%B3stico%20de%20Opera%C3%A7%C3%A3o%20e%20Margem." class="btn-light" target="_blank" rel="noopener noreferrer" data-track="Operacao_Margem_Plano_Escala">
             Solicitar Proposta Sob Medida
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
@@ -1613,21 +1699,24 @@
       </div>
 
       <p class="pricing-footnote">
-        Os valores acima referem-se à implantação operacional pontual (Operação & Margem). Caso deseje somar gestão contínua de tráfego pago, presença em IAs ou programas de retenção no ponto físico, montamos o escopo integrado após o diagnóstico.
+        Os valores acima referem-se à implantação operacional pontual (Operação &amp; Margem). Caso deseje somar gestão contínua de tráfego pago, presença em buscas por IA ou programas de retenção no ponto físico, montamos o escopo integrado após o diagnóstico.
       </p>
     </div>
   </section>
 
-  <!-- CTA Final -->
+  <!-- CTA Final (Bloco Terracota Editorial Ardor) -->
   <section class="cta-final-section">
     <div class="container">
       <div class="cta-final-box reveal">
-        <h2>Ainda na dúvida sobre onde sua margem está vazando?</h2>
-        <p>Rode nosso scanner gratuito em 1 minuto e receba a leitura inicial do seu negócio.</p>
-        <div class="hero-cta-group" style="justify-content: center;">
-          <a href="ativos-digitais-e-ia.html#scanner" class="btn">
-            Fazer Diagnóstico Gratuito
+        <h2>Vamos trazer mais clareza para a rotina e a margem do seu negócio?</h2>
+        <p>Faça o Diagnóstico Gratuito de 1 minuto ou converse diretamente conosco no WhatsApp para olhar o cenário atual da sua operação com calma.</p>
+        <div class="cta-final-actions">
+          <a href="ativos-digitais-e-ia.html#scanner" class="btn-light" data-track="FooterCTA_Diagnostico_Operacao">
+            Fazer Diagnóstico Gratuito (1 min)
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20de%20Opera%C3%A7%C3%A3o%20e%20Margem%20da%20Ardor%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20neg%C3%B3cio." class="btn-light btn-light-outline" target="_blank" rel="noopener noreferrer" data-track="FooterCTA_WhatsApp_Operacao">
+            Conversar no WhatsApp
           </a>
         </div>
       </div>
@@ -1650,16 +1739,16 @@
           <span>Página Inicial</span>
           <span class="drawer-arrow">→</span>
         </a>
-        <a href="operacao-e-margem.html" class="drawer-link" style="background: rgba(255, 255, 255, 0.9); border-color: var(--terracotta);">
-          <span>Operação & Margem</span>
+        <a href="operacao-e-margem.html" class="drawer-link active">
+          <span>Operação &amp; Margem</span>
           <span class="drawer-arrow">✓</span>
         </a>
         <a href="ativos-digitais-e-ia.html" class="drawer-link">
-          <span>Tráfego & IA Search</span>
+          <span>Google Maps, Tráfego &amp; IA</span>
           <span class="drawer-arrow">→</span>
         </a>
         <a href="experiencia-de-salao.html" class="drawer-link">
-          <span>Vendas Presenciais & Retenção</span>
+          <span>Vendas Presenciais &amp; Retenção</span>
           <span class="drawer-arrow">→</span>
         </a>
         <a href="sobre.html" class="drawer-link">
@@ -1669,8 +1758,8 @@
       </nav>
 
       <div class="drawer-footer">
-        <a href="ativos-digitais-e-ia.html#scanner" class="btn drawer-btn-cta">
-          Fazer Diagnóstico
+        <a href="ativos-digitais-e-ia.html#scanner" class="btn drawer-btn-cta" data-track="Drawer_Diagnostico_Operacao">
+          Fazer Diagnóstico (1 min)
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
       </div>
@@ -1678,23 +1767,30 @@
   </div>
 
   <!-- Botão Flutuante do WhatsApp -->
-  <a href="https://wa.me/5511966699449?text=Ol%C3%A1,%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20Opera%C3%A7%C3%A3o%20e%20Margem%20com%20a%20Ardor." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco no WhatsApp" title="Fale conosco no WhatsApp"><svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
+  <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20Opera%C3%A7%C3%A3o%20e%20Margem%20com%20a%20Ardor." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco no WhatsApp" title="Fale conosco no WhatsApp" data-track="Float_WhatsApp_Operacao"><svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
 
   <!-- Rodapé -->
   <footer>
     <div class="container">
       <div class="social-links">
-        <a href="https://instagram.com/ardorgestao" class="social-icon-btn" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.instagram.com/ardorgestao/" class="social-icon-btn" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
           @ardorgestao
         </a>
+        <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ardor." class="social-icon-btn" target="_blank" rel="noopener noreferrer" data-track="Footer_WhatsApp_Operacao">
+          (11) 96669-9449
+        </a>
       </div>
-      <div>© 2026 Ardor Gestão e Negócios. Todos os direitos reservados.</div>
+      <div class="footer-region">São Caetano do Sul, Santo André, São Bernardo do Campo e todo o ABC Paulista</div>
+      <div class="footer-meta">
+        <span>© 2026 Ardor Gestão e Negócios. Todos os direitos reservados.</span>
+        <a href="privacidade.html">Política de Privacidade</a>
+      </div>
     </div>
   </footer>
 
   <script>
-    // Termômetro Interativo de Vazamentos
+    // Termômetro Interativo de Rotina & Margem
     let leakTracked = false;
 
     function toggleLeak(btn) {
@@ -1715,26 +1811,26 @@
         bar.style.width = '12%';
         bar.style.background = '#34D399';
         pill.style.background = 'rgba(255, 255, 255, 0.08)';
-        pill.style.color = '#9E968E';
-        feedback.innerHTML = '<strong>Marque os pontos acima</strong> para ver o impacto direto na sua margem e qual formato de aculturamento resolve mais rápido.';
+        pill.style.color = '#C4BDB5';
+        feedback.innerHTML = '<strong>Marque os pontos acima</strong> para ver onde organizar primeiro e qual formato de aculturamento encaixa melhor no seu momento.';
       } else if (count === 1) {
         bar.style.width = '35%';
-        bar.style.background = '#FBBF24';
-        pill.style.background = 'rgba(251, 191, 36, 0.16)';
-        pill.style.color = '#FBBF24';
-        feedback.innerHTML = '<strong>Alerta Amarelo:</strong> Um vazamento isolado já corrói parte da sua sobra mensal. O ajuste pontual devolve previsibilidade rápido.';
+        bar.style.background = '#E29B78';
+        pill.style.background = 'rgba(226, 155, 120, 0.16)';
+        pill.style.color = '#E29B78';
+        feedback.innerHTML = '<strong>1 ponto de atenção:</strong> Um ajuste pontual nessa frente já traz mais previsibilidade ao caixa e leveza para o dia a dia.';
       } else if (count === 2) {
         bar.style.width = '65%';
-        bar.style.background = '#F97316';
-        pill.style.background = 'rgba(249, 115, 22, 0.18)';
-        pill.style.color = '#FB923C';
-        feedback.innerHTML = '<strong>Risco Moderado-Alto:</strong> Sua equipe provavelmente trabalha duro, mas parte do esforço vira retrabalho ou quebra invisível no caixa.<br><a href="#investimento" style="display:inline-block;margin-top:8px;color:#FBBF24;font-weight:800;text-decoration:none;">Ver plano para estancar isso →</a>';
+        bar.style.background = '#D47B4E';
+        pill.style.background = 'rgba(212, 123, 78, 0.20)';
+        pill.style.color = '#E29B78';
+        feedback.innerHTML = '<strong>Oportunidade clara de organização:</strong> A equipe se esforça, mas parte dessa energia acaba virando retrabalho ou margem não aproveitada.<br><a href="#investimento">Ver formato de estruturação →</a>';
       } else {
         bar.style.width = '95%';
-        bar.style.background = '#EF4444';
-        pill.style.background = 'rgba(239, 68, 68, 0.2)';
-        pill.style.color = '#F87171';
-        feedback.innerHTML = '<strong>Sangria Operacional Crítica:</strong> Antes de gastar mais com anúncios, você precisa estancar esses pontos — o próprio ganho de margem costuma pagar a implantação.<br><a href="#investimento" style="display:inline-block;margin-top:8px;color:#FBBF24;font-weight:800;text-decoration:none;">Ver plano para estancar isso →</a>';
+        bar.style.background = '#C45B2C';
+        pill.style.background = 'rgba(154, 61, 23, 0.35)';
+        pill.style.color = '#F8F6F2';
+        feedback.innerHTML = '<strong>Prioridade de estruturação:</strong> Organizar esses pontos antes de acelerar novos anúncios costuma gerar ganho de margem que se paga no próprio caixa.<br><a href="#investimento">Ver formato de estruturação →</a>';
       }
     }
 
@@ -1748,7 +1844,7 @@
       if (target) target.classList.add('active');
     }
 
-    // Scroll Reveal & Drawer Mobile
+    // Scroll Reveal, Drawer Mobile e Rastreamento Meta Pixel
     document.addEventListener('DOMContentLoaded', function() {
       const reveals = document.querySelectorAll('.reveal');
       const observer = new IntersectionObserver((entries) => {
@@ -1782,24 +1878,56 @@
           if (e.target === drawer) closeDrawer();
         });
       }
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && drawer && drawer.classList.contains('is-open')) {
+          closeDrawer();
+        }
+      });
+
+      // Rastreamento de Conversões (Meta Pixel)
+      document.querySelectorAll('a[href*="wa.me"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof fbq === 'function') {
+            fbq('track', 'Contact', {
+              content_name: this.getAttribute('data-track') || 'WhatsApp_Operacao'
+            });
+          }
+        });
+      });
+
+      document.querySelectorAll('a[href*="#scanner"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof fbq === 'function') {
+            fbq('trackCustom', 'ClickDiagnostico', {
+              content_name: this.getAttribute('data-track') || 'Scanner_Operacao'
+            });
+          }
+        });
+      });
     });
 
     // Logotipo Flutuante
     (function() {
       const logo = document.getElementById('ardorLogo');
       if (logo) {
-        logo.addEventListener('click', function(e) {
+        const goHome = function(e) {
           e.preventDefault();
           window.location.href = 'index.html';
+        };
+        logo.addEventListener('click', goHome);
+        logo.addEventListener('keydown', function(e) {
+          if (e.key === 'Enter' || e.key === ' ') goHome(e);
         });
       }
 
       function onScroll() {
         const pos = window.pageYOffset || document.documentElement.scrollTop || 0;
-        if (pos > 25) {
-          logo.classList.add('scrolled');
-        } else {
-          logo.classList.remove('scrolled');
+        if (logo) {
+          if (pos > 25) {
+            logo.classList.add('scrolled');
+          } else {
+            logo.classList.remove('scrolled');
+          }
         }
       }
 
