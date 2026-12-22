@@ -20,14 +20,16 @@
   <!-- End Meta Pixel Code -->
 
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Sobre a Ardor | Governança Executiva e Laboratório Prático</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre a Ardor | Gestão de Perto e Laboratório Prático no ABC</title>
 
-  <meta name="description" content="Conheça a metodologia da Ardor Gestão: 20 anos de experiência corporativa em auditoria, risco e prevenção a perdas traduzidos para o dia a dia do comércio local.">
+  <meta name="description" content="Conheça a história e o método da Ardor Gestão no ABC Paulista: 20 anos de experiência em governança, processos e prevenção a perdas traduzidos para o dia a dia do comércio local.">
   <link rel="canonical" href="https://www.ardorgestao.com/sobre.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Sobre a Ardor | Governança Executiva e Laboratório Prático">
-  <meta property="og:description" content="Estrutura de grande empresa traduzida para o seu balcão, validada em laboratório comercial próprio.">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Ardor Gestão e Negócios">
+  <meta property="og:title" content="Sobre a Ardor | Gestão como Porto Seguro para Negócios Locais">
+  <meta property="og:description" content="Estrutura de grande empresa traduzida para o seu balcão e validada em operação física própria no ABC Paulista.">
   <meta property="og:url" content="https://www.ardorgestao.com/sobre.html">
   <meta property="og:image" content="https://www.ardorgestao.com/assets/hero.jpg">
 
@@ -37,21 +39,33 @@
     "@type": "AboutPage",
     "name": "Sobre a Ardor Gestão e Negócios",
     "url": "https://www.ardorgestao.com/sobre.html",
-    "description": "História e metodologia da Ardor Gestão, unindo psicologia aplicada à operação, estratégia comercial e tecnologia para comércios locais.",
+    "description": "História e metodologia da Ardor Gestão no ABC Paulista, unindo psicologia aplicada à operação, estratégia comercial e tecnologia para negócios físicos.",
+    "inLanguage": "pt-BR",
     "mainEntity": {
-      "@type": "ProfessionalService",
-      "name": "Ardor Gestão e Negócios Empresariais",
-      "url": "https://www.ardorgestao.com/"
+      "@type": ["ProfessionalService", "LocalBusiness"],
+      "@id": "https://www.ardorgestao.com/#organization",
+      "name": "Ardor Gestão e Negócios",
+      "url": "https://www.ardorgestao.com/",
+      "telephone": "+55-11-96669-9449",
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "ABC Paulista" },
+        { "@type": "City", "name": "São Caetano do Sul" },
+        { "@type": "City", "name": "Santo André" },
+        { "@type": "City", "name": "São Bernardo do Campo" },
+        { "@type": "City", "name": "Diadema" },
+        { "@type": "City", "name": "Mauá" },
+        { "@type": "City", "name": "São Paulo" }
+      ]
     }
   }
   </script>
-  
+
   <link rel="icon" type="image/png" href="assets/favicon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com">
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@1,300;1,400&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -59,20 +73,19 @@
       --card-bg: #FFFFFF;
       --dark-surface: #151311;
       --dark-card: #1F1B17;
-      --terracotta: #bb5928;
-      --terracotta-hover: #9c481e;
-      --terracotta-soft: rgba(187, 89, 40, 0.08);
-      --terracotta-glow: rgba(187, 89, 40, 0.28);
-      --amber-gold: #c9882b;
-      --amber-soft: rgba(201, 136, 43, 0.12);
-      --text-main: #1D1A17;
+      --terracotta: #9A3D17;
+      --terracotta-hover: #8C3312;
+      --terracotta-light: #E29B78;
+      --terracotta-soft: rgba(154, 61, 23, 0.08);
+      --terracotta-glow: rgba(154, 61, 23, 0.24);
+      --text-main: #151311;
       --text-muted: #5E5852;
-      --text-light-muted: #9E968E;
+      --text-light-muted: #C4BDB5;
       --border: #E6E1D7;
       --border-dark: #D1C9B8;
-      --shadow-sm: 0 4px 18px rgba(35, 25, 18, 0.04);
-      --shadow-md: 0 12px 34px rgba(35, 25, 18, 0.07);
-      --shadow-xl: 0 24px 50px rgba(35, 25, 18, 0.12);
+      --shadow-sm: 0 4px 18px rgba(21, 19, 17, 0.04);
+      --shadow-md: 0 12px 34px rgba(21, 19, 17, 0.07);
+      --shadow-xl: 0 24px 50px rgba(21, 19, 17, 0.12);
     }
 
     * {
@@ -89,7 +102,7 @@
       color: var(--text-main);
       font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
       font-weight: 400;
-      line-height: 1.6;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
       scroll-behavior: smooth;
@@ -149,7 +162,7 @@
       width: auto;
       display: block;
       pointer-events: none;
-      filter: drop-shadow(0 4px 14px rgba(187, 89, 40, 0.22));
+      filter: drop-shadow(0 4px 14px rgba(154, 61, 23, 0.18));
     }
 
     /* Topo / Menu Desktop */
@@ -164,7 +177,7 @@
 
     .nav-links {
       display: flex;
-      gap: 10px;
+      gap: 8px;
       align-items: center;
       flex-wrap: wrap;
       justify-content: flex-end;
@@ -175,7 +188,7 @@
       font-weight: 600;
       color: var(--text-muted);
       text-decoration: none;
-      padding: 8px 16px;
+      padding: 8px 14px;
       border-radius: 20px;
       transition: all 0.2s ease;
       cursor: pointer;
@@ -202,14 +215,14 @@
 
     .nav-link-cta:hover {
       background: var(--terracotta) !important;
-      color: #FFFFFF !important;
+      color: #F8F6F2 !important;
       transform: translateY(-1px);
     }
 
     .mobile-menu-btn {
       display: none;
       background: #FFFFFF;
-      border: 1px solid var(--border);
+      border: 1.5px solid var(--border);
       width: 44px;
       height: 44px;
       border-radius: 50%;
@@ -233,9 +246,9 @@
       left: 0;
       width: 100%;
       height: 100vh;
-      background: rgba(21, 19, 17, 0.25);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
+      background: rgba(21, 19, 17, 0.35);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
       z-index: 2147483646;
       opacity: 0;
       pointer-events: none;
@@ -243,7 +256,7 @@
       display: flex;
       align-items: flex-start;
       justify-content: flex-end;
-      padding: 16px;
+      padding: 18px 24px;
     }
 
     .mobile-drawer.is-open {
@@ -253,15 +266,15 @@
 
     .mobile-glass-card {
       width: 100%;
-      max-width: 320px;
-      margin-top: 64px;
-      background: rgba(255, 255, 255, 0.72);
+      max-width: 330px;
+      margin-top: 60px;
+      background: rgba(255, 255, 255, 0.82);
       backdrop-filter: blur(24px) saturate(180%);
       -webkit-backdrop-filter: blur(24px) saturate(180%);
-      border: 1px solid rgba(255, 255, 255, 0.65);
-      box-shadow: 0 16px 40px rgba(35, 25, 18, 0.16), inset 0 1px 1px rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      box-shadow: 0 20px 48px rgba(21, 19, 17, 0.18), inset 0 1px 1px rgba(255, 255, 255, 0.95);
       border-radius: 24px;
-      padding: 20px 18px;
+      padding: 22px 20px;
       display: flex;
       flex-direction: column;
       gap: 14px;
@@ -281,7 +294,7 @@
       justify-content: space-between;
       align-items: center;
       padding-bottom: 12px;
-      border-bottom: 1px solid rgba(230, 225, 215, 0.5);
+      border-bottom: 1px solid rgba(230, 225, 215, 0.6);
     }
 
     .drawer-header-info {
@@ -290,7 +303,7 @@
     }
 
     .drawer-title {
-      font-size: 0.92rem;
+      font-size: 0.94rem;
       font-weight: 900;
       letter-spacing: -0.2px;
       color: var(--text-main);
@@ -298,15 +311,15 @@
 
     .drawer-subtitle {
       font-size: 0.68rem;
-      font-weight: 700;
+      font-weight: 800;
       color: var(--terracotta);
-      letter-spacing: 0.4px;
+      letter-spacing: 0.6px;
       text-transform: uppercase;
     }
 
     .drawer-close-btn {
-      width: 30px;
-      height: 30px;
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
       background: rgba(0, 0, 0, 0.04);
       border: 1px solid rgba(0, 0, 0, 0.05);
@@ -315,12 +328,11 @@
       justify-content: center;
       color: var(--text-muted);
       cursor: pointer;
-      font-size: 0.85rem;
+      font-size: 0.90rem;
       transition: all 0.2s ease;
     }
 
-    .drawer-close-btn:active {
-      transform: scale(0.9);
+    .drawer-close-btn:hover {
       background: var(--terracotta-soft);
       color: var(--terracotta);
     }
@@ -335,27 +347,28 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 12px 14px;
-      background: rgba(255, 255, 255, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.7);
+      padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.60);
+      border: 1px solid rgba(255, 255, 255, 0.75);
       border-radius: 14px;
       text-decoration: none;
       color: var(--text-main);
       font-weight: 700;
       font-size: 0.88rem;
       transition: all 0.2s ease;
-      box-shadow: 0 2px 8px rgba(35, 25, 18, 0.02);
+      box-shadow: 0 2px 6px rgba(21, 19, 17, 0.02);
     }
 
-    .drawer-link:active {
-      transform: scale(0.98);
-      background: rgba(255, 255, 255, 0.9);
+    .drawer-link:hover,
+    .drawer-link.active {
+      background: rgba(255, 255, 255, 0.95);
       border-color: var(--terracotta);
+      color: var(--terracotta);
     }
 
     .drawer-arrow {
       color: var(--terracotta);
-      font-size: 0.86rem;
+      font-size: 0.88rem;
       font-weight: 900;
     }
 
@@ -367,8 +380,8 @@
       width: 100%;
       padding: 13px 18px;
       font-size: 0.86rem;
-      border-radius: 12px;
-      box-shadow: 0 6px 18px rgba(187, 89, 40, 0.28);
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(154, 61, 23, 0.28);
     }
 
     /* Cabeçalho da Subpágina */
@@ -387,11 +400,17 @@
       font-weight: 800;
       letter-spacing: 1.2px;
       text-transform: uppercase;
-      color: var(--amber-gold);
-      background: var(--amber-soft);
-      padding: 4px 12px;
+      color: var(--terracotta);
+      background: var(--terracotta-soft);
+      padding: 5px 12px;
       border-radius: 4px;
       margin-bottom: 14px;
+    }
+
+    .section-tag-dark {
+      color: var(--terracotta-light);
+      background: rgba(226, 155, 120, 0.14);
+      border: 1px solid rgba(226, 155, 120, 0.28);
     }
 
     .page-hero h1 {
@@ -407,14 +426,14 @@
     }
 
     .page-hero p {
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       color: var(--text-muted);
       line-height: 1.65;
     }
 
     /* Manifesto */
     .manifesto-card-section {
-      padding: 30px 0 70px;
+      padding: 20px 0 70px;
     }
 
     .manifesto-card {
@@ -438,24 +457,28 @@
     }
 
     .manifesto-lead {
-      font-family: 'Merriweather', Georgia, serif;
-      font-style: italic;
-      font-size: 1.15rem;
+      font-size: 1.18rem;
+      font-weight: 700;
       color: var(--text-main);
-      margin-bottom: 26px;
-      line-height: 1.7;
+      margin-bottom: 24px;
+      line-height: 1.6;
+      letter-spacing: -0.2px;
     }
 
     .manifesto-body-text {
       font-size: 1rem;
       color: var(--text-muted);
       line-height: 1.8;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
+    }
+
+    .manifesto-body-text:last-child {
+      margin-bottom: 0;
     }
 
     /* Tríade Intelectual */
     .triad-section {
-      padding: 70px 0;
+      padding: 75px 0;
       background: #EDE8DE;
       border-top: 1px solid var(--border-dark);
       border-bottom: 1px solid var(--border-dark);
@@ -463,7 +486,7 @@
 
     .section-title-wrap {
       text-align: center;
-      max-width: 680px;
+      max-width: 700px;
       margin: 0 auto 45px;
     }
 
@@ -472,11 +495,13 @@
       font-weight: 900;
       letter-spacing: -0.5px;
       margin-bottom: 10px;
+      line-height: 1.22;
     }
 
     .section-title-wrap p {
-      font-size: 0.95rem;
+      font-size: 0.96rem;
       color: var(--text-muted);
+      line-height: 1.65;
     }
 
     .triad-grid {
@@ -494,7 +519,7 @@
       display: flex;
       flex-direction: column;
       justify-content: flex-start;
-      transition: transform 0.25s ease;
+      transition: transform 0.25s ease, border-color 0.25s ease;
     }
 
     .triad-card:hover {
@@ -522,7 +547,7 @@
     .triad-card p {
       font-size: 0.90rem;
       color: var(--text-muted);
-      line-height: 1.6;
+      line-height: 1.65;
     }
 
     /* Vivência Corporativa */
@@ -550,14 +575,14 @@
       font-size: 0.98rem;
       color: var(--text-muted);
       line-height: 1.75;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .stats-matrix {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 18px;
-      margin-top: 30px;
+      margin-top: 28px;
     }
 
     .matrix-item {
@@ -583,7 +608,7 @@
       color: var(--text-muted);
       text-transform: uppercase;
       letter-spacing: 0.5px;
-      line-height: 1.35;
+      line-height: 1.4;
     }
 
     .career-media {
@@ -610,8 +635,8 @@
     /* Laboratório */
     .lab-section {
       padding: 85px 0;
-      background: linear-gradient(180deg, #181513 0%, #110F0E 100%);
-      color: #FFFFFF;
+      background: linear-gradient(180deg, #181513 0%, #151311 100%);
+      color: #F8F6F2;
       border-top: 1px solid rgba(255, 255, 255, 0.08);
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
@@ -628,27 +653,97 @@
       margin-bottom: 16px;
       letter-spacing: -0.6px;
       line-height: 1.25;
+      color: #F8F6F2;
     }
 
     .lab-text {
       font-size: 1.02rem;
       color: var(--text-light-muted);
       line-height: 1.75;
-      margin-bottom: 26px;
+      margin-bottom: 24px;
     }
 
     .lab-quote {
-      font-family: 'Merriweather', Georgia, serif;
-      font-style: italic;
-      font-size: 1.05rem;
-      color: #FFFFFF;
+      font-size: 1.04rem;
+      font-weight: 600;
+      color: #F8F6F2;
       background: rgba(255, 255, 255, 0.05);
-      border-left: 3px solid var(--amber-gold);
-      padding: 16px 20px;
+      border-left: 3px solid var(--terracotta-light);
+      padding: 18px 22px;
       border-radius: 0 12px 12px 0;
-      margin: 30px auto;
+      margin: 28px auto;
       text-align: left;
       line-height: 1.65;
+    }
+
+    /* CTA Final (Bloco Terracota Editorial Ardor) */
+    .cta-final-section {
+      padding: 74px 0;
+      background: linear-gradient(135deg, #9A3D17 0%, #8C3312 100%);
+      color: #F8F6F2;
+      text-align: center;
+    }
+
+    .cta-final-box {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .cta-final-box h2 {
+      font-size: 2.05rem;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      margin-bottom: 14px;
+      color: #F8F6F2;
+    }
+
+    .cta-final-box p {
+      font-size: 0.98rem;
+      color: rgba(248, 246, 242, 0.90);
+      margin-bottom: 28px;
+      line-height: 1.65;
+    }
+
+    .cta-final-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-light {
+      background: #F8F6F2;
+      color: var(--terracotta);
+      padding: 16px 30px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.92rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1.5px solid #F8F6F2;
+      transition: all 0.2s ease;
+    }
+
+    .btn-light:hover {
+      background: var(--dark-surface);
+      color: #F8F6F2;
+      border-color: var(--dark-surface);
+      transform: translateY(-2px);
+    }
+
+    .btn-light-outline {
+      background: transparent;
+      color: #F8F6F2;
+      border: 1.5px solid rgba(248, 246, 242, 0.65);
+    }
+
+    .btn-light-outline:hover {
+      background: #F8F6F2;
+      color: var(--terracotta);
+      border-color: #F8F6F2;
     }
 
     .btn {
@@ -658,16 +753,16 @@
       justify-content: center;
       gap: 10px;
       background: var(--terracotta);
-      color: #FFFFFF;
-      padding: 16px 32px;
+      color: #F8F6F2;
+      padding: 16px 30px;
       border-radius: 8px;
       text-decoration: none;
       font-weight: 700;
       font-size: 0.92rem;
-      letter-spacing: 0.3px;
+      letter-spacing: 0.2px;
       overflow: hidden;
       transition: all 0.25s ease;
-      box-shadow: 0 6px 20px rgba(187, 89, 40, 0.35);
+      box-shadow: 0 6px 20px rgba(154, 61, 23, 0.30);
       border: none;
       cursor: pointer;
     }
@@ -679,7 +774,7 @@
       left: -120%;
       width: 60%;
       height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.30), transparent);
       transform: skewX(-25deg);
       transition: left 0.75s ease;
     }
@@ -691,7 +786,7 @@
     .btn:hover {
       background: var(--terracotta-hover);
       transform: translateY(-2px);
-      box-shadow: 0 10px 26px rgba(187, 89, 40, 0.45);
+      box-shadow: 0 10px 26px rgba(154, 61, 23, 0.40);
     }
 
     /* WhatsApp Flutuante */
@@ -702,8 +797,8 @@
       z-index: 2147483640;
       background: #25D366;
       color: #FFFFFF;
-      width: 56px;
-      height: 56px;
+      width: 58px;
+      height: 58px;
       border-radius: 50%;
       display: flex;
       align-items: center;
@@ -718,25 +813,27 @@
     }
 
     .whatsapp-float svg {
-      width: 30px;
-      height: 30px;
+      width: 32px;
+      height: 32px;
       fill: #FFFFFF;
     }
 
     /* Rodapé */
     footer {
-      padding: 45px 0;
+      padding: 48px 0 85px;
       text-align: center;
-      font-size: 0.82rem;
+      font-size: 0.85rem;
       color: var(--text-muted);
-      background: #FAF8F5;
+      background: var(--bg);
+      border-top: 1px solid var(--border);
     }
 
     .social-links {
       display: flex;
       justify-content: center;
+      flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .social-icon-btn {
@@ -751,6 +848,12 @@
       border: 1.5px solid var(--terracotta);
       border-radius: 24px;
       background: #FFFFFF;
+      transition: all 0.2s ease;
+    }
+
+    .social-icon-btn:hover {
+      background: var(--terracotta-soft);
+      transform: translateY(-2px);
     }
 
     .social-icon-btn svg {
@@ -759,26 +862,46 @@
       fill: currentColor;
     }
 
+    .footer-region {
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .footer-meta {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-top: 8px;
+      font-size: 0.80rem;
+    }
+
+    .footer-meta a {
+      color: var(--text-muted);
+      text-decoration: underline;
+    }
+
     /* Responsivo Mobile */
     @media (max-width: 768px) {
       .container { padding: 0 16px; }
-      
-      .brand-floating { 
-        height: 48px; 
-        top: 14px; 
-        left: 16px; 
+
+      .brand-floating {
+        height: 48px;
+        top: 14px;
+        left: 16px;
       }
       .brand-floating.scrolled {
         opacity: 0.35;
         top: 10px;
         transform: scale(0.82) translate3d(0, 0, 0);
       }
-      .brand-logo-img { 
-        height: 48px; 
+      .brand-logo-img {
+        height: 48px;
       }
 
-      .top-bar { 
-        min-height: 76px; 
+      .top-bar {
+        min-height: 76px;
         padding: 10px 0;
         justify-content: flex-end;
       }
@@ -799,10 +922,10 @@
       }
 
       .page-hero {
-        padding: 24px 0 20px;
+        padding: 24px 0 22px;
       }
       .page-hero h1 {
-        font-size: 1.78rem;
+        font-size: 1.82rem;
         line-height: 1.2;
       }
       .page-hero p {
@@ -810,7 +933,7 @@
       }
 
       .manifesto-card-section {
-        padding: 15px 0 45px;
+        padding: 12px 0 45px;
       }
       .manifesto-card {
         padding: 30px 20px;
@@ -819,11 +942,11 @@
         left: 20px;
       }
       .manifesto-lead {
-        font-size: 1.02rem;
+        font-size: 1.04rem;
       }
 
       .triad-section {
-        padding: 45px 0;
+        padding: 48px 0;
       }
       .section-title-wrap h2 {
         font-size: 1.55rem;
@@ -848,25 +971,38 @@
       }
 
       .lab-section {
-        padding: 50px 0;
+        padding: 52px 0;
       }
       .lab-title {
         font-size: 1.55rem;
       }
 
-      .btn {
+      .cta-final-section {
+        padding: 52px 0;
+      }
+      .cta-final-box h2 {
+        font-size: 1.55rem;
+      }
+      .cta-final-actions {
+        flex-direction: column;
+      }
+      .btn-light, .btn {
         width: 100%;
-        padding: 13px 20px;
-        font-size: 0.86rem;
+        padding: 14px 20px;
+        font-size: 0.88rem;
+      }
+
+      footer {
+        padding: 45px 0 95px;
       }
 
       .whatsapp-float {
-        bottom: 16px;
-        right: 16px;
-        width: 50px;
-        height: 50px;
+        bottom: 20px;
+        right: 20px;
+        width: 54px;
+        height: 54px;
       }
-      .whatsapp-float svg { width: 26px; height: 26px; }
+      .whatsapp-float svg { width: 30px; height: 30px; }
     }
   </style>
 </head>
@@ -882,11 +1018,11 @@
       <nav class="nav-links">
         <a href="index.html" class="nav-link">Início</a>
         <a href="operacao-e-margem.html" class="nav-link">Operação</a>
-        <a href="ativos-digitais-e-ia.html" class="nav-link">Tráfego & IA</a>
-        <a href="experiencia-de-salao.html" class="nav-link">Vendas & Retenção</a>
+        <a href="ativos-digitais-e-ia.html" class="nav-link">Google Maps &amp; IA</a>
+        <a href="experiencia-de-salao.html" class="nav-link">Vendas &amp; Retenção</a>
         <a href="sobre.html" class="nav-link active">Sobre</a>
-        <a href="ativos-digitais-e-ia.html#scanner" class="nav-link nav-link-cta">Diagnóstico</a>
-        
+        <a href="ativos-digitais-e-ia.html#scanner" class="nav-link nav-link-cta" data-track="Header_Diagnostico_Sobre">Diagnóstico (1 min)</a>
+
         <button class="mobile-menu-btn" id="openMenuBtn" aria-label="Abrir Menu">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="4" y1="7" x2="20" y2="7"></line>
@@ -901,20 +1037,20 @@
     <section class="page-hero reveal">
       <span class="section-tag">QUEM ESTÁ POR TRÁS DO MÉTODO</span>
       <h1>Estrutura de grande empresa, <span class="highlight">traduzida para o seu balcão</span>.</h1>
-      <p>O dono de um comércio físico já carrega peso demais no dia a dia. A Ardor existe para assumir a engenharia de processos, o controle de margem e a atração digital que você não tem tempo — nem obrigação — de construir sozinho.</p>
+      <p>Quem abre as portas de um negócio físico todos os dias já carrega muitas decisões nas costas. A Ardor existe para ser o seu porto seguro técnico — organizando margem, rotina e presença regional sem complicação.</p>
     </section>
 
     <!-- Bloco Manifesto -->
     <section class="manifesto-card-section">
       <div class="manifesto-card reveal delay-1">
         <p class="manifesto-lead">
-          Você sabe fazer o seu produto e atender bem quem entra pela sua porta. O que costuma travar o crescimento de uma loja não é falta de esforço — é falta de estrutura por trás da operação.
+          Você sabe fazer o seu produto e acolher bem quem entra pela sua porta. O que costuma segurar o próximo ciclo de um negócio local não é falta de dedicação — é falta de estrutura prática por trás da operação.
         </p>
         <p class="manifesto-body-text">
-          A Ardor nasceu de um incômodo prático: de um lado, consultorias corporativas caras e distantes da realidade do comércio local; do outro, agências que cobram mensalidade para postar sem nunca perguntar se a conta está fechando no fim do mês.
+          A Ardor nasceu de uma percepção real no dia a dia: de um lado, consultorias corporativas distantes da rotina do comércio de bairro; do outro, serviços digitais focados apenas em postagens, sem olhar para CMV, equipe e resultado no fim do mês.
         </p>
         <p class="manifesto-body-text">
-          Nosso papel é ocupar esse vazio com os pés no chão. Não trazemos fórmulas de livro nem promessas milagrosas. Entregamos método testado em operação real para organizar sua equipe, estancar vazamentos invisíveis de caixa e transformar movimento em lucro líquido.
+          Nosso papel é ocupar esse espaço com os pés no chão. Sem fórmulas prontas nem promessas exageradas — aplicamos um método testado em operação física real aqui no ABC para organizar sua equipe, dar clareza aos números e transformar movimento em lucro líquido.
         </p>
       </div>
     </section>
@@ -925,27 +1061,27 @@
     <div class="container">
       <div class="section-title-wrap reveal">
         <span class="section-tag">DOMÍNIO MULTIDISCIPLINAR</span>
-        <h2>Três frentes técnicas que normalmente exigiriam três especialistas</h2>
-        <p>Em vez de você tentar aprender gestão de pessoas, finanças e tecnologia nas horas vagas, unimos três disciplinas complementares em um único plano executável.</p>
+        <h2>Três frentes técnicas integradas em um único método</h2>
+        <p>Em vez de você tentar conciliar gestão de pessoas, finanças e presença digital sozinho nas horas vagas, unimos três disciplinas complementares em um plano simples de executar.</p>
       </div>
 
       <div class="triad-grid">
         <div class="triad-card reveal">
-          <span class="triad-badge">Pessoas & Rotina</span>
+          <span class="triad-badge">Pessoas &amp; Rotina</span>
           <h3>Psicologia Aplicada à Operação</h3>
-          <p>Padronizar uma equipe exige entender comportamento humano sob pressão. Criamos rotinas visuais e cultura de responsabilidade para que a loja mantenha o seu padrão — mesmo quando você não está por perto.</p>
+          <p>Padronizar uma equipe exige compreender pessoas no ritmo real do atendimento. Criamos rotinas visuais e cultura de clareza para que a loja mantenha o padrão com leveza — mesmo quando você precisa se ausentar.</p>
         </div>
 
         <div class="triad-card reveal delay-1">
-          <span class="triad-badge">Margem & Caixa</span>
+          <span class="triad-badge">Margem &amp; Caixa</span>
           <h3>Estratégia Comercial</h3>
-          <p>Leitura precisa de mix, precificação e posicionamento regional. Ajudamos sua empresa a sair da guerra de preço baixo e atrair o consumidor que valoriza qualidade, atendimento e conveniência.</p>
+          <p>Leitura precisa de mix, Curva ABC, precificação e posicionamento regional. Ajudamos sua empresa a sair da disputa por preço baixo e atrair clientes que valorizam qualidade, atendimento e conveniência.</p>
         </div>
 
         <div class="triad-card reveal delay-2">
-          <span class="triad-badge">Dados & Tração</span>
-          <h3>Tecnologia e Inteligência Artificial</h3>
-          <p>Ferramentas práticas de controle, tráfego pago calibrado pela margem e arquitetura para buscas por IA. A tecnologia entra para economizar seu tempo e trazer demanda qualificada — sem complicação.</p>
+          <span class="triad-badge">Dados &amp; Tração</span>
+          <h3>Tecnologia, Google Maps e IA</h3>
+          <p>Controles objetivos de gestão, tráfego pago calibrado pela margem e estrutura técnica para Google Maps e buscas por IA. A tecnologia entra para economizar tempo e gerar demanda qualificada com constância.</p>
         </div>
       </div>
     </div>
@@ -957,12 +1093,12 @@
       <div class="career-grid">
         <div class="career-content reveal">
           <span class="section-tag">EXPERIÊNCIA APLICADA</span>
-          <h2>Duas décadas estancando perdas em grandes operações — agora a serviço do comércio local.</h2>
+          <h2>Duas décadas estruturando controles e protegendo margens — agora a serviço do comércio local.</h2>
           <p>
-            Antes de atuar ao lado de empresários do comércio físico, a liderança da Ardor construiu sua escola em multinacionais de bens de consumo, empresas de tecnologia e no sistema financeiro, à frente de áreas críticas de auditoria de processos, prevenção a perdas e gestão de risco.
+            Antes de atuar lado a lado com empresários de negócios físicos no ABC Paulista, a liderança da Ardor construiu sua escola em multinacionais de bens de consumo, empresas de tecnologia e no sistema financeiro, à frente de áreas de auditoria de processos, prevenção a perdas e gestão de risco.
           </p>
           <p>
-            Foram anos liderando mais de 1.000 profissionais em operações de alta pressão e protegendo milhões em faturamento contra falhas operacionais. Hoje, todo esse rigor técnico é filtrado e simplificado para resolver o que realmente tira o sono no balcão: equipe desalinhada, quebra de estoque e margem comprimida.
+            Foram anos liderando mais de 1.000 profissionais em operações exigentes e protegendo milhões em faturamento por meio de processo e método. Hoje, todo esse rigor técnico é filtrado e traduzido para resolver o que realmente pesa na rotina do balcão: equipe sem padrão claro, perdas de estoque e margem apertada.
           </p>
 
           <div class="stats-matrix">
@@ -972,7 +1108,7 @@
             </div>
             <div class="matrix-item">
               <div class="matrix-num">20 anos</div>
-              <div class="matrix-lbl">De rigor em auditoria, risco e controle de perdas</div>
+              <div class="matrix-lbl">De experiência em auditoria, risco e prevenção a perdas</div>
             </div>
           </div>
         </div>
@@ -990,24 +1126,38 @@
   <section class="lab-section">
     <div class="container">
       <div class="lab-box reveal">
-        <span class="section-tag" style="background: rgba(255,255,255,0.1); color: #FFFFFF;">PROVA NA PRÓPRIA PELE</span>
-        <h2 class="lab-title">Sair do escritório corporativo para sentir o peso real de manter uma porta aberta.</h2>
+        <span class="section-tag section-tag-dark">VALIDADO EM OPERAÇÃO REAL</span>
+        <h2 class="lab-title">Do ambiente corporativo para o chão de loja real aqui no ABC.</h2>
         <p class="lab-text">
-          Disciplina corporativa só tem valor se aguentar o calor da operação diária. Por isso, cada planilha, checklist, campanha e processo da Ardor é testado e refinado em nosso próprio comércio físico — lidando na prática com CMV, fornecedores, escalas e oscilação de movimento.
+          Disciplina de gestão só tem valor quando funciona no ritmo do salão. Por isso, cada planilha, checklist, ajuste de Google Maps e processo da Ardor é testado e refinado na nossa própria operação física — vivendo na prática CMV, fornecedores, escalas de equipe e oscilação de movimento.
         </p>
 
         <div class="lab-quote">
-          “Não pedimos que você confie em teoria. Tudo o que implantamos na sua empresa já passou pelo teste mais duro que existe: pagar as próprias contas no nosso próprio balcão.”
+          “Não pedimos que você confie em teoria distante. Tudo o que aplicamos na sua empresa já passou pelo teste mais real que existe: sustentar a operação e dar resultado no nosso próprio balcão.”
         </div>
 
-        <p class="lab-text" style="font-size: 0.94rem; margin-bottom: 34px;">
-          Para manter esse nível de entrega lado a lado com o dono, a Ardor trabalha com um número restrito de empresas simultâneas. Sem linha de montagem, sem atendimento terceirizado — foco total no que precisa ser destravado no seu caixa.
+        <p class="lab-text" style="font-size: 0.96rem; margin-bottom: 0;">
+          Para manter esse acompanhamento próximo ao dono, a Ardor atua com um número restrito de empresas simultâneas. Sem linha de montagem e sem atendimento terceirizado — respeitando o ritmo, a margem e a história do que você já construiu.
         </p>
+      </div>
+    </div>
+  </section>
 
-        <a href="https://wa.me/5511966699449?text=Ol%C3%A1,%20gostaria%20de%20conversar%20sobre%20o%20diagn%C3%B3stico%20da%20minha%20empresa." class="btn" target="_blank" rel="noopener noreferrer" onclick="if(typeof fbq === 'function') fbq('track', 'Lead', { content_name: 'Sobre_WhatsApp_Diagnostico' });">
-          Quero Avaliar Minha Empresa com a Ardor
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
+  <!-- CTA Final (Bloco Terracota Editorial Ardor) -->
+  <section class="cta-final-section">
+    <div class="container">
+      <div class="cta-final-box reveal">
+        <h2>Vamos conversar sobre o próximo ciclo do seu negócio?</h2>
+        <p>Faça o Diagnóstico Gratuito de Visibilidade e IA em 1 minuto ou fale diretamente conosco no WhatsApp para avaliarmos com calma o momento atual da sua empresa.</p>
+        <div class="cta-final-actions">
+          <a href="ativos-digitais-e-ia.html#scanner" class="btn-light" data-track="FooterCTA_Diagnostico_Sobre">
+            Fazer Diagnóstico Gratuito (1 min)
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20li%20sobre%20a%20Ardor%20no%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20neg%C3%B3cio." class="btn-light btn-light-outline" target="_blank" rel="noopener noreferrer" data-track="FooterCTA_WhatsApp_Sobre">
+            Conversar no WhatsApp
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -1029,26 +1179,26 @@
           <span class="drawer-arrow">→</span>
         </a>
         <a href="operacao-e-margem.html" class="drawer-link">
-          <span>Operação & Margem</span>
+          <span>Operação &amp; Margem</span>
           <span class="drawer-arrow">→</span>
         </a>
         <a href="ativos-digitais-e-ia.html" class="drawer-link">
-          <span>Tráfego & IA Search</span>
+          <span>Google Maps, Tráfego &amp; IA</span>
           <span class="drawer-arrow">→</span>
         </a>
         <a href="experiencia-de-salao.html" class="drawer-link">
-          <span>Vendas Presenciais & Retenção</span>
+          <span>Vendas Presenciais &amp; Retenção</span>
           <span class="drawer-arrow">→</span>
         </a>
-        <a href="sobre.html" class="drawer-link" style="background: rgba(255, 255, 255, 0.9); border-color: var(--terracotta);">
+        <a href="sobre.html" class="drawer-link active">
           <span>Sobre a Ardor</span>
           <span class="drawer-arrow">✓</span>
         </a>
       </nav>
 
       <div class="drawer-footer">
-        <a href="ativos-digitais-e-ia.html#scanner" class="btn drawer-btn-cta">
-          Solicitar Diagnóstico
+        <a href="ativos-digitais-e-ia.html#scanner" class="btn drawer-btn-cta" data-track="Drawer_Diagnostico_Sobre">
+          Fazer Diagnóstico (1 min)
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
       </div>
@@ -1056,18 +1206,25 @@
   </div>
 
   <!-- Botão Flutuante do WhatsApp -->
-  <a href="https://wa.me/5511966699449?text=Ol%C3%A1,%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20Ardor." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco no WhatsApp" title="Fale conosco no WhatsApp"><svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
+  <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ardor%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco no WhatsApp" title="Fale conosco no WhatsApp" data-track="Float_WhatsApp_Sobre"><svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
 
   <!-- Rodapé -->
   <footer>
     <div class="container">
       <div class="social-links">
-        <a href="https://instagram.com/ardorgestao" class="social-icon-btn" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.instagram.com/ardorgestao/" class="social-icon-btn" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
           @ardorgestao
         </a>
+        <a href="https://wa.me/5511966699449?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Ardor." class="social-icon-btn" target="_blank" rel="noopener noreferrer" data-track="Footer_WhatsApp_Sobre">
+          (11) 96669-9449
+        </a>
       </div>
-      <div>© 2026 Ardor Gestão e Negócios. Todos os direitos reservados.</div>
+      <div class="footer-region">São Caetano do Sul, Santo André, São Bernardo do Campo e todo o ABC Paulista</div>
+      <div class="footer-meta">
+        <span>© 2026 Ardor Gestão e Negócios. Todos os direitos reservados.</span>
+        <a href="privacidade.html">Política de Privacidade</a>
+      </div>
     </div>
   </footer>
 
@@ -1105,23 +1262,55 @@
           if (e.target === drawer) closeDrawer();
         });
       }
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && drawer && drawer.classList.contains('is-open')) {
+          closeDrawer();
+        }
+      });
+
+      // Rastreamento de Conversões (Meta Pixel)
+      document.querySelectorAll('a[href*="wa.me"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof fbq === 'function') {
+            fbq('track', 'Contact', {
+              content_name: this.getAttribute('data-track') || 'WhatsApp_Sobre'
+            });
+          }
+        });
+      });
+
+      document.querySelectorAll('a[href*="#scanner"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof fbq === 'function') {
+            fbq('trackCustom', 'ClickDiagnostico', {
+              content_name: this.getAttribute('data-track') || 'Scanner_Sobre'
+            });
+          }
+        });
+      });
     });
 
     (function() {
       const logo = document.getElementById('ardorLogo');
       if (logo) {
-        logo.addEventListener('click', function(e) {
+        const goHome = function(e) {
           e.preventDefault();
           window.location.href = 'index.html';
+        };
+        logo.addEventListener('click', goHome);
+        logo.addEventListener('keydown', function(e) {
+          if (e.key === 'Enter' || e.key === ' ') goHome(e);
         });
       }
 
       function onScroll() {
         const pos = window.pageYOffset || document.documentElement.scrollTop || 0;
-        if (pos > 25) {
-          logo.classList.add('scrolled');
-        } else {
-          logo.classList.remove('scrolled');
+        if (logo) {
+          if (pos > 25) {
+            logo.classList.add('scrolled');
+          } else {
+            logo.classList.remove('scrolled');
+          }
         }
       }
 
